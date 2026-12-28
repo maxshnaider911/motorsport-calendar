@@ -6,15 +6,18 @@ ROOT=Path(__file__).resolve().parents[1]
 def load(rel): return json.loads((ROOT/rel).read_text(encoding='utf-8'))
 errors=[]
 try:
-    series_data=load('data/series.json'); events_data=load('data/2027/events.json'); sources_data=load('data/sources.json')
-    series=series_data['series']; events=events_data['events']; ids={s['id'] for s in series}
+    series_data=load('data/series.json'); events_data=load('data/2027/events.json'); sources_data=load('data/sources.json'); tracks_data=load('data/tracks.json')
+    series=series_data['series']; events=events_data['events']; tracks=tracks_data['tracks']; ids={s['id'] for s in series}; track_names={name for t in tracks for name in [t['name'], *t.get('aliases', [])]}
     if len(ids)!=len(series): errors.append('Duplicate series IDs')
+    track_ids={t['id'] for t in tracks}
+    if len(track_ids)!=len(tracks): errors.append('Duplicate track IDs')
     event_ids=set()
     for i,e in enumerate(events,1):
         where=f'event #{i} ({e.get("id")})'
         if e['id'] in event_ids: errors.append(f'{where}: duplicate event ID')
         event_ids.add(e['id'])
         if e['startDate']>e['endDate']: errors.append(f'{where}: startDate after endDate')
+        if e.get('circuit') not in track_names: errors.append(f'{where}: circuit has no track profile')
         if not e['seriesIds']: errors.append(f'{where}: no seriesIds')
         for sid in e['seriesIds']:
             if sid not in ids: errors.append(f'{where}: unknown series {sid}')
@@ -24,6 +27,6 @@ try:
             errors.append(f'series {s["id"]}: automatic series has no calendar events')
     if errors:
         print('\n'.join('ERROR: '+x for x in errors));sys.exit(1)
-    print(f'OK: {len(series)} series, {len(events)} events, {len(sources_data["sources"])} source definitions.')
+    print(f'OK: {len(series)} series, {len(events)} events, {len(tracks)} track profiles, {len(sources_data["sources"])} source definitions.')
 except Exception as exc:
     print(f'ERROR: {exc}');sys.exit(1)
