@@ -1,25 +1,19 @@
 {
-  "name": "Motorsport Calendar",
-  "short_name": "Motorsport",
-  "description": "Календарь и энциклопедия мирового автоспорта",
+  "name": "APEX Motorsport Calendar",
+  "short_name": "APEX",
+  "description": "Never miss a race.",
   "lang": "ru-RU",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101114",
-  "theme_color": "#101114",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
   "icons": [
     {
-      "src": "./assets/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "./assets/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
