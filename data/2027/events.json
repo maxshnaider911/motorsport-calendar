@@ -5,6 +5,44 @@
   "dataMode": "seeded-from-official-calendar-pages",
   "events": [
     {
+      "id": "fe-2027-1",
+      "name": "Мехико E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "country": "Мексика",
+      "kind": "race",
+      "round": 1,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-1",
+      "name": "Ралли Монте-Карло",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-24",
+      "circuit": "Монте-Карло",
+      "country": "Монако",
+      "kind": "race",
+      "round": 1,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
       "id": "imsa-2027-01",
       "name": "Roar Before The Rolex 24",
       "seriesIds": [
@@ -40,6 +78,63 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "fe-2027-2",
+      "name": "Остин E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "circuit": "Circuit of the Americas",
+      "country": "США",
+      "kind": "race",
+      "round": 2,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-2",
+      "name": "Ралли Швеции",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-02-18",
+      "endDate": "2027-02-21",
+      "circuit": "Умео",
+      "country": "Швеция",
+      "kind": "race",
+      "round": 2,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
+      "id": "fe-2027-3",
+      "name": "Майами E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "circuit": "Miami International Autodrome",
+      "country": "США",
+      "kind": "race",
+      "round": 3,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
       "notes": null
     },
     {
@@ -81,6 +176,25 @@
       "notes": null
     },
     {
+      "id": "fe-2027-4",
+      "name": "Сан-Паулу E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "circuit": "Anhembi Sambadrome Circuit",
+      "country": "Бразилия",
+      "kind": "race",
+      "round": 4,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": null
+    },
+    {
       "id": "imsa-2027-03",
       "name": "Mobil 1 Twelve Hours of Sebring",
       "seriesIds": [
@@ -97,6 +211,25 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-3",
+      "name": "Сафари Ралли Кении",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "circuit": "Кения",
+      "country": "Кения",
+      "kind": "race",
+      "round": 3,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -214,6 +347,44 @@
       "notes": null
     },
     {
+      "id": "fe-2027-5",
+      "name": "Санья E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "circuit": "Haitang Bay Circuit",
+      "country": "Китай",
+      "kind": "race",
+      "round": 5,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-4",
+      "name": "Ралли Хорватии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-08",
+      "endDate": "2027-04-11",
+      "circuit": "Хорватия",
+      "country": "Хорватия",
+      "kind": "race",
+      "round": 4,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
       "id": "wec-2027-r02",
       "name": "6 Hours of Imola",
       "seriesIds": [
@@ -328,6 +499,25 @@
       "notes": null
     },
     {
+      "id": "fe-2027-6",
+      "name": "Джидда E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-17",
+      "circuit": "Jeddah Corniche Circuit",
+      "country": "Саудовская Аравия",
+      "kind": "race",
+      "round": 6,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 6 и 7."
+    },
+    {
       "id": "wec-2027-r03",
       "name": "6 Hours of Silverstone",
       "seriesIds": [
@@ -423,6 +613,44 @@
       "notes": null
     },
     {
+      "id": "fe-2027-7",
+      "name": "Монако E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-02",
+      "circuit": "Circuit de Monaco",
+      "country": "Монако",
+      "kind": "race",
+      "round": 8,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 8 и 9."
+    },
+    {
+      "id": "wrc-2027-5",
+      "name": "Ралли Канарских островов",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-09",
+      "circuit": "Канарские острова",
+      "country": "Испания",
+      "kind": "race",
+      "round": 5,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
       "id": "gtwc-2027-07",
       "name": "Circuit of The Americas",
       "seriesIds": [
@@ -440,6 +668,25 @@
       "sessions": [],
       "officialUrl": "https://www.gt-world-challenge.com/calendar",
       "notes": null
+    },
+    {
+      "id": "fe-2027-8",
+      "name": "Берлин E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "circuit": "Tempelhof Airport Street Circuit",
+      "country": "Германия",
+      "kind": "race",
+      "round": 10,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 10 и 11."
     },
     {
       "id": "wec-2027-r04",
@@ -534,6 +781,44 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "fe-2027-9",
+      "name": "Лондон E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-30",
+      "circuit": "Brands Hatch",
+      "country": "Великобритания",
+      "kind": "race",
+      "round": 12,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 12 и 13."
+    },
+    {
+      "id": "wrc-2027-6",
+      "name": "Ралли Японии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-03",
+      "endDate": "2027-06-06",
+      "circuit": "Япония",
+      "country": "Япония",
+      "kind": "race",
+      "round": 6,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -651,6 +936,25 @@
       "notes": null
     },
     {
+      "id": "fe-2027-10",
+      "name": "Зандворт E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-18",
+      "endDate": "2027-06-19",
+      "circuit": "Circuit Zandvoort",
+      "country": "Нидерланды",
+      "kind": "race",
+      "round": 14,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 14 и 15."
+    },
+    {
       "id": "gtwc-2027-13",
       "name": "24 Hours of Spa",
       "seriesIds": [
@@ -689,6 +993,44 @@
       "notes": null
     },
     {
+      "id": "wrc-2027-7",
+      "name": "Ралли Акрополис",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-24",
+      "endDate": "2027-06-27",
+      "circuit": "Греция",
+      "country": "Греция",
+      "kind": "race",
+      "round": 7,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
+      "id": "fe-2027-11",
+      "name": "Мадрид E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-26",
+      "endDate": "2027-06-27",
+      "circuit": "Circuito de Madrid Jarama-RACE",
+      "country": "Испания",
+      "kind": "race",
+      "round": 16,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 16 и 17."
+    },
+    {
       "id": "f1-2027-r10",
       "name": "British Grand Prix — Great Britain",
       "seriesIds": [
@@ -705,6 +1047,25 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-8",
+      "name": "Ралли Италии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-08",
+      "endDate": "2027-07-11",
+      "circuit": "Италия",
+      "country": "Италия",
+      "kind": "race",
+      "round": 8,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -784,6 +1145,25 @@
       "notes": null
     },
     {
+      "id": "fe-2027-12",
+      "name": "Шанхай E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-10",
+      "endDate": "2027-07-11",
+      "circuit": "Shanghai International Circuit",
+      "country": "Китай",
+      "kind": "race",
+      "round": 18,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 18 и 19."
+    },
+    {
       "id": "gtwc-2027-15",
       "name": "Misano",
       "seriesIds": [
@@ -800,6 +1180,25 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-9",
+      "name": "Ралли Эстонии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-22",
+      "endDate": "2027-07-25",
+      "circuit": "Эстония",
+      "country": "Эстония",
+      "kind": "race",
+      "round": 9,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -838,6 +1237,44 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "fe-2027-13",
+      "name": "Токио E-Prix",
+      "seriesIds": [
+        "formula-e"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-24",
+      "endDate": "2027-07-25",
+      "circuit": "Tokyo Street Circuit",
+      "country": "Япония",
+      "kind": "race",
+      "round": 20,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "notes": "Два этапа: 20 и 21."
+    },
+    {
+      "id": "wrc-2027-10",
+      "name": "Ралли Финляндии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-29",
+      "endDate": "2027-08-01",
+      "circuit": "Ювяскюля",
+      "country": "Финляндия",
+      "kind": "race",
+      "round": 10,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -914,6 +1351,25 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-11",
+      "name": "Ралли США",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-08-26",
+      "endDate": "2027-08-29",
+      "circuit": "США",
+      "country": "США",
+      "kind": "race",
+      "round": 11,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -1126,6 +1582,25 @@
       "notes": null
     },
     {
+      "id": "wrc-2027-12",
+      "name": "Ралли Шотландии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-30",
+      "endDate": "2027-10-03",
+      "circuit": "Шотландия",
+      "country": "Великобритания",
+      "kind": "race",
+      "round": 12,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
       "id": "gtwc-2027-23",
       "name": "Beijing Street Circuit",
       "seriesIds": [
@@ -1237,6 +1712,25 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-13",
+      "name": "Ралли Парагвая",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-21",
+      "endDate": "2027-10-24",
+      "circuit": "Парагвай",
+      "country": "Парагвай",
+      "kind": "race",
+      "round": 13,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
@@ -1354,6 +1848,25 @@
       "notes": null
     },
     {
+      "id": "wrc-2027-14",
+      "name": "Ралли Чили",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-11-04",
+      "endDate": "2027-11-07",
+      "circuit": "Чили",
+      "country": "Чили",
+      "kind": "race",
+      "round": 14,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
+      "notes": null
+    },
+    {
       "id": "f1-2027-r21",
       "name": "São Paulo Grand Prix — São Paulo",
       "seriesIds": [
@@ -1389,6 +1902,25 @@
       "timezone": null,
       "sessions": [],
       "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "wrc-2027-15",
+      "name": "Ралли Саудовской Аравии",
+      "seriesIds": [
+        "wrc"
+      ],
+      "season": 2027,
+      "startDate": "2027-11-24",
+      "endDate": "2027-11-27",
+      "circuit": "Саудовская Аравия",
+      "country": "Саудовская Аравия",
+      "kind": "race",
+      "round": 15,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.wrc.com/en/calendar",
       "notes": null
     },
     {
