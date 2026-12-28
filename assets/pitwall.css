@@ -534,3 +534,41 @@ h3{font-size:20px;line-height:1.08;font-weight:850}
  .nav-item small{font-size:7px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* LIQUID PITWALL — translucent controls, editorial race imagery */
+:root{--glass-fill:rgba(28,35,47,.64);--glass-edge:rgba(229,240,255,.23);--glass-shadow:0 12px 35px #0005,inset 0 1px 0 #ffffff35;--display:system-ui,-apple-system,"Arial Black","Arial",sans-serif}
+[data-theme="light"]{--glass-fill:rgba(245,248,252,.68);--glass-edge:rgba(255,255,255,.8);--glass-shadow:0 12px 32px #26364a20,inset 0 1px 0 #fff}
+h1,h2,h3{font-weight:900;letter-spacing:-.055em}
+.home-masthead-copy h1,.calendar-masthead h1,.feature-race-copy h2,.weekend-hero-copy h1,.series-detail-short{font-style:italic;letter-spacing:-.075em}
+.home-masthead-copy h1,.calendar-masthead h1{font-size:clamp(48px,8vw,92px);line-height:.9}
+.feature-race-copy h2,.weekend-hero-copy h1{line-height:.95;text-shadow:0 3px 22px #0005}
+.bottom-nav{isolation:isolate;overflow:hidden;border:1px solid var(--glass-edge);border-radius:29px;background:var(--glass-fill);backdrop-filter:blur(32px) saturate(1.7);-webkit-backdrop-filter:blur(32px) saturate(1.7);box-shadow:var(--glass-shadow),0 0 0 1px #0002;padding:7px;transition:background .3s,box-shadow .3s}
+.bottom-nav:after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(145deg,#ffffff22,transparent 35%,transparent 70%,#ffffff0d);z-index:-1}
+.nav-item{border-radius:23px;min-height:54px;transition:background .25s,transform .25s,color .25s;touch-action:manipulation}
+.nav-item.active{color:#fff;background:linear-gradient(150deg,#ffffff2b,#ffffff0b);box-shadow:inset 0 1px 1px #ffffff42,inset 0 -1px 1px #ffffff14,0 3px 12px #0003}
+.nav-item.active:before{display:none}
+.nav-item:active{transform:scale(.92)}
+.nav-icon svg{stroke-width:1.9}
+.icon-btn,.secondary,.detail-tabs button,.calendar-controls,.series-actionbar,.pill,.tag{border:1px solid var(--glass-edge);background:var(--glass-fill);box-shadow:inset 0 1px 0 #ffffff1e;backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
+.icon-btn{width:42px;height:42px}
+.primary,.secondary{border-radius:16px;min-height:44px;padding-inline:18px;transition:transform .2s,filter .2s}
+.primary:active,.secondary:active,.icon-btn:active{transform:scale(.95)}
+.feature-race,.weekend-hero,.series-detail-hero{border-radius:26px;box-shadow:0 22px 65px #0005;transition:transform .3s,box-shadow .3s}
+.feature-race:hover{box-shadow:0 25px 70px #0007}
+.feature-race-status,.feature-race-date,.weekend-hero-top>span{border-radius:16px;padding:8px 12px;background:#10172266;border:1px solid #ffffff35;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.feature-race-date{display:inline-flex}
+.telemetry-strip{border:0;gap:8px}
+.telemetry-strip>div{border:1px solid var(--glass-edge)!important;border-radius:19px;padding:15px!important;background:var(--glass-fill);box-shadow:inset 0 1px 0 #ffffff1b;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.telemetry-strip b{font-style:italic}
+.home-event-row,.calendar-row{border-radius:14px;transition:background .2s,transform .2s;padding-inline:9px}
+.home-event-row:hover,.calendar-row:hover{background:var(--glass-fill)}
+.home-event-row:active,.calendar-row:active,.event-card:active,.series-card:active{transform:scale(.985)}
+.event-card,.series-card{border-radius:22px;overflow:hidden;transition:transform .25s,box-shadow .25s;box-shadow:0 8px 24px #0002}
+.calendar-controls,.series-actionbar{border-radius:22px}
+.detail-tabs{gap:7px}
+.detail-tabs button{border-radius:16px;padding:10px 16px}
+.detail-tabs button.active{background:var(--accent);color:white;border-color:transparent}
+.topbar{background:linear-gradient(180deg,var(--bg) 35%,transparent)}
+@supports not ((backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px))){.bottom-nav{background:var(--panel)}}
+@media(max-width:640px){.bottom-nav{width:calc(100% - 26px);border-radius:27px;padding:5px}.nav-item{min-height:53px;border-radius:21px}.nav-item small{font-size:9px}.home-masthead-copy h1,.calendar-masthead h1{font-size:clamp(43px,11vw,60px)}.feature-race,.weekend-hero,.series-detail-hero{border-radius:24px}.telemetry-strip>div{border-radius:15px;padding:10px!important}.primary,.secondary{min-height:40px;padding-inline:13px}.home-event-row,.calendar-row{padding-inline:5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
