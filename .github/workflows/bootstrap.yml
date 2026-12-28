@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'motorsport-calendar-starter.zip'
+      - 'motorsport-calendar-starter*.zip'
   workflow_dispatch:
 
 permissions:
@@ -34,11 +34,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test -s motorsport-calendar-starter.zip
-          unzip -q motorsport-calendar-starter.zip -d /tmp/motorsport-calendar
+          shopt -s nullglob
+          archives=(motorsport-calendar-starter*.zip)
+          test ${#archives[@]} -eq 1
+          archive="${archives[0]}"
+          test -s "$archive"
+          unzip -q "$archive" -d /tmp/motorsport-calendar
           test -f /tmp/motorsport-calendar/motorsport-calendar/index.html
           cp -R /tmp/motorsport-calendar/motorsport-calendar/. .
-          rm -f motorsport-calendar-starter.zip
+          rm -f "$archive"
           rm -f .github/workflows/bootstrap.yml
           python scripts/validate_data.py
           git config user.name "github-actions[bot]"
