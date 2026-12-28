@@ -585,3 +585,34 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 .nav-item small{font-weight:600;letter-spacing:normal}
 @media(max-width:640px){.home-masthead-copy h1,.calendar-masthead h1{font-size:clamp(36px,10vw,54px);line-height:1.08}.home-event-copy h3,.calendar-row-copy h3{font-size:14px;line-height:1.35}.home-event-copy p,.calendar-row-copy p,.series-card-body p{font-size:10px;line-height:1.45}.nav-item small{font-size:10px;line-height:1.25}}
 @media(max-width:380px){.home-event-copy h3,.calendar-row-copy h3{font-size:13px}.nav-item small{font-size:9px}}
+
+
+/* LIGHT THEME — surface-aware contrast; keep photographic heroes dark */
+[data-theme="light"]{
+ --muted:#515a65;--faint:#626b76;
+ --glass-fill:rgba(248,250,253,.86);--glass-edge:rgba(65,78,95,.24);
+}
+[data-theme="light"] .bottom-nav{background:var(--glass-fill);border-color:#aab4c1;box-shadow:0 12px 32px #26364a30,inset 0 1px 0 #fff}
+[data-theme="light"] .bottom-nav:after{background:linear-gradient(145deg,#fff8,transparent 55%,#cbd5e133)}
+[data-theme="light"] .nav-item{color:#465261}
+[data-theme="light"] .nav-item.active{color:#17212d;background:rgba(255,255,255,.92);box-shadow:inset 0 0 0 1px #aab4c1,0 3px 12px #26364a22}
+[data-theme="light"] .search,[data-theme="light"] .filter{background:var(--panel);color:var(--ink);border-color:#aeb7c2;color-scheme:light}
+[data-theme="light"] .search::placeholder{color:#515a65;opacity:1}
+[data-theme="light"] .secondary,[data-theme="light"] .icon-btn{color:var(--ink)}
+[data-theme="light"] .detail-tabs button.active{background:var(--accent);color:#fff}
+[data-theme="light"] .feature-race,[data-theme="light"] .weekend-hero,[data-theme="light"] .series-detail-hero{color:#f7f9fc}
+[data-theme="light"] .feature-race :is(h1,h2,h3,strong,.feature-race-mark,.feature-race-action),
+[data-theme="light"] .weekend-hero :is(h1,h2,h3,strong),
+[data-theme="light"] .series-detail-hero :is(h1,h2,h3,strong){color:#fff}
+[data-theme="light"] .feature-race .feature-round,
+[data-theme="light"] .weekend-hero .eyebrow,
+[data-theme="light"] .weekend-hero-top span:last-child{color:#ffd2cc}
+[data-theme="light"] .feature-race-location,
+[data-theme="light"] .feature-race-date span,
+[data-theme="light"] .weekend-hero-copy>p,
+[data-theme="light"] .weekend-hero-top,
+[data-theme="light"] .weekend-hero-foot{color:#e2e7ee}
+[data-theme="light"] .feature-race .secondary,
+[data-theme="light"] .weekend-hero .secondary,
+[data-theme="light"] .series-detail-hero .secondary{color:#fff;background:rgba(16,23,34,.84);border-color:#aab5c5}
+[data-theme="light"] .layout-panel img,[data-theme="light"] .track-config-media{background:radial-gradient(ellipse at center,#252c37,#0c1016 78%)}
