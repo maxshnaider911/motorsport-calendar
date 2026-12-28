@@ -1,0 +1,21 @@
+{
+  "id": "./new-year.html",
+  "name": "Новогодний отсчёт",
+  "short_name": "Новый год",
+  "description": "Уютный новогодний отсчёт с анимированным камином.",
+  "lang": "ru-RU",
+  "start_url": "./new-year.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17100d",
+  "theme_color": "#17100d",
+  "icons": [
+    {
+      "src": "./assets/new-year-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
