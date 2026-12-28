@@ -29,7 +29,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-australia-pending",
+          "seriesId": "gtwc-australia",
+          "label": "GTWC-AUSTRALIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-002",
@@ -51,12 +61,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmelbournedetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/australia",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Melbourne%20Grand%20Prix%20Circuit%2C%20March%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Melbourne_Grand_Prix_Circuit%2C_March_22%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmelbournedetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/australia",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-003",
@@ -83,7 +104,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "formula-e-pending",
+          "seriesId": "formula-e",
+          "label": "Formula E · конфигурация 2027",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-004",
@@ -107,12 +138,32 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmexicocitydetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/mexico",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aut%C3%B3dromo%20Hermanos%20Rodr%C3%ADguez%2C%20June%204%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez%2C_June_4%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmexicocitydetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/mexico",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · схема предыдущего сезона",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/49LOumMoZME34pDPFN3QRR/49bef6d891bf0f9735d6f5e8b48bee9d/mexico-city-circuit-map.png?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-mexico-city-e-prix-circuit-look-like",
+          "status": "reference",
+          "note": "Официальная схема Formula E сезона 2025/26. Не подтверждена для сезона 2026/27."
+        }
+      ]
     },
     {
       "id": "track-005",
@@ -134,12 +185,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackalgarveinternationalcircuitdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/portugal",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackalgarveinternationalcircuitdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/portugal",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-006",
@@ -164,12 +226,31 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://www.fiawec.com/uploads/2026-tracks-rvb-imola-69c144c0b3c82137964388.png",
+      "layoutSource": "https://www.fiawec.com/en/race/6-hours-of-imola-2027",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема WEC. Для 2027 подтверждена страница этапа: 4,909 км и 21 поворот.",
+      "layouts": [
+        {
+          "id": "wec-2027",
+          "seriesId": "wec",
+          "label": "WEC · 2027",
+          "imageUrl": "https://www.fiawec.com/uploads/2026-tracks-rvb-imola-69c144c0b3c82137964388.png",
+          "sourceUrl": "https://www.fiawec.com/en/race/6-hours-of-imola-2027",
+          "status": "official",
+          "note": "Официальная схема WEC. Для 2027 подтверждена страница этапа: 4,909 км и 21 поворот."
+        },
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-007",
@@ -193,12 +274,31 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackinterlagosdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/brazil",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aut%C3%B3dromo%20Jos%C3%A9%20Carlos%20Pace%2C%20July%203%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace%2C_July_3%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackinterlagosdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/brazil",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "wec-pending",
+          "seriesId": "wec",
+          "label": "WEC · конфигурация 2027",
+          "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-008",
@@ -220,12 +320,31 @@
       "corners": 11,
       "firstGp": 1950,
       "description": "Монца — скоростной автодром в Королевском парке. Длинные прямые, низкая прижимная сила и жёсткие торможения перед шиканами — характерные черты трассы, известной как «Храм скорости».",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Monza%20track%20map.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Monza_track_map.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmonzadetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/italy",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Autodromo%20Nazionale%20Monza%2C%20April%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_Monza%2C_April_22%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/italy-autodromo-nazionalemonza.FiJN1jnQlRLeHqOxIt13m",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmonzadetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/italy",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monza%20track%20map.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monza_track_map.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ]
     },
     {
       "id": "track-009",
@@ -250,12 +369,39 @@
       "corners": 15,
       "firstGp": 2004,
       "description": "Автодром в Сахире построен посреди пустынного ландшафта. Длинные прямые чередуются с тяжёлыми торможениями и медленными поворотами — это делает важными стабильность задней оси и работу с шинами.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20F1%20CourseLayout%20Bahrain.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:2022_F1_CourseLayout_Bahrain.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksakhirdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/bahrain",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahrain%20International%20Circuit%2C%20November%202%2C%202017%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit%2C_November_2%2C_2017_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/bahrain-bahrain-international-circuit-sakhir",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksakhirdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/bahrain",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20F1%20CourseLayout%20Bahrain.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_F1_CourseLayout_Bahrain.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        },
+        {
+          "id": "wec-pending",
+          "seriesId": "wec",
+          "label": "WEC · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/information/bahrain-bahrain-international-circuit-sakhir",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-010",
@@ -277,12 +423,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackbakudetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/azerbaijan",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Baku%20City%20Circuit%2C%20April%209%2C%202018%20SkySat.jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Baku_City_Circuit%2C_April_9%2C_2018_SkySat.jpg",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackbakudetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/azerbaijan",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-011",
@@ -309,7 +466,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-012",
@@ -336,7 +503,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-asia-pending",
+          "seriesId": "gtwc-asia",
+          "label": "GTWC-ASIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-013",
@@ -365,7 +542,25 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "formula-e-pending",
+          "seriesId": "formula-e",
+          "label": "Formula E · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-014",
@@ -392,7 +587,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/07/02/CTMP-2026-v2-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        }
+      ]
     },
     {
       "id": "track-015",
@@ -419,7 +625,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-asia-pending",
+          "seriesId": "gtwc-asia",
+          "label": "GTWC-ASIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-016",
@@ -432,14 +648,12 @@
       "type": "circuit",
       "typeLabel": "Постоянный автодром",
       "eventIds": [
-        "f1-2027-r15",
         "gtwc-2027-27"
       ],
       "seriesIds": [
-        "f1",
         "gtwc-europe"
       ],
-      "eventsCount": 2,
+      "eventsCount": 1,
       "lengthKm": null,
       "corners": null,
       "firstGp": null,
@@ -449,7 +663,25 @@
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20Barcelona-Catalunya%2C%20April%2019%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_Barcelona-Catalunya%2C_April_19%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "f1-pending",
+          "seriesId": "f1",
+          "label": "Formula 1 · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-017",
@@ -476,7 +708,26 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.24h-lemans.com/en",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027.",
+      "layouts": [
+        {
+          "id": "lemans-2026",
+          "seriesId": "wec",
+          "label": "24 Hours of Le Mans · 2026",
+          "pdfUrl": "https://assets.lemans.org/explorer/pdf/courses/2026/24-heures-du-mans/spotter-le-mans-2026.pdf#page=5",
+          "sourceUrl": "https://www.24h-lemans.com/en/practical-info/experience/map-of-the-circuit",
+          "status": "reference",
+          "note": "Официальная схема автодрома из Spotter Guide 2026. Организатор ещё не опубликовал карты Le Mans 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20la%20Sarthe%20track%20map-ru.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circuit_de_la_Sarthe_track_map-ru.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ]
     },
     {
       "id": "track-018",
@@ -500,12 +751,40 @@
       "corners": 19,
       "firstGp": 1950,
       "description": "Городская трасса проходит по узким улицам княжества. Здесь особенно важны точность пилотирования, квалификация и работа с трафиком: возможности для обгонов ограничены.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Carlo%20Formula%201%20track%20map.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Formula_1_track_map.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontecarlodetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/monaco",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20Monaco%2C%20April%201%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_Monaco%2C_April_1%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/monaco-circuit-de-monaco-monte-carlo.2ZWRtIcSI6ZzVGX1uGRpkJ",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontecarlodetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/monaco",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · 2027",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3XR6rFTUmawciZptX7DRN1/7dfe3434ac0dc022241d23532f76a41d/Screenshot_2026-12-16_at_12.40.55.png?f=face&fit=fill&fm=webp&h=1022&q=75&w=1400",
+          "sourceUrl": "https://www.fiaformulae.com/en/monaco",
+          "status": "official",
+          "note": "Официальная карта конфигурации Formula E для этапа в Монако 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Carlo%20Formula%201%20track%20map.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Formula_1_track_map.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ]
     },
     {
       "id": "track-019",
@@ -532,12 +811,47 @@
       "corners": 19,
       "firstGp": 1950,
       "description": "Спа-Франкоршам расположен в Арденнах и отличается перепадами высот, быстрыми дугами и переменчивой погодой. Среди самых известных участков — подъём Eau Rouge–Raidillon и длинная прямая Kemmel.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Spa-Francorchamps%20of%20Belgium.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Spa-Francorchamps_of_Belgium.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspafrancorchampsdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/belgium",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20Spa-Francorchamps%2C%20April%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_Spa-Francorchamps%2C_April_22%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/belgium-circuit-de-spa-francorchamps.3LltuYaAXVRU8iezEsjzGw",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspafrancorchampsdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/belgium",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spa-Francorchamps%20of%20Belgium.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spa-Francorchamps_of_Belgium.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        },
+        {
+          "id": "wec-pending",
+          "seriesId": "wec",
+          "label": "WEC · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/information/belgium-circuit-de-spa-francorchamps.3LltuYaAXVRU8iezEsjzGw",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/information/belgium-circuit-de-spa-francorchamps.3LltuYaAXVRU8iezEsjzGw",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-020",
@@ -559,12 +873,31 @@
       "corners": 14,
       "firstGp": 1978,
       "description": "Полуостровная трасса на острове Нотр-Дам в Монреале — скоростной stop-and-go автодром с длинными прямыми, тяжёлыми торможениями и знаменитой «Стеной чемпионов».",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Gilles%20Villeneuve.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontrealdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/canada",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Gilles-Villeneuve%2C%20May%2029%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles-Villeneuve%2C_May_29%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/canada-circuit-de-gilles-villeneuve-montreal.3ootdKogPeMEGqcNpleNrN",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontrealdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/canada",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Gilles%20Villeneuve.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ]
     },
     {
       "id": "track-021",
@@ -593,12 +926,47 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackaustindetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/united-states",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20of%20the%20Americas%2C%20April%2022%2C%202018%20SkySat%20(cropped2).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_of_the_Americas%2C_April_22%2C_2018_SkySat_(cropped2).jpg",
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackaustindetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/united-states",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "formula-e-pending",
+          "seriesId": "formula-e",
+          "label": "Formula E · конфигурация 2027",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "wec-pending",
+          "seriesId": "wec",
+          "label": "WEC · конфигурация 2027",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-022",
@@ -625,7 +993,18 @@
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Paul%20Ricard%2C%20April%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_Paul_Ricard%2C_April_22%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-2026",
+          "seriesId": "gtwc-europe",
+          "label": "GT World Challenge · 2026",
+          "pdfUrl": "https://www.circuitpaulricard.com/images/plans/LAYOUT%20-%20Circuit%20Paul%20Ricard%20-2026%20-%20v5.pdf",
+          "sourceUrl": "https://www.circuitpaulricard.com/en/the-circuit/tracks-facilities",
+          "status": "reference",
+          "note": "Официальный план Circuit Paul Ricard на 2026 год; конкретный вариант трассы зависит от конфигурации уик-энда."
+        }
+      ]
     },
     {
       "id": "track-023",
@@ -655,7 +1034,33 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-circuit-zandvoort.3yxmn4LiWkbNTKpad7IRSo",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027.",
+      "layouts": [
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zandvoort.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zandvoort.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        },
+        {
+          "id": "formula-e-pending",
+          "seriesId": "formula-e",
+          "label": "Formula E · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-circuit-zandvoort.3yxmn4LiWkbNTKpad7IRSo",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-circuit-zandvoort.3yxmn4LiWkbNTKpad7IRSo",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-024",
@@ -682,7 +1087,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "formula-e-pending",
+          "seriesId": "formula-e",
+          "label": "Formula E · конфигурация 2027",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-025",
@@ -710,7 +1125,26 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.daytonainternationalspeedway.com/",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/01/15/Daytona-Rolex-2026-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daytona%20International%20Speedway%20Road%20Course%202024.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daytona_International_Speedway_Road_Course_2024.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ]
     },
     {
       "id": "track-026",
@@ -737,7 +1171,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/05/20/DETROIT-GP-2026-IMSA-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        }
+      ]
     },
     {
       "id": "track-027",
@@ -762,12 +1207,31 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://www.fiawec.com/uploads/2024-tracks-rvb-fuji-b-9df96f-68f02076660b1690948968.png",
+      "layoutSource": "https://www.fiawec.com/en/race/6-hours-of-fuji-2027",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема трассы WEC; страница этапа 2027 подтверждает длину 4,563 км и 16 поворотов.",
+      "layouts": [
+        {
+          "id": "wec-2027",
+          "seriesId": "wec",
+          "label": "WEC · схема автодрома",
+          "imageUrl": "https://www.fiawec.com/uploads/2024-tracks-rvb-fuji-b-9df96f-68f02076660b1690948968.png",
+          "sourceUrl": "https://www.fiawec.com/en/race/6-hours-of-fuji-2027",
+          "status": "official",
+          "note": "Официальная схема трассы WEC; страница этапа 2027 подтверждает длину 4,563 км и 16 поворотов."
+        },
+        {
+          "id": "gtwc-asia-pending",
+          "seriesId": "gtwc-asia",
+          "label": "GTWC-ASIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-028",
@@ -794,7 +1258,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "formula-e-pending",
+          "seriesId": "formula-e",
+          "label": "Formula E · конфигурация 2027",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-029",
@@ -818,12 +1292,39 @@
       "corners": 14,
       "firstGp": 1986,
       "description": "Хунгароринг — извилистая трасса недалеко от Будапешта. Короткие прямые и последовательности поворотов требуют хорошего сцепления и стабильного поведения машины в медленных и среднескоростных секциях.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungaroring.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Hungaroring.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackhungaroringdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/hungary",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungaroring%2C%20April%2028%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Hungaroring%2C_April_28%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackhungaroringdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/hungary",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungaroring.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hungaroring.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        },
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-030",
@@ -852,7 +1353,26 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/09/09/Indianapolis-2026-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        },
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-031",
@@ -874,12 +1394,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackistanbuldetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/turkey",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackistanbuldetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/turkey",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-032",
@@ -903,12 +1434,32 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackjeddahdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/saudi-arabia",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackjeddahdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/saudi-arabia",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · схема предыдущего сезона",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4UxNN9yVumHrpGNwJoadam/7f4722a78a37070a74be7e532c444798/jeddah-circuit-map.png?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-jeddah-e-prix-circuit-look-like",
+          "status": "reference",
+          "note": "Короткая конфигурация Formula E (2025/26); существенно отличается от полной конфигурации F1. Схема 2026/27 ещё не подтверждена."
+        }
+      ]
     },
     {
       "id": "track-033",
@@ -930,12 +1481,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklasvegasdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/las-vegas",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklasvegasdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/las-vegas",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-034",
@@ -960,12 +1522,32 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklusaildetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/qatar",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklusaildetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/qatar",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "wec-2027",
+          "seriesId": "wec",
+          "label": "WEC · схема автодрома",
+          "imageUrl": "https://www.fiawec.com/uploads/2024-tracks-rvb-qatar-b-94f2c2-68f0207d80b05388868796.png",
+          "sourceUrl": "https://www.fiawec.com/en/race/qatar-1812km-2027",
+          "status": "official",
+          "note": "Официальная схема WEC. Страница этапа 2027 указывает 5,38 км и 16 поворотов."
+        }
+      ]
     },
     {
       "id": "track-035",
@@ -992,7 +1574,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-036",
@@ -1014,12 +1606,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksingaporedetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/singapore",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina%20Bay%20Street%20Circuit%2C%20May%208%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Street_Circuit%2C_May_8%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksingaporedetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/singapore",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-037",
@@ -1043,12 +1646,32 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmiamidetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/miami",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmiamidetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/miami",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · схема предыдущего сезона",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5TnH322DbqN6Zz4C0MX3pz/1ea493fb2dd2dd033958379d8271a0fd/miami-circuit-map-formula-e-2026.webp?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-miami-e-prix-circuit-look-like",
+          "status": "reference",
+          "note": "Официальная конфигурация Formula E 2025/26; не подтверждена для следующего этапа."
+        }
+      ]
     },
     {
       "id": "track-038",
@@ -1077,7 +1700,26 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/09/23/Atlanta-2026-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        },
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-039",
@@ -1104,7 +1746,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-040",
@@ -1131,7 +1783,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-australia-pending",
+          "seriesId": "gtwc-australia",
+          "label": "GTWC-AUSTRALIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-041",
@@ -1158,7 +1820,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-europe-pending",
+          "seriesId": "gtwc-europe",
+          "label": "GTWC-EUROPE · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-042",
@@ -1180,12 +1852,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://www.phillipislandcircuit.com.au/wp-content/uploads/2024/09/2024-Circuit-Map.jpg",
+      "layoutSource": "https://www.phillipislandcircuit.com.au/circuit-info/circuit-map/",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная карта автодрома 2024 года; использовать как справочную до публикации схемы конкретного этапа 2027.",
+      "layouts": [
+        {
+          "id": "official-2024",
+          "seriesId": "gtwc-australia",
+          "label": "Phillip Island · карта автодрома",
+          "imageUrl": "https://www.phillipislandcircuit.com.au/wp-content/uploads/2024/09/2024-Circuit-Map.jpg",
+          "sourceUrl": "https://www.phillipislandcircuit.com.au/circuit-info/circuit-map/",
+          "status": "reference",
+          "note": "Официальная карта автодрома 2024 года; использовать как справочную до публикации схемы конкретного этапа 2027."
+        }
+      ]
     },
     {
       "id": "track-043",
@@ -1212,7 +1895,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-australia-pending",
+          "seriesId": "gtwc-australia",
+          "label": "GTWC-AUSTRALIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-044",
@@ -1234,12 +1927,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspielbergdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/austria",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Bull%20Ring%2C%20April%2018%2C%202018%20SkySat.jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Red_Bull_Ring%2C_April_18%2C_2018_SkySat.jpg",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspielbergdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/austria",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        }
+      ]
     },
     {
       "id": "track-045",
@@ -1268,7 +1972,26 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/07/28/Elkhart-2026-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        },
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-046",
@@ -1295,7 +2018,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/03/11/Sebring-2026-v2-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        }
+      ]
     },
     {
       "id": "track-047",
@@ -1322,7 +2056,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-asia-pending",
+          "seriesId": "gtwc-asia",
+          "label": "GTWC-ASIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-048",
@@ -1348,12 +2092,40 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackshanghaidetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/china",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai%20International%20Circuit%2C%20April%207%2C%202018%20SkySat.jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Shanghai_International_Circuit%2C_April_7%2C_2018_SkySat.jpg",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackshanghaidetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/china",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · схема предыдущего сезона",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1KuhTdlPgAPBhwnGCOPKdu/a874bef827b72d2ee7b16742d168c146/shanghai-circuit-map.webp?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-shanghai-e-prix-look-like",
+          "status": "reference",
+          "note": "Официальная укороченная конфигурация Formula E 2025/26; не смешивать с полной конфигурацией F1."
+        },
+        {
+          "id": "gtwc-asia-pending",
+          "seriesId": "gtwc-asia",
+          "label": "GTWC-ASIA · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-049",
@@ -1380,7 +2152,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gt-2021",
+          "seriesId": "gtwc-australia",
+          "label": "The Bend · GT Circuit 7,77 км",
+          "pdfUrl": "https://750550a1-9745-45e5-839e-189750447ccb.filesusr.com/ugd/ec040b_8462d46e00e0480b8d5f501d4a87a345.pdf",
+          "sourceUrl": "https://www.thebend.com.au/motor-racing-circuit",
+          "status": "reference",
+          "note": "Официальная карта GT-конфигурации The Bend; документ 2021 года. Серия должна подтвердить выбор конфигурации для этапа."
+        }
+      ]
     },
     {
       "id": "track-050",
@@ -1404,12 +2187,39 @@
       "corners": 18,
       "firstGp": 1950,
       "description": "Сильверстоун построен на территории бывшего аэродрома. Быстрые связки Maggots–Becketts–Chapel требуют точного баланса и высокой аэродинамической эффективности.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Silverstone.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Circuit_Silverstone.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksilverstonedetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/great-britain",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Silverstone%20Circuit%2C%20July%202%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit%2C_July_2%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/great-britain-silverstone",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksilverstonedetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/great-britain",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Silverstone.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circuit_Silverstone.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        },
+        {
+          "id": "wec-pending",
+          "seriesId": "wec",
+          "label": "WEC · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/information/great-britain-silverstone",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-051",
@@ -1436,7 +2246,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-052",
@@ -1463,7 +2283,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/04/08/Long-Beach-2026-v2-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        }
+      ]
     },
     {
       "id": "track-053",
@@ -1488,12 +2319,39 @@
       "corners": 18,
       "firstGp": 1987,
       "description": "Сузука известна уникальной конфигурацией в форме восьмёрки с пересечением трассы на мосту. Быстрые связки, включая S-кривые первого сектора, требуют точного ритма и баланса.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzuka%20circuit%20map--2005.svg?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Suzuka_circuit_map--2005.svg",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksuzukadetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/japan",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzuka%20International%20Racing%20Course%2C%20July%2010%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Suzuka_International_Racing_Course%2C_July_10%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/information/japan-suzuka-international-racing-course.2XjOiKgIHRRBVVpp5N3S5t",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksuzukadetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/japan",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzuka%20circuit%20map--2005.svg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuka_circuit_map--2005.svg",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        },
+        {
+          "id": "gtwc-asia-pending",
+          "seriesId": "gtwc-asia",
+          "label": "GTWC-ASIA · конфигурация 2027",
+          "sourceUrl": "https://www.formula1.com/en/information/japan-suzuka-international-racing-course.2XjOiKgIHRRBVVpp5N3S5t",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-054",
@@ -1520,7 +2378,17 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "gtwc-australia-pending",
+          "seriesId": "gtwc-australia",
+          "label": "GTWC-AUSTRALIA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-055",
@@ -1542,12 +2410,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/6lA5K8yRhHYRfNDE3toHrb/1a40c45bad6c6ce51c508263bd36e472/berlin-circuit-map-1-.webp?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+      "layoutSource": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-berlin-e-prix-circuit-look-like",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная конфигурация Formula E 2025/26; схема сезона 2026/27 не подтверждена.",
+      "layouts": [
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · схема предыдущего сезона",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/6lA5K8yRhHYRfNDE3toHrb/1a40c45bad6c6ce51c508263bd36e472/berlin-circuit-map-1-.webp?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-berlin-e-prix-circuit-look-like",
+          "status": "reference",
+          "note": "Официальная конфигурация Formula E 2025/26; схема сезона 2026/27 не подтверждена."
+        }
+      ]
     },
     {
       "id": "track-056",
@@ -1569,12 +2448,23 @@
       "corners": null,
       "firstGp": null,
       "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3FNluRWoqZGaI9RQ4Me8EL/029f869c1617acca27318af62be82771/tokyo-track-map-26.webp?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+      "layoutSource": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-tokyo-e-prix-look-like",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Официальная конфигурация Formula E 2025/26; схема сезона 2026/27 не подтверждена.",
+      "layouts": [
+        {
+          "id": "formula-e",
+          "seriesId": "formula-e",
+          "label": "Formula E · схема предыдущего сезона",
+          "imageUrl": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3FNluRWoqZGaI9RQ4Me8EL/029f869c1617acca27318af62be82771/tokyo-track-map-26.webp?f=face&fit=fill&fm=webp&h=1152&q=75&w=2048",
+          "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-tokyo-e-prix-look-like",
+          "status": "reference",
+          "note": "Официальная конфигурация Formula E 2025/26; схема сезона 2026/27 не подтверждена."
+        }
+      ]
     },
     {
       "id": "track-057",
@@ -1601,7 +2491,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/08/12/VIR-2026-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        }
+      ]
     },
     {
       "id": "track-058",
@@ -1630,7 +2531,26 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/06/17/Watkins-Glen-2026-v2-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        },
+        {
+          "id": "gtwc-america-pending",
+          "seriesId": "gtwc-america",
+          "label": "GTWC-AMERICA · конфигурация 2027",
+          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "status": "pending",
+          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ]
     },
     {
       "id": "track-059",
@@ -1657,7 +2577,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layouts": [
+        {
+          "id": "imsa-2026",
+          "seriesId": "imsa",
+          "label": "IMSA · 2026 (справочная)",
+          "pdfUrl": "https://www.imsa.com/wp-content/uploads/sites/32/2026/04/22/WRLS-2026-Track-Map.pdf",
+          "sourceUrl": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+          "status": "reference",
+          "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
+        }
+      ]
     },
     {
       "id": "track-060",
@@ -1679,12 +2610,31 @@
       "corners": 16,
       "firstGp": 2009,
       "description": "Яс-Марина расположена на острове Яс в Абу-Даби. Трасса проходит рядом с мариной и комплексом отеля, а гонки часто стартуют при дневном свете и завершаются уже в темноте.",
-      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Yas%20Marina%20Circuit.png?width=1280",
-      "layoutSource": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackyasmarinadetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/united-arab-emirates",
       "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Yas%20Marina%20Circuit%2C%20October%2012%2C%202018%20SkySat%20(cropped).jpg?width=1280",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit%2C_October_12%2C_2018_SkySat_(cropped).jpg",
       "sourceUrl": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf",
-      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+      "layoutNote": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackyasmarinadetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/united-arab-emirates",
+          "status": "official",
+          "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
+        },
+        {
+          "id": "existing-reference",
+          "label": "Справочная схема",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yas%20Marina%20Circuit.png?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png",
+          "status": "reference",
+          "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ]
     },
     {
       "id": "track-061",
@@ -1711,7 +2661,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-eko-acropolis-rally-greece-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-eko-acropolis-rally-greece-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-062",
@@ -1738,7 +2699,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-italia-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-italia-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-063",
@@ -1765,7 +2737,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-islas-canarias-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-islas-canarias-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-064",
@@ -1792,7 +2775,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-safari-rally-kenya-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-safari-rally-kenya-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-065",
@@ -1819,7 +2813,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-066",
@@ -1846,7 +2851,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-del-paraguay-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-del-paraguay-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-067",
@@ -1873,7 +2889,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-saudi-arabia-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-saudi-arabia-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-068",
@@ -1900,7 +2927,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-hankook-rally-us-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-hankook-rally-us-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-069",
@@ -1927,7 +2965,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-sweden-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-sweden-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-070",
@@ -1954,7 +3003,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-croatia-rally-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-croatia-rally-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-071",
@@ -1981,7 +3041,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-chile-bio-bio-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-chile-bio-bio-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-072",
@@ -2008,7 +3079,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-rally-scotland-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-rally-scotland-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-073",
@@ -2035,7 +3117,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-delfi-rally-estonia-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-delfi-rally-estonia-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-074",
@@ -2062,7 +3155,18 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-secto-rally-finland-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-secto-rally-finland-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
     },
     {
       "id": "track-075",
@@ -2089,7 +3193,57 @@
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно.",
+      "layouts": [
+        {
+          "id": "wrc-2027",
+          "seriesId": "wrc",
+          "label": "WRC · маршрут ралли 2027",
+          "routeUrl": "https://www.wrc.com/en/events/wrc-forum8-rally-japan-2027",
+          "sourceUrl": "https://www.wrc.com/en/events/wrc-forum8-rally-japan-2027",
+          "status": "pending",
+          "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ]
+    },
+    {
+      "id": "track-076",
+      "name": "Madring",
+      "aliases": [
+        "Madring",
+        "Madrid Grand Prix Circuit"
+      ],
+      "country": "Испания",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "f1-2027-r15"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": 5.414,
+      "corners": 22,
+      "firstGp": 2026,
+      "description": "Городская конфигурация Madring в Мадриде. Для Гран-при Испании 2027 официальная страница Formula 1 указывает длину 5,414 км и 22 поворота.",
+      "layoutImage": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmadringdetailed.webp",
+      "layoutSource": "https://www.formula1.com/en/racing/2027/spain",
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.formula1.com/en/racing/2027/spain",
+      "layoutNote": "Официальная схема Formula 1 для Гран-при Испании 2027.",
+      "layouts": [
+        {
+          "id": "f1-2027",
+          "seriesId": "f1",
+          "label": "Formula 1 · 2027",
+          "imageUrl": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmadringdetailed.webp",
+          "sourceUrl": "https://www.formula1.com/en/racing/2027/spain",
+          "status": "official",
+          "note": "Официальная конфигурация Madring для Гран-при Испании 2027."
+        }
+      ]
     }
   ]
 }
