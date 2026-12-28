@@ -1,0 +1,1011 @@
+{
+  "updatedAt": "2026-12-28",
+  "season": 2026,
+  "results": [
+    {
+      "seriesId": "f1",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Kimi Antonelli",
+              "points": 442,
+              "team": "Mercedes"
+            },
+            {
+              "position": 2,
+              "name": "Max Verstappen",
+              "points": 341,
+              "team": "Red Bull Racing"
+            },
+            {
+              "position": 3,
+              "name": "George Russell",
+              "points": 294,
+              "team": "Mercedes"
+            },
+            {
+              "position": 4,
+              "name": "Lando Norris",
+              "points": 284,
+              "team": "McLaren"
+            },
+            {
+              "position": 5,
+              "name": "Lewis Hamilton",
+              "points": 283,
+              "team": "Ferrari"
+            },
+            {
+              "position": 6,
+              "name": "Charles Leclerc",
+              "points": 262,
+              "team": "Ferrari"
+            },
+            {
+              "position": 7,
+              "name": "Oscar Piastri",
+              "points": 200,
+              "team": "McLaren"
+            },
+            {
+              "position": 8,
+              "name": "Isack Hadjar",
+              "points": 130,
+              "team": "Red Bull Racing"
+            },
+            {
+              "position": 9,
+              "name": "Liam Lawson",
+              "points": 91,
+              "team": "Racing Bulls"
+            },
+            {
+              "position": 10,
+              "name": "Pierre Gasly",
+              "points": 54,
+              "team": "Alpine"
+            }
+          ]
+        },
+        {
+          "title": "Кубок конструкторов",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Mercedes",
+              "points": 736
+            },
+            {
+              "position": 2,
+              "name": "Ferrari",
+              "points": 545
+            },
+            {
+              "position": 3,
+              "name": "Red Bull Racing",
+              "points": 485
+            },
+            {
+              "position": 4,
+              "name": "McLaren",
+              "points": 484
+            },
+            {
+              "position": 5,
+              "name": "Racing Bulls",
+              "points": 116
+            },
+            {
+              "position": 6,
+              "name": "Alpine",
+              "points": 89
+            },
+            {
+              "position": 7,
+              "name": "Haas F1 Team",
+              "points": 32
+            },
+            {
+              "position": 8,
+              "name": "Audi",
+              "points": 29
+            },
+            {
+              "position": 9,
+              "name": "Williams",
+              "points": 16
+            },
+            {
+              "position": 10,
+              "name": "Aston Martin",
+              "points": 7
+            },
+            {
+              "position": 11,
+              "name": "Cadillac",
+              "points": 0
+            }
+          ]
+        }
+      ],
+      "source": "https://www.formula1.com/en/results/2026/drivers",
+      "sourceLabel": "Официальные итоговые таблицы F1 2026"
+    },
+    {
+      "seriesId": "wec",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Чемпионат мира производителей Hypercar",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Toyota",
+              "points": 215
+            },
+            {
+              "position": 2,
+              "name": "BMW",
+              "points": 172
+            },
+            {
+              "position": 3,
+              "name": "Ferrari",
+              "points": 150
+            },
+            {
+              "position": 4,
+              "name": "Cadillac",
+              "points": 143
+            },
+            {
+              "position": 5,
+              "name": "Alpine",
+              "points": 122
+            },
+            {
+              "position": 6,
+              "name": "Aston Martin",
+              "points": 58
+            },
+            {
+              "position": 7,
+              "name": "Peugeot",
+              "points": 42
+            },
+            {
+              "position": 8,
+              "name": "Genesis",
+              "points": 14
+            }
+          ]
+        },
+        {
+          "title": "Зачёт экипажей Hypercar",
+          "rows": [
+            {
+              "position": 1,
+              "name": "#8 Brendon Hartley / Ryō Hirakawa / Sébastien Buemi",
+              "points": 115
+            },
+            {
+              "position": 2,
+              "name": "#7 Kamui Kobayashi / Mike Conway / Nyck de Vries",
+              "points": 97
+            },
+            {
+              "position": 3,
+              "name": "#15 Kevin Magnussen / Raffaele Marciello",
+              "points": 85
+            },
+            {
+              "position": 4,
+              "name": "#38 Earl Bamber / Sébastien Bourdais",
+              "points": 81
+            },
+            {
+              "position": 5,
+              "name": "#20 René Rast / Robin Frijns",
+              "points": 81
+            }
+          ]
+        }
+      ],
+      "source": "https://www.fiawec.com/en/season/2026",
+      "sourceLabel": "Официальные таблицы FIA WEC 2026"
+    },
+    {
+      "seriesId": "imsa",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "GTP · зачёт команд / экипажей",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Cadillac Whelen · №31",
+              "points": 3020
+            },
+            {
+              "position": 2,
+              "name": "Acura Meyer Shank Racing · №93",
+              "points": 2723
+            },
+            {
+              "position": 3,
+              "name": "Porsche Penske Motorsport · №6",
+              "points": 2709
+            },
+            {
+              "position": 4,
+              "name": "BMW M Team WRT · №24",
+              "points": 2650
+            },
+            {
+              "position": 5,
+              "name": "Porsche Penske Motorsport · №7",
+              "points": 2638
+            }
+          ]
+        }
+      ],
+      "source": "https://www.imsa.com/weathertech/standings",
+      "sourceLabel": "Официальная таблица IMSA WeatherTech 2026 · GTP"
+    },
+    {
+      "seriesId": "gtwc-europe",
+      "status": "partial",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Общий зачёт пилотов · топ-3",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Lucas Auer / Maro Engel"
+            },
+            {
+              "position": 2,
+              "name": "Ricardo Feller / Bastian Buus"
+            },
+            {
+              "position": 3,
+              "name": "Kelvin van der Linde / Charles Weerts"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.gt-world-challenge-europe.com/standings?filter_standing_type=0_0_drivers",
+      "sourceLabel": "Официальная таблица GTWC Europe 2026"
+    },
+    {
+      "seriesId": "gtwc-america",
+      "status": "partial",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Подтверждённый итог сезона",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Porsche (победитель глобального зачёта; континентальная серия — отдельный зачёт)",
+              "points": ""
+            }
+          ]
+        }
+      ],
+      "source": "https://www.gt-world-challenge-europe.com/news/3352/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide?filter_team_news=0",
+      "sourceLabel": "Итоги GT World Challenge Global 2026"
+    },
+    {
+      "seriesId": "gtwc-asia",
+      "status": "partial",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Подтверждённый итог сезона",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Lu Wei (чемпион GTWC Asia)",
+              "points": ""
+            }
+          ]
+        }
+      ],
+      "source": "https://www.gt-world-challenge-europe.com/news/3352/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide?filter_team_news=0",
+      "sourceLabel": "Итоги GT World Challenge Global 2026"
+    },
+    {
+      "seriesId": "gtwc-australia",
+      "status": "partial",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Подтверждённые итоги сезона",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Brad Schumacher (чемпион GTWC Australia)",
+              "points": ""
+            }
+          ]
+        },
+        {
+          "title": "Производители",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Audi Sport (лидер производителей в Австралии)"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.gt-world-challenge-europe.com/news/3352/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide?filter_team_news=0",
+      "sourceLabel": "Итоги GT World Challenge Global 2026"
+    },
+    {
+      "seriesId": "f2",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Alexander Dunne",
+              "points": 241
+            },
+            {
+              "position": 2,
+              "name": "Nikola Tsolov",
+              "points": 220
+            },
+            {
+              "position": 3,
+              "name": "Rafael Câmara",
+              "points": 207
+            },
+            {
+              "position": 4,
+              "name": "Gabriele Minì",
+              "points": 183
+            },
+            {
+              "position": 5,
+              "name": "Noel León",
+              "points": 168
+            }
+          ]
+        },
+        {
+          "title": "Командный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Campos Racing",
+              "points": 388
+            },
+            {
+              "position": 2,
+              "name": "Rodin Motorsport",
+              "points": 359
+            },
+            {
+              "position": 3,
+              "name": "Invicta Racing",
+              "points": 318
+            }
+          ]
+        }
+      ],
+      "source": "https://www.fiaformula2.com/",
+      "sourceLabel": "Официальный сайт FIA Formula 2"
+    },
+    {
+      "seriesId": "f3",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Ugo Ugochukwu",
+              "points": 159
+            },
+            {
+              "position": 2,
+              "name": "Freddie Slater",
+              "points": 145
+            },
+            {
+              "position": 3,
+              "name": "Tuukka Taponen"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.formula1.com/en/latest/article/f3-ugochukwu-is-crowned-2026-champion-as-taponen-earns-maiden-win.7ksMVdTT8EyqtHDCSlLNXW",
+      "sourceLabel": "Итог чемпионата FIA Formula 3 2026"
+    },
+    {
+      "seriesId": "f1-academy",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Чемпион",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Alisha Palmowski",
+              "team": "Red Bull Racing"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.formula1.com/en/latest/article/f1-academy-palmowski-crowned-2026-champion-as-larsen-takes-maiden-victory-in-austin.4AiAv0y5slEikwSUxzQuX4",
+      "sourceLabel": "Официальная новость о чемпионе F1 Academy 2026"
+    },
+    {
+      "seriesId": "indycar",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Alex Palou",
+              "points": 631,
+              "team": "Chip Ganassi Racing"
+            },
+            {
+              "position": 2,
+              "name": "Kyle Kirkwood",
+              "points": 545,
+              "team": "Andretti Global"
+            },
+            {
+              "position": 3,
+              "name": "Christian Lundgaard",
+              "points": 535,
+              "team": "Arrow McLaren"
+            },
+            {
+              "position": 4,
+              "name": "Pato O’Ward",
+              "team": "Arrow McLaren"
+            },
+            {
+              "position": 5,
+              "name": "David Malukas",
+              "team": "Team Penske"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.indycar.com/standings?year=2026",
+      "sourceLabel": "Официальная таблица NTT IndyCar 2026"
+    },
+    {
+      "seriesId": "indy-nxt",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.indynxt.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "super-formula",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://superformula.net/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "freca",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.fia.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "euroformula",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://euroformulaopen.net/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "gb3",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.gb-3.net/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "eurocup-3",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://eurocup3.org/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "elms",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "LMP2",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Griffin Peebles / Grégoire Saucy / Ben Hanley",
+              "team": "United Autosports"
+            }
+          ]
+        },
+        {
+          "title": "LMP2 Pro/Am",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Michael Jensen / Enzo Trulli / Malthe Jakobsen",
+              "team": "Algarve Pro Racing"
+            }
+          ]
+        },
+        {
+          "title": "LMP3",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Paul Lanchère / Alexander Jacoby",
+              "team": "CLX Motorsport"
+            }
+          ]
+        },
+        {
+          "title": "LMGT3",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Blake McDonald / Alec Udell / Charlie Eastwood",
+              "team": "TF Sport"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.europeanlemansseries.com/en/news/a-night-of-champions/13863",
+      "sourceLabel": "Официальные чемпионы классов ELMS 2026"
+    },
+    {
+      "seriesId": "alms",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.asianlemansseries.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "Сезон 2026/27 продолжается; окончательные итоги ещё не определены."
+    },
+    {
+      "seriesId": "lmc",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.lemanscup.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "igtc",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.intercontinentalgtchallenge.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "gt4-europe",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.gt4europeanseries.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "dtm",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Чемпионат пилотов",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Thomas Preining",
+              "team": "Manthey"
+            },
+            {
+              "position": 2,
+              "name": "Maro Engel",
+              "team": "Mercedes-AMG Team Ravenol"
+            },
+            {
+              "position": 3,
+              "name": "Marco Wittmann",
+              "team": "BMW"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.dtm.com/en/news/Ice-cold-in-the-Motodrom-Thomas-Preining-wins-his-second-DTM-title-in-Hockenheim",
+      "sourceLabel": "Итог чемпионата DTM 2026"
+    },
+    {
+      "seriesId": "btcc",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Чемпионские титулы",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Ash Sutton",
+              "team": "NAPA Racing UK"
+            }
+          ]
+        },
+        {
+          "title": "Командный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "NAPA Racing UK"
+            }
+          ]
+        },
+        {
+          "title": "Производители",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Alliance Racing / Ford"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.btcc.net/",
+      "sourceLabel": "Итоги BTCC 2026"
+    },
+    {
+      "seriesId": "tcr-world",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://tcr-worldranking.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "tcr-europe",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://tcr-series.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "super-gt",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://supergt.net/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "nascar-cup",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт · финальная таблица",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Kyle Larson",
+              "points": 2501,
+              "team": "Hendrick Motorsports"
+            },
+            {
+              "position": 2,
+              "name": "Christopher Bell",
+              "points": 2452,
+              "team": "Joe Gibbs Racing"
+            },
+            {
+              "position": 3,
+              "name": "Denny Hamlin",
+              "points": 2445,
+              "team": "Joe Gibbs Racing"
+            },
+            {
+              "position": 4,
+              "name": "Ryan Blaney",
+              "points": 2407,
+              "team": "Team Penske"
+            },
+            {
+              "position": 5,
+              "name": "Tyler Reddick",
+              "points": 2397,
+              "team": "23XI Racing"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.nascar.com/standings/nascar-cup-series/",
+      "sourceLabel": "Официальные финальные таблицы NASCAR Cup 2026"
+    },
+    {
+      "seriesId": "nascar-xfinity",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.nascar.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "nascar-trucks",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.nascar.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "supercars",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Финальная серия · личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Broc Feeney",
+              "points": 5388,
+              "team": "Red Bull Ampol Racing"
+            },
+            {
+              "position": 2,
+              "name": "Matthew Payne",
+              "points": 5345,
+              "team": "Penrite Racing"
+            },
+            {
+              "position": 3,
+              "name": "Brodie Kostecki",
+              "points": 5285,
+              "team": "Shell V-Power Racing Team"
+            },
+            {
+              "position": 4,
+              "name": "Chaz Mostert",
+              "points": 5128,
+              "team": "Mobil1 Optus Racing"
+            }
+          ]
+        }
+      ],
+      "source": "https://www.supercars.com/standings/2026/supercars",
+      "sourceLabel": "Официальная финальная таблица Supercars 2026"
+    },
+    {
+      "seriesId": "wrc",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Elfyn Evans",
+              "points": 243,
+              "team": "Toyota"
+            },
+            {
+              "position": 2,
+              "name": "Oliver Solberg",
+              "points": 238,
+              "team": "Toyota"
+            },
+            {
+              "position": 3,
+              "name": "Sami Pajari",
+              "points": 237,
+              "team": "Toyota"
+            },
+            {
+              "position": 4,
+              "name": "Sébastien Ogier",
+              "points": 189,
+              "team": "Toyota"
+            },
+            {
+              "position": 5,
+              "name": "Adrien Fourmaux",
+              "points": 183,
+              "team": "Hyundai"
+            }
+          ]
+        },
+        {
+          "title": "Зачёт производителей",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Toyota Gazoo Racing WRT",
+              "points": 662
+            },
+            {
+              "position": 2,
+              "name": "Hyundai Shell Mobis World Rally Team",
+              "points": 440
+            }
+          ]
+        }
+      ],
+      "source": "https://www.fia.com/events/world-rally-championship/season-2026/standings",
+      "sourceLabel": "Официальные итоговые таблицы FIA WRC 2026"
+    },
+    {
+      "seriesId": "wrc2",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.wrc.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "erc",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.fiaerc.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "nls",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.nuerburgring-langstrecken-serie.de/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "porsche-supercup",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.porsche.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "porsche-carrera",
+      "status": "not_compiled",
+      "season": 2026,
+      "categories": [],
+      "source": "https://www.porsche.com/",
+      "sourceLabel": "Официальный сайт серии",
+      "note": "В приложение пока не внесена проверенная итоговая таблица за 2026 год. Используй официальный источник для актуальных результатов."
+    },
+    {
+      "seriesId": "formula-e",
+      "status": "final",
+      "season": 2026,
+      "categories": [
+        {
+          "title": "Личный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Pascal Wehrlein",
+              "points": 169,
+              "team": "Porsche"
+            },
+            {
+              "position": 2,
+              "name": "Jake Dennis",
+              "points": 164,
+              "team": "Andretti"
+            },
+            {
+              "position": 3,
+              "name": "Mitch Evans",
+              "points": 160,
+              "team": "Jaguar"
+            }
+          ]
+        },
+        {
+          "title": "Командный зачёт",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Jaguar TCS Racing",
+              "points": 288
+            },
+            {
+              "position": 2,
+              "name": "Porsche Formula E Team",
+              "points": 271
+            },
+            {
+              "position": 3,
+              "name": "Mahindra Racing",
+              "points": 252
+            }
+          ]
+        },
+        {
+          "title": "Производители",
+          "rows": [
+            {
+              "position": 1,
+              "name": "Porsche",
+              "points": 498
+            },
+            {
+              "position": 2,
+              "name": "Jaguar",
+              "points": 400
+            },
+            {
+              "position": 3,
+              "name": "Stellantis",
+              "points": 292
+            }
+          ]
+        }
+      ],
+      "source": "https://newsroom.porsche.com/en_PME/2026/motorsports/pascal-wehrlein-becomes-formula-e-world-champion-with-porsche-again-43066.html",
+      "sourceLabel": "Итоговые таблицы Formula E 2025/26"
+    }
+  ]
+}
