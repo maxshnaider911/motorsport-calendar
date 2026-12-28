@@ -680,6 +680,15 @@
           "sourceUrl": "https://www.formula1.com/en/racing/2027",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "barcelona-reference-2025",
+          "seriesId": "gtwc-europe",
+          "label": "Barcelona-Catalunya · 2025 reference",
+          "pdfUrl": "https://premsa.circuitcat.com/2025/Oficials/2025%20Manual%20del%20Oficial%20de%20Carrera%20%28febrero%29.pdf#page=41",
+          "sourceUrl": "https://www.circuitcat.com/en/rent-speedway/",
+          "status": "reference",
+          "note": "Официальный план Circuit de Barcelona-Catalunya из руководства маршалов 2025. Для 2027 это справочная версия: конкретная конфигурация GTWC должна быть подтверждена отдельно."
         }
       ]
     },
@@ -1755,6 +1764,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "misano-gtwc-reference",
+          "seriesId": "gtwc-europe",
+          "label": "Misano · GTWC reference",
+          "pdfUrl": "https://www.gt-world-challenge-europe.com/documents/notice/2450/180614-Briefing%2BMISANO.pdf#page=22",
+          "sourceUrl": "https://www.gt-world-challenge-europe.com/",
+          "status": "reference",
+          "note": "Архивная официальная схема GTWC (2018), длинная конфигурация 4,226 км / 16 поворотов. Не считать подтверждённой схемой этапа 2027."
         }
       ]
     },
@@ -2065,6 +2083,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "sepang-official-reference",
+          "seriesId": "gtwc-asia",
+          "label": "Sepang · официальная схема автодрома",
+          "pdfUrl": "https://www.sepangcircuit.com/media/wysiwyg/pdf/Daily_Safety_Briefing.pdf#page=3",
+          "sourceUrl": "https://www.sepangcircuit.com/",
+          "status": "reference",
+          "note": "Официальная схема Sepang International Circuit из материалов автодрома. Стандартная трасса: 5,5 км и 15 поворотов; проверить перед конкретным этапом."
         }
       ]
     },
@@ -2255,6 +2282,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "sonoma-official-reference",
+          "seriesId": "gtwc-america",
+          "label": "Sonoma Raceway · схема трассы",
+          "pdfUrl": "https://www.sonomaraceway.com/documents/carousel-1-.pdf#page=1",
+          "sourceUrl": "https://www.sonomaraceway.com/",
+          "status": "reference",
+          "note": "Официальная карта Sonoma Raceway с нумерацией поворотов. Дата документа старше сезона 2027; конфигурацию этапа нужно подтвердить."
         }
       ]
     },
@@ -2381,12 +2417,36 @@
       "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
       "layouts": [
         {
-          "id": "gtwc-australia-pending",
+          "id": "smsp-gardner",
           "seriesId": "gtwc-australia",
-          "label": "GTWC-AUSTRALIA · конфигурация 2027",
-          "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+          "label": "Gardner GP Circuit · 3,93 км",
           "status": "pending",
-          "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+          "sourceUrl": "https://www.sydneymotorsportpark.com.au/pages/circuits",
+          "note": "Официальная страница трассы подтверждает конфигурацию Gardner GP Circuit · 3,93 км. Схему и вариант, используемый конкретным этапом 2027, необходимо подтвердить у организатора."
+        },
+        {
+          "id": "smsp-brabham",
+          "seriesId": "gtwc-australia",
+          "label": "Brabham Circuit · 4,5 км",
+          "status": "pending",
+          "sourceUrl": "https://www.sydneymotorsportpark.com.au/pages/circuits",
+          "note": "Официальная страница трассы подтверждает конфигурацию Brabham Circuit · 4,5 км. Схему и вариант, используемый конкретным этапом 2027, необходимо подтвердить у организатора."
+        },
+        {
+          "id": "smsp-druitt",
+          "seriesId": "gtwc-australia",
+          "label": "Druitt North Circuit · 2,8 км",
+          "status": "pending",
+          "sourceUrl": "https://www.sydneymotorsportpark.com.au/pages/circuits",
+          "note": "Официальная страница трассы подтверждает конфигурацию Druitt North Circuit · 2,8 км. Схему и вариант, используемый конкретным этапом 2027, необходимо подтвердить у организатора."
+        },
+        {
+          "id": "smsp-amaroo",
+          "seriesId": "gtwc-australia",
+          "label": "Amaroo South Circuit · 1,8 км",
+          "status": "pending",
+          "sourceUrl": "https://www.sydneymotorsportpark.com.au/pages/circuits",
+          "note": "Официальная страница трассы подтверждает конфигурацию Amaroo South Circuit · 1,8 км. Схему и вариант, используемый конкретным этапом 2027, необходимо подтвердить у организатора."
         }
       ]
     },
