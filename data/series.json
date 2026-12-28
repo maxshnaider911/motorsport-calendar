@@ -324,8 +324,8 @@
       "category": "Ралли",
       "region": "Мир",
       "updateMode": "manual",
-      "status": "catalog",
-      "officialUrl": "https://www.wrc.com/"
+      "status": "active",
+      "officialUrl": "https://www.wrc.com/en/calendar"
     },
     {
       "id": "wrc2",
@@ -376,6 +376,16 @@
       "updateMode": "manual",
       "status": "catalog",
       "officialUrl": "https://www.porsche.com/"
+    },
+    {
+      "id": "formula-e",
+      "name": "ABB FIA Formula E World Championship",
+      "shortName": "Formula E",
+      "category": "Формулы",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "active",
+      "officialUrl": "https://www.fiaformulae.com/en/calendar?season=13"
     }
   ]
 }
