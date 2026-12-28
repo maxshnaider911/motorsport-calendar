@@ -1,0 +1,386 @@
+{
+  "updatedAt": "2026-12-28",
+  "note": "Representative historical racing photographs; not images from the 2027 event itself. Photo credits and licenses link to Wikimedia Commons.",
+  "covers": [
+    {
+      "seriesId": "f1",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "F1: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "wec",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "WEC: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "imsa",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "IMSA: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "gtwc-europe",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "GTWC Europe: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "gtwc-america",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "GTWC America: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "gtwc-asia",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "GTWC Asia: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "gtwc-australia",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "GTWC Australia: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "f2",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "F2: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "f3",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "F3: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "f1-academy",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "F1 Academy: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "indycar",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20XPEL%20Grand%20Prix%20at%20Road%20America%2028%20(in-race%20action).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_XPEL_Grand_Prix_at_Road_America_28_(in-race_action).jpg",
+      "credit": "Michael Barera",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Гоночный кадр NTT IndyCar, Road America 2025",
+      "alt": "IndyCar: Гоночный кадр NTT IndyCar, Road America 2025"
+    },
+    {
+      "seriesId": "indy-nxt",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20XPEL%20Grand%20Prix%20at%20Road%20America%2028%20(in-race%20action).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_XPEL_Grand_Prix_at_Road_America_28_(in-race_action).jpg",
+      "credit": "Michael Barera",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Гоночный кадр NTT IndyCar, Road America 2025",
+      "alt": "Indy NXT: Гоночный кадр NTT IndyCar, Road America 2025"
+    },
+    {
+      "seriesId": "super-formula",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "Super Formula: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "freca",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "FRECA: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "euroformula",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "Euroformula: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "gb3",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "GB3: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "eurocup-3",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "Eurocup-3: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "elms",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "ELMS: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "alms",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "Asian LMS: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "lmc",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "Le Mans Cup: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "igtc",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "IGTC: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "gt4-europe",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "GT4 Europe: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "dtm",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "DTM: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "btcc",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "BTCC: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "tcr-world",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "TCR World Tour: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "tcr-europe",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "TCR Europe: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "super-gt",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "SUPER GT: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "nascar-cup",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Noah%20Gragson%20Kansas%202022.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noah_Gragson_Kansas_2022.jpg",
+      "credit": "Pfc. Dawson Smith / U.S. Army",
+      "license": "Public domain (U.S. federal government work)",
+      "year": 2022,
+      "caption": "NASCAR Cup race, Kansas 2022",
+      "alt": "NASCAR Cup: NASCAR Cup race, Kansas 2022"
+    },
+    {
+      "seriesId": "nascar-xfinity",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Noah%20Gragson%20Kansas%202022.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noah_Gragson_Kansas_2022.jpg",
+      "credit": "Pfc. Dawson Smith / U.S. Army",
+      "license": "Public domain (U.S. federal government work)",
+      "year": 2022,
+      "caption": "NASCAR Cup race, Kansas 2022",
+      "alt": "NASCAR Xfinity: NASCAR Cup race, Kansas 2022"
+    },
+    {
+      "seriesId": "nascar-trucks",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Noah%20Gragson%20Kansas%202022.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noah_Gragson_Kansas_2022.jpg",
+      "credit": "Pfc. Dawson Smith / U.S. Army",
+      "license": "Public domain (U.S. federal government work)",
+      "year": 2022,
+      "caption": "NASCAR Cup race, Kansas 2022",
+      "alt": "NASCAR Trucks: NASCAR Cup race, Kansas 2022"
+    },
+    {
+      "seriesId": "supercars",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "Supercars: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "wrc",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20GR%20YARIS%20Rally1%20HYBRID%20in%202024%20FIA%20World%20Rally%20Championship%20(3).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_Rally1_HYBRID_in_2024_FIA_World_Rally_Championship_(3).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Toyota GR Yaris Rally1, WRC 2024",
+      "alt": "WRC: Toyota GR Yaris Rally1, WRC 2024"
+    },
+    {
+      "seriesId": "wrc2",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20GR%20YARIS%20Rally1%20HYBRID%20in%202024%20FIA%20World%20Rally%20Championship%20(3).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_Rally1_HYBRID_in_2024_FIA_World_Rally_Championship_(3).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Toyota GR Yaris Rally1, WRC 2024",
+      "alt": "WRC2: Toyota GR Yaris Rally1, WRC 2024"
+    },
+    {
+      "seriesId": "erc",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20GR%20YARIS%20Rally1%20HYBRID%20in%202024%20FIA%20World%20Rally%20Championship%20(3).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_Rally1_HYBRID_in_2024_FIA_World_Rally_Championship_(3).jpg",
+      "credit": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Toyota GR Yaris Rally1, WRC 2024",
+      "alt": "ERC: Toyota GR Yaris Rally1, WRC 2024"
+    },
+    {
+      "seriesId": "nls",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WEC%20Monza%202022%20FP3%20Track%20Action%20(55652818203).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WEC_Monza_2022_FP3_Track_Action_(55652818203).jpg",
+      "credit": "crash71100",
+      "license": "CC0 1.0",
+      "year": 2022,
+      "caption": "WEC, Монца 2022",
+      "alt": "NLS: WEC, Монца 2022"
+    },
+    {
+      "seriesId": "porsche-supercup",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FIA%20F1%20Austria%202023%20Race%20(1).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Race_(1).jpg",
+      "credit": "Lukas Raich",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "caption": "Гран-при Австрии 2023",
+      "alt": "Porsche Supercup: Гран-при Австрии 2023"
+    },
+    {
+      "seriesId": "porsche-carrera",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%206%20Hours%20of%20Spa-Francorchamps%20Proton%20Competition%20Ford%20Mustang%20GT3%20No.88%20(DSC04264).jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Proton_Competition_Ford_Mustang_GT3_No.88_(DSC04264).jpg",
+      "credit": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
+      "alt": "Carrera Cup: Ford Mustang GT3 на 6 часах Спа 2024"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Tokyo%20e-Prix%20race%20start%202.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Tokyo_e-Prix_race_start_2.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Старт Токио E-Prix 2024",
+      "alt": "Formula E: Старт Токио E-Prix 2024"
+    }
+  ]
+}
