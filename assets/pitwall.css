@@ -671,3 +671,24 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 
 /* Neutral media fallback for unavailable sources */
 .apex-media-missing{background:linear-gradient(145deg,#10151e,#19212d)!important;color:#aab3c1;overflow:hidden}.home-event-map.apex-media-missing,.calendar-row-map.apex-media-missing{background:transparent!important;opacity:1}.home-event-map.apex-media-missing:after,.calendar-row-map.apex-media-missing:after{content:'MAP / TBC';font:700 8px/1.2 var(--body);color:var(--faint)}.apex-media-missing img{display:none!important}
+
+
+/* APEX MOTION — restrained, composited transitions */
+:root{--apex-ease:cubic-bezier(.22,.75,.25,1);--apex-motion:320ms}
+@keyframes apex-enter{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes apex-panel{from{opacity:.55;transform:translate3d(0,-5px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.home-masthead,.calendar-masthead{animation:apex-enter 520ms var(--apex-ease) both}
+.feature-race,.weekend-hero,.series-detail-hero{animation:apex-enter 560ms 70ms var(--apex-ease) both}
+.home-masthead:after{transition:box-shadow 350ms ease}
+.home-masthead:hover:after{box-shadow:0 0 18px var(--accent)}
+.nav-item{transition:color 220ms ease,background 280ms ease,transform 220ms var(--apex-ease),box-shadow 280ms ease}
+.nav-item:active{transform:scale(.94)}
+.detail-tabs button,.primary,.secondary,.icon-btn,.calendar-series-filter-actions button{transition:transform 220ms var(--apex-ease),background 240ms ease,color 240ms ease,border-color 240ms ease}
+.detail-tabs button:active,.primary:active,.secondary:active,.icon-btn:active,.calendar-series-filter-actions button:active{transform:scale(.96)}
+.calendar-series-filters[open] .calendar-series-filter-body{animation:apex-panel 260ms var(--apex-ease)}
+@media(hover:hover) and (pointer:fine){
+ .event-card,.series-card,.home-event-row,.calendar-row{transition:transform 280ms var(--apex-ease),box-shadow 280ms ease,background 240ms ease}
+ .event-card:hover,.series-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px #0003}
+ .home-event-row:hover,.calendar-row:hover{transform:translateX(3px)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
