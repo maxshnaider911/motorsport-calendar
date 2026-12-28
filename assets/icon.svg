@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">APEX A</title>
 <rect width="128" height="128" rx="26" fill="#0b0d12"/>
-<path fill="#f5f6f8" d="M17 99 53 29h19l16 31-15 6-10-21-27 54zM75 75l15-6 18 30H90z"/>
-<path fill="#f12b35" d="M27 100C47 79 74 64 108 59 82 68 60 82 46 100z"/>
-<path fill="#f12b35" d="m88 66 8-7 12-1-8 7z"/>
-</svg>
+<g transform="translate(11 10) scale(1.02)">
+<path fill="#f5f6f8" d="M5 87 46 12h21l17 33-15 6-13-25-32 61zM72 64l15-6 15 29H83z"/>
+<path fill="#f12b35" d="M12 91C33 67 65 48 103 43 75 54 51 71 33 91z"/>
+<path fill="#f12b35" d="m84 49 9-7 11-2-8 7z"/>
+</g></svg>
