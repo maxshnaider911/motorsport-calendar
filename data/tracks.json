@@ -24,12 +24,12 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://assets.adelaide500.com.au/app/uploads/2026/11/25130835/ADLGF27_Hospitality-Circuit-Map_1200-x-628-2-scaled.png",
+      "layoutSource": "https://adelaidegrandfinal.com.au/2027-adelaide-street-circuit/",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layoutNote": "Официальная карта Adelaide Street Circuit 2027. Новый городской вариант: 4,13 км и 15 поворотов; организатор указывает возможные корректировки между гоночными уик-эндами.",
       "layouts": [
         {
           "id": "gtwc-australia-pending",
@@ -38,6 +38,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "adelaide-street-2027",
+          "seriesId": "gtwc-australia",
+          "label": "Adelaide Street Circuit · 2027",
+          "imageUrl": "https://assets.adelaide500.com.au/app/uploads/2026/11/25130835/ADLGF27_Hospitality-Circuit-Map_1200-x-628-2-scaled.png",
+          "sourceUrl": "https://adelaidegrandfinal.com.au/2027-adelaide-street-circuit/",
+          "status": "official",
+          "note": "Официальная карта Adelaide Street Circuit 2027. Новый городской вариант: 4,13 км и 15 поворотов; организатор указывает возможные корректировки между гоночными уик-эндами."
         }
       ]
     },
@@ -475,6 +484,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "barber-ahrma-2026",
+          "seriesId": "gtwc-america",
+          "label": "Barber Motorsports Park · карта 2026",
+          "pdfUrl": "https://www.ahrma.org/wp-content/uploads/track_maps/2026%20AHRMA%20BARBER%20TRACK%20MAP.pdf#page=1",
+          "sourceUrl": "https://www.ahrma.org/",
+          "status": "reference",
+          "note": "Карта трассы из материалов соревнования AHRMA 2026. Справочная конфигурация, не подтверждение схемы конкретного этапа GT World Challenge."
         }
       ]
     },
@@ -559,6 +577,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "brands-hatch-gp",
+          "seriesId": "gtwc-europe",
+          "label": "Brands Hatch · Grand Prix Circuit",
+          "pdfUrl": "https://docs.msv.com/Map_web.pdf#page=1",
+          "sourceUrl": "https://www.brandshatch.co.uk/",
+          "status": "official",
+          "note": "Официальная карта MSV для Brands Hatch. На площадке есть несколько вариантов конфигурации; для конкретного уик-энда нужно сверять выбранный вариант."
         }
       ]
     },
@@ -1592,6 +1619,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "magny-cours-gp-2026",
+          "seriesId": "gtwc-europe",
+          "label": "Nevers Magny-Cours · Grand Prix",
+          "pdfUrl": "https://www.circuitmagnycours.com/wp-content/uploads/2026/06/PLAN-CNMC-GENERAL-PISTE-GRAND-PRIX.pdf",
+          "sourceUrl": "https://www.circuitmagnycours.com/en/documents-officiels/",
+          "status": "official",
+          "note": "Официальный план трассы Grand Prix с сайта автодрома. Схема отображает конфигурацию и расположение объектов трассы."
         }
       ]
     },
@@ -1796,12 +1832,12 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://images.ctfassets.net/xd502h20t7lh/2GwIFlgTj0nAFTEsOddUVp/c1c600ec0c0feb641837ed69c2c428f0/SC26-Track_Maps_BATH.jpg",
+      "layoutSource": "https://www.supercars.com/circuit/mount-panorama-motor-racing-circuit",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layoutNote": "Официальный контур Mount Panorama из материалов Supercars 2026. Используется как справочная схема; перепроверять event-specific annotations на сезон 2027.",
       "layouts": [
         {
           "id": "gtwc-australia-pending",
@@ -1810,6 +1846,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "bathurst-supercars-2026",
+          "seriesId": "gtwc-australia",
+          "label": "Mount Panorama · Supercars 2026",
+          "imageUrl": "https://images.ctfassets.net/xd502h20t7lh/2GwIFlgTj0nAFTEsOddUVp/c1c600ec0c0feb641837ed69c2c428f0/SC26-Track_Maps_BATH.jpg",
+          "sourceUrl": "https://www.supercars.com/circuit/mount-panorama-motor-racing-circuit",
+          "status": "reference",
+          "note": "Официальный контур Mount Panorama из материалов Supercars 2026. Используется как справочная схема; перепроверять event-specific annotations на сезон 2027."
         }
       ]
     },
@@ -1908,12 +1953,12 @@
       "corners": null,
       "firstGp": null,
       "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
-      "layoutImage": null,
-      "layoutSource": null,
+      "layoutImage": "https://images.ctfassets.net/xd502h20t7lh/5xS3VDlMy5sSsqIkhuSoar/90af84ca68825df98714265835109fec/SC26-Track_Maps_IPS.jpg",
+      "layoutSource": "https://www.supercars.com/circuit/queensland-raceway",
       "photoImage": null,
       "photoSource": null,
       "sourceUrl": "https://www.gt-world-challenge.com/calendar",
-      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы.",
+      "layoutNote": "Официальный контур Queensland Raceway из материалов Supercars 2026. Стандартная трасса указана как 3,1 км, 6 поворотов; для события 2027 конфигурацию следует подтвердить.",
       "layouts": [
         {
           "id": "gtwc-australia-pending",
@@ -1922,6 +1967,15 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        },
+        {
+          "id": "queensland-supercars-2026",
+          "seriesId": "gtwc-australia",
+          "label": "Queensland Raceway · Supercars 2026",
+          "imageUrl": "https://images.ctfassets.net/xd502h20t7lh/5xS3VDlMy5sSsqIkhuSoar/90af84ca68825df98714265835109fec/SC26-Track_Maps_IPS.jpg",
+          "sourceUrl": "https://www.supercars.com/circuit/queensland-raceway",
+          "status": "reference",
+          "note": "Официальный контур Queensland Raceway из материалов Supercars 2026. Стандартная трасса указана как 3,1 км, 6 поворотов; для события 2027 конфигурацию следует подтвердить."
         }
       ]
     },
