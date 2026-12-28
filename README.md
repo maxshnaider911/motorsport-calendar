@@ -1,64 +1,41 @@
-# Motorsport Calendar
+# APEX — Motorsport Calendar
 
-Устанавливаемое PWA-приложение с календарём и каталогом реального автоспорта. Первый рабочий каркас сезона 2027.
+**NEVER MISS THE APEX, NEVER MISS A RACE.**
 
-## Что уже есть
+[Open APEX](https://maxshnaider911.github.io/motorsport-calendar/)
 
-- Русскоязычный интерфейс, адаптация под телефон и ПК.
-- Главная панель с ближайшим событием и обзором базы.
-- Общий календарь с поиском и фильтрами по серии, месяцу и типу события.
-- Каталог чемпионатов с фильтром по дисциплине и режиму обновления.
-- Карточки серий, локальное избранное, тёмная/светлая тема.
-- PWA-манифест и service worker для офлайн-кэша.
-- JSON-формат событий и серий, проверка данных.
-- GitHub Actions: проверка JSON при push и мониторинг официальных страниц каждые 6 часов.
+APEX is an installable motorsport calendar PWA for following real-world Formula, endurance, GT and rally racing.
 
-## Честный статус автоматизации
+## Features
 
-В текущем стартовом выпуске четыре направления (F1, WEC, IMSA, GTWC) имеют опубликованные календарные данные и настроенный мониторинг официальных страниц. Скрипт пока обнаруживает изменения источников, но намеренно не переписывает календарь автоматически: для этого нужны отдельные проверенные парсеры и тестовые образцы страниц. Это исключает незаметную порчу дат из-за изменения структуры сайта. Следующий этап — адаптеры F1/WEC/IMSA/SRO с тестами и контролем качества; только после прохождения тестов будет включена автоматическая запись изменившихся событий.
+- Season 2027 calendar and upcoming race overview.
+- Series, month, event type and search filters.
+- Custom series visibility, saved locally.
+- Championship, event and circuit details.
+- Local favourites and calendar export.
+- Dark and light themes with a mobile-first interface.
+- Installable PWA with service-worker caching.
 
-Ручные серии уже находятся в каталоге и используют тот же формат данных. Их календари/составы добавляются отдельными пакетами JSON.
+## Data
 
-## Публикация через GitHub Pages
+Calendar data is stored in `data/2027/events.json`. Event names use English where available. Dates and schedules can be provisional; consult the official event source.
 
-1. Создай публичный репозиторий `motorsport-calendar` или используй свой существующий.
-2. Загрузи содержимое этой папки в корень репозитория.
-3. GitHub → Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/(root)`.
-4. Сохрани изменения. После публикации приложение откроется по адресу GitHub Pages.
-5. Открой сайт на iPhone и добавь его на экран «Домой» через меню Safari.
-
-## Локальный запуск
-
-В корне проекта:
+## Development
 
 ```bash
 python -m http.server 8000
-```
-
-Открой `http://localhost:8000`.
-
-## Обновление ручных данных
-
-Заменяй нужный JSON-файл в `data/` и запускай:
-
-```bash
 python scripts/validate_data.py
 ```
 
-После успешной проверки сделай commit/push. Не редактируй вручную `data/source-state.json`: его ведёт GitHub Actions.
+Open `http://localhost:8000` for local development. The public site is hosted with GitHub Pages.
 
-## Дерево данных
+## Project structure
 
-- `data/series.json` — каталог серий.
-- `data/2027/events.json` — календарь событий сезона 2027.
-- `data/sources.json` — официальные источники автоматических направлений.
-- `data/source-state.json` — создаётся при первом запуске мониторинга.
-- `schemas/` — JSON Schema.
-- `scripts/` — проверка базы и мониторинг источников.
+- `app.js` — application logic
+- `index.html` — application shell
+- `assets/` — branding and styles
+- `data/` — motorsport data
+- `scripts/` — validation and source monitoring
+- `sw.js` — offline cache
 
-## Важные оговорки
-
-- В базе календарей указаны гоночные уик-энды, а не точное расписание практик/квалификаций/гонок. Сессии добавляются, когда официальные расписания опубликованы.
-- Даты без времени выводятся как даты по локальному календарю устройства. Часовые пояса конкретных сессий будут отдельным полем.
-- Локальное избранное хранится на устройстве пользователя и не синхронизируется между устройствами.
-- В проекте пока нет официальных логотипов/фотографий, чтобы не использовать материалы без проверки прав.
+Telegram bot development is separate from the production site.
