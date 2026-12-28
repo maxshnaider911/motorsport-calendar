@@ -3,19 +3,23 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#101114"><meta name="description" content="Календарь и энциклопедия мирового автоспорта">
-  <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/apple-touch-icon.png"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./assets/editorial.css">
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/apple-touch-icon.png"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./assets/editorial.css"><link rel="stylesheet" href="./assets/pitwall.css">
   <title>Motorsport Calendar</title>
 </head>
 <body>
   <div class="app-shell">
-    <header class="topbar"><div class="brand"><div class="brand-mark">M</div><div><div class="brand-name">MOTORSPORT</div><div class="brand-sub">CALENDAR · 2027</div></div></div><div class="top-actions"><span id="connection" class="connection">● Онлайн</span><button class="icon-btn" id="themeToggle" aria-label="Переключить тему">◐</button></div></header>
+    <header class="topbar">
+  <div class="brand"><div class="brand-mark" aria-hidden="true"><span>M</span><i></i></div><div><div class="brand-name">MOTORSPORT</div><div class="brand-sub">PADDOCK JOURNAL · 2027</div></div></div>
+  <div class="header-edition"><span>SEASON 2027</span><b>THE RACING YEARBOOK</b></div>
+  <div class="top-actions"><span id="connection" class="connection"><i></i> ONLINE</span><button class="icon-btn" id="themeToggle" aria-label="Переключить тему"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button></div>
+</header>
     <main id="view" class="view" aria-live="polite"><div class="loading">Загружаю календарь…</div></main>
     <nav class="bottom-nav" aria-label="Основная навигация">
-      <button data-tab="home" class="nav-item active"><span>⌂</span><small>Главная</small></button>
-      <button data-tab="calendar" class="nav-item"><span>▦</span><small>Календарь</small></button>
-      <button data-tab="series" class="nav-item"><span>◈</span><small>Серии</small></button>
-      <button data-tab="guide" class="nav-item"><span>▤</span><small>Гид</small></button>
-      <button data-tab="favorites" class="nav-item"><span>☆</span><small>Избранное</small></button>
+      <button data-tab="home" class="nav-item active"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span><small>Главная</small></button>
+      <button data-tab="calendar" class="nav-item"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 14h2m4 0h2m-8 4h2"/></svg></span><small>Календарь</small></button>
+      <button data-tab="series" class="nav-item"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="m8 12 2.5 2.5L16 9"/></svg></span><small>Серии</small></button>
+      <button data-tab="guide" class="nav-item"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 20V4m0 0c5-3 10 3 16 0v12c-6 3-11-3-16 0"/></svg></span><small>Гид</small></button>
+      <button data-tab="favorites" class="nav-item"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></svg></span><small>Сохранено</small></button>
     </nav>
   </div>
   <script src="./app.js" defer></script><script src="./assets/editorial.js" defer></script>
