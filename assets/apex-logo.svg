@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" role="img" aria-labelledby="title">
+<title id="title">APEX Motorsport Calendar</title>
+<g transform="translate(2 2)">
+<path fill="#f5f6f8" d="M5 87 46 12h21l17 33-15 6-13-25-32 61zM72 64l15-6 15 29H83z"/>
+<path fill="#f12b35" d="M12 91C33 67 65 48 103 43 75 54 51 71 33 91z"/>
+<path fill="#f12b35" d="m84 49 9-7 11-2-8 7z"/>
+</g>
+<g transform="translate(116 0) skewX(-8)" fill="#f5f6f8">
+<path fill-rule="evenodd" d="M0 89 29 24h24l29 65H62l-6-15H25l-6 15zm32-31h18L41 37z"/>
+<path fill-rule="evenodd" d="M76 24h43c17 0 23 8 18 23-5 15-15 23-31 23H90l-7 19H63zm24 16-6 15h13c6 0 10-3 12-8 2-5 0-7-5-7z"/>
+<path d="M147 24h61l-6 16h-42l-3 8h38l-6 15h-38l-4 10h43l-6 16h-62z"/>
+<path d="M206 24h23l10 19 24-19h24l-40 32 19 33h-24l-11-20-26 20h-25l43-33z"/>
+</g>
+<path d="M301 23h39l-5 5h-39z" fill="#f12b35"/>
+</svg>
