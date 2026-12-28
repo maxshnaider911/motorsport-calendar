@@ -86,6 +86,20 @@
           "status": "official",
           "note": "Официальная схема Formula 1 для соответствующего Гран-при сезона 2027."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Park%20F1%202010%2009%20(4482800356).jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Park_F1_2010_09_(4482800356).jpg",
+          "credit": "Tom Reynolds",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2010,
+          "caption": "F1 · Гран-при Австралии, 2010",
+          "alt": "Гоночный кадр Формулы-1 на трассе Albert Park"
+        }
       ]
     },
     {
@@ -171,6 +185,22 @@
           "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-mexico-city-e-prix-circuit-look-like",
           "status": "reference",
           "note": "Официальная схема Formula E сезона 2025/26. Не подтверждена для сезона 2026/27."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [
+            "f1-2027-r20"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20Sainz%202017%20Mexican%20Grand%20Prix.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_Sainz_2017_Mexican_Grand_Prix.jpg",
+          "credit": "Gobierno CDMX",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/",
+          "year": 2017,
+          "caption": "F1 · Гран-при Мексики, 2017",
+          "alt": "Гоночный кадр Гран-при Мексики"
         }
       ]
     },
@@ -259,6 +289,20 @@
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "gtwc-europe",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Imola%20gtworldchallenge%20round1%202022.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imola_gtworldchallenge_round1_2022.jpg",
+          "credit": "Tresor Motorsport",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2022,
+          "caption": "GT World Challenge · Имола, 2022",
+          "alt": "Audi R8 GT3 Evo II в гонке GT World Challenge"
+        }
       ]
     },
     {
@@ -306,6 +350,20 @@
           "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2011%20Brazil%20GP%20-%20Barrichello.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Brazil_GP_-_Barrichello.jpg",
+          "credit": "Leandro Neumann Ciuffo",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2011,
+          "caption": "F1 · Гран-при Бразилии, 2011",
+          "alt": "Болид Формулы-1 на Интерлагосе"
         }
       ]
     },
@@ -409,6 +467,22 @@
           "sourceUrl": "https://www.formula1.com/en/information/bahrain-bahrain-international-circuit-sakhir",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [
+            "f1-2027-r01"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Senna%20Bahrain%20Grand%20Prix%202010.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senna_Bahrain_Grand_Prix_2010.jpg",
+          "credit": "Andrew Griffith",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2010,
+          "caption": "F1 · Гран-при Бахрейна, 2010",
+          "alt": "Гоночный кадр Формулы-1 в Бахрейне"
         }
       ]
     },
@@ -763,6 +837,34 @@
           "status": "reference",
           "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "wec",
+          "eventIds": [
+            "wec-2027-r05"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023%2024HoursofLeMans%20start.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_24HoursofLeMans_start.jpg",
+          "credit": "350z33",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2023,
+          "caption": "WEC · старт 24 часов Ле-Мана, 2023",
+          "alt": "Старт марафона 24 часа Ле-Мана"
+        },
+        {
+          "seriesId": "wec",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%2024%20Hours%20of%20Le%20Mans%20(54094298696).jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_(54094298696).jpg",
+          "credit": "Mickael Le rouzic",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2024,
+          "caption": "WEC · 24 часа Ле-Мана, 2024",
+          "alt": "Гоночный кадр 24 часов Ле-Мана 2024"
+        }
       ]
     },
     {
@@ -819,6 +921,22 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Formula_1_track_map.svg",
           "status": "reference",
           "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [
+            "f1-2027-r08"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand%20Prix%20Monaco96%20131954710.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Prix_Monaco96_131954710.jpg",
+          "credit": "Steve Gregory",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 1996,
+          "caption": "F1 · Гран-при Монако, 1996",
+          "alt": "Гоночный кадр Гран-при Монако"
         }
       ]
     },
@@ -933,6 +1051,20 @@
           "status": "reference",
           "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Montreal%20F1.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montreal_F1.jpg",
+          "credit": "magicfab",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2005,
+          "caption": "F1 · Гран-при Канады, Монреаль",
+          "alt": "Болиды Формулы-1 на трассе Gilles-Villeneuve"
+        }
       ]
     },
     {
@@ -1001,6 +1133,20 @@
           "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/United%20states%20grand%20prix%202013.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_states_grand_prix_2013.jpg",
+          "credit": "Larry D. Moore",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "year": 2013,
+          "caption": "F1 · Гран-при США, Остин, 2013",
+          "alt": "Пелотон Формулы-1 на Circuit of The Americas"
         }
       ]
     },
@@ -1180,6 +1326,48 @@
           "status": "reference",
           "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "imsa",
+          "eventIds": [
+            "imsa-2027-01"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2011%20Rolex%2024%20Hours%20of%20Daytona%20start.png?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011_Rolex_24_Hours_of_Daytona_start.png",
+          "credit": "Level 5 Motorsports",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/",
+          "year": 2011,
+          "caption": "IMSA · старт Rolex 24, Дейтона, 2011",
+          "alt": "Старт 24 часов Дейтоны"
+        },
+        {
+          "seriesId": "imsa",
+          "eventIds": [
+            "imsa-2027-02"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Ligiers%20at%20Daytona.png?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Ligiers_at_Daytona.png",
+          "credit": "The359",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2015,
+          "caption": "IMSA · Rolex 24, Дейтона, 2015",
+          "alt": "Два прототипа Ligier на Rolex 24 в Дейтоне"
+        },
+        {
+          "seriesId": "imsa",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025arx-06.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025arx-06.jpg",
+          "credit": "Cyberwolf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2025,
+          "caption": "IMSA · Acura ARX-06, Дейтона, 2025",
+          "alt": "Прототип Acura ARX-06 на 24 часах Дейтоны"
+        }
       ]
     },
     {
@@ -1266,6 +1454,20 @@
           "sourceUrl": "https://www.gt-world-challenge.com/calendar",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "wec",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazuki%20Nakajima%202012%20WEC%20Fuji.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kazuki_Nakajima_2012_WEC_Fuji.jpg",
+          "credit": "Morio",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "year": 2012,
+          "caption": "WEC · Фудзи, 2012",
+          "alt": "Прототип WEC на Fuji Speedway"
         }
       ]
     },
@@ -1856,6 +2058,20 @@
           "status": "reference",
           "note": "Официальный контур Mount Panorama из материалов Supercars 2026. Используется как справочная схема; перепроверять event-specific annotations на сезон 2027."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "gtwc-australia",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell%20Olsen%20Werner%202019%20Bathurst%2012%20Hour.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campbell_Olsen_Werner_2019_Bathurst_12_Hour.jpg",
+          "credit": "Kytabu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2019,
+          "caption": "GT · 12 часов Батерста, 2019",
+          "alt": "Гоночные автомобили на Mount Panorama"
+        }
       ]
     },
     {
@@ -2101,6 +2317,32 @@
           "status": "reference",
           "note": "Официальная схема IMSA сезона 2026. Схема события 2027 должна быть перепроверена после публикации организатором."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "imsa",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Porsche%20Ferrari%20392.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Ferrari_392.jpg",
+          "credit": "gillfoto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2013,
+          "caption": "IMSA · 12 часов Себринга, 2013",
+          "alt": "Гоночные автомобили на 12 часах Себринга"
+        },
+        {
+          "seriesId": "imsa",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sebring%2012%20hrs%202014%20-%20-56%20GT%20Le%20Mans%20-%20RLL%20BMW%20Z4%20-%20Mueller%20-%20Edwards%20-%20Werner.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sebring_12_hrs_2014_-_-56_GT_Le_Mans_-_RLL_BMW_Z4_-_Mueller_-_Edwards_-_Werner.jpg",
+          "credit": "Mark Seymour",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/",
+          "year": 2014,
+          "caption": "IMSA · 12 часов Себринга, 2014",
+          "alt": "BMW Z4 GT Le Mans на трассе Себринг"
+        }
       ]
     },
     {
@@ -2206,6 +2448,20 @@
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis%20Hamilton%202009%20China%201.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2009_China_1.jpg",
+          "credit": "Derrick Noh",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2009,
+          "caption": "F1 · Гран-при Китая, 2009",
+          "alt": "Гоночный кадр Формулы-1 в Шанхае"
+        }
       ]
     },
     {
@@ -2299,6 +2555,20 @@
           "sourceUrl": "https://www.formula1.com/en/information/great-britain-silverstone",
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20British%20Grand%20Prix%2C%20Hamilton%20(2).jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix%2C_Hamilton_(2).jpg",
+          "credit": "Jen Ross",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2024,
+          "caption": "F1 · Гран-при Великобритании, 2024",
+          "alt": "Гоночный кадр Формулы-1 на Сильверстоуне"
         }
       ]
     },
@@ -2441,6 +2711,20 @@
           "status": "pending",
           "note": "Официальная конфигурация/схема на сезон 2027 ещё не найдена в опубликованных материалах организатора."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RB6inSuzuka.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:RB6inSuzuka.jpg",
+          "credit": "takenet",
+          "license": "GFDL",
+          "licenseUrl": "https://creativecommons.org/",
+          "year": 2010,
+          "caption": "F1 · Гран-при Японии, Сузука, 2010",
+          "alt": "Болид Формулы-1 на трассе Suzuka"
+        }
       ]
     },
     {
@@ -2540,6 +2824,20 @@
           "status": "reference",
           "note": "Официальная конфигурация Formula E 2025/26; схема сезона 2026/27 не подтверждена."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "formula-e",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Formula%20E%20-%20Berlin%202015%20-%20Loic%20Duval.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formula_E_-_Berlin_2015_-_Loic_Duval.jpg",
+          "credit": "Avda",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "year": 2015,
+          "caption": "Formula E · Берлинский E-Prix, 2015",
+          "alt": "Болид Formula E на трассе Tempelhof"
+        }
       ]
     },
     {
@@ -2577,6 +2875,58 @@
           "sourceUrl": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-tokyo-e-prix-look-like",
           "status": "reference",
           "note": "Официальная конфигурация Formula E 2025/26; схема сезона 2026/27 не подтверждена."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "formula-e",
+          "eventIds": [
+            "fe-2027-13"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Tokyo%20e-Prix%20race%20start%202.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Tokyo_e-Prix_race_start_2.jpg",
+          "credit": "Morio",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2024,
+          "caption": "Formula E · старт Токио E-Prix, 2024",
+          "alt": "Старт гонки Formula E в Токио"
+        },
+        {
+          "seriesId": "formula-e",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilian%20Gunther%202024%20Tokyo%20FP2.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maximilian_Gunther_2024_Tokyo_FP2.jpg",
+          "credit": "Morio",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2024,
+          "caption": "Formula E · Токио E-Prix, тренировка, 2024",
+          "alt": "Болид Formula E на городской трассе Токио"
+        },
+        {
+          "seriesId": "formula-e",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacha%20Fenestraz%202024%20Tokyo%20Qualify.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacha_Fenestraz_2024_Tokyo_Qualify.jpg",
+          "credit": "Morio",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2024,
+          "caption": "Formula E · квалификация Токио E-Prix, 2024",
+          "alt": "Болид Formula E на квалификации в Токио"
+        },
+        {
+          "seriesId": "formula-e",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Formula%20E%20-%20NYC%20ePrix%202019%20-%20Straights%20Race%20(48291930871).jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formula_E_-_NYC_ePrix_2019_-_Straights_Race_(48291930871).jpg",
+          "credit": "Ajay Suresh",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2019,
+          "caption": "Formula E · Нью-Йорк E-Prix, 2019",
+          "alt": "Гонка Formula E на городской трассе в Нью-Йорке"
         }
       ]
     },
@@ -2747,6 +3097,20 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png",
           "status": "reference",
           "note": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "f1",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20Abu%20Dhabi%20Grand%20Prix%20-%20Race%20start%20(22882439484).jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Abu_Dhabi_Grand_Prix_-_Race_start_(22882439484).jpg",
+          "credit": "Berik",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/",
+          "year": 2015,
+          "caption": "F1 · старт Гран-при Абу-Даби, 2015",
+          "alt": "Старт гонки Формулы-1 в Абу-Даби"
         }
       ]
     },
@@ -2937,6 +3301,22 @@
           "sourceUrl": "https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027",
           "status": "pending",
           "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "wrc",
+          "eventIds": [
+            "wrc-2027-1"
+          ],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ott%20T%C3%A4nak%20at%20Col%20de%20Moissi%C3%A8re%2C%20Rallye%20Monte-Carlo%202019.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ott_T%C3%A4nak_at_Col_de_Moissi%C3%A8re%2C_Rallye_Monte-Carlo_2019.jpg",
+          "credit": "Iain Cameron",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 2019,
+          "caption": "WRC · Ралли Монте-Карло, 2019",
+          "alt": "Автомобиль WRC на горном спецучастке Монте-Карло"
         }
       ]
     },
@@ -3242,6 +3622,20 @@
           "status": "pending",
           "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
         }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "wrc",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ott%20T%C3%A4nak%20Rally%20Estonia%202021.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ott_T%C3%A4nak_Rally_Estonia_2021.jpg",
+          "credit": "Kasepats",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "year": 2021,
+          "caption": "WRC · Ралли Эстонии, 2021",
+          "alt": "Автомобиль WRC на спецучастке Ралли Эстонии"
+        }
       ]
     },
     {
@@ -3279,6 +3673,44 @@
           "sourceUrl": "https://www.wrc.com/en/events/wrc-secto-rally-finland-2027",
           "status": "pending",
           "note": "Официальная страница ралли 2027. Карта маршрута/итинерарий ещё не опубликованы; отображаются как TBC на странице WRC."
+        }
+      ],
+      "archivePhotos": [
+        {
+          "seriesId": "wrc",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sami%20Pajari%20Rally%20Finland%202026%20Leustu%20(cropped).jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sami_Pajari_Rally_Finland_2026_Leustu_(cropped).jpg",
+          "credit": "Antti Leppänen",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "year": 2026,
+          "caption": "WRC · Ралли Финляндии, 2026",
+          "alt": "Toyota GR Yaris Rally1 на Ралли Финляндии"
+        },
+        {
+          "seriesId": "wrc",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2012%20Rally%20Finland%20Killeri%2009.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Rally_Finland_Killeri_09.jpg",
+          "credit": "Yaamboo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "year": 2012,
+          "caption": "WRC · Ралли Финляндии, 2012",
+          "alt": "Гоночный момент на спецучастке Ралли Финляндии"
+        },
+        {
+          "seriesId": "wrc",
+          "eventIds": [],
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ari%20Vatanen%20-%201978%20Rally%20Finland.jpg?width=1280",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ari_Vatanen_-_1978_Rally_Finland.jpg",
+          "credit": "Jarmo Mäki - JKM(C)Pictures",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "year": 1978,
+          "caption": "WRC · 1000 озёр, 1978",
+          "alt": "Ford Escort RS1800 на Ралли Финляндии"
         }
       ]
     },
