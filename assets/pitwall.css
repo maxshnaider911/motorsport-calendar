@@ -661,3 +661,10 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 .nav-item.active{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
 [data-theme="light"] .nav-item.active{color:var(--accent);background:#fff}
 @media(max-width:640px){.home-masthead{grid-template-columns:1fr;padding:24px 16px 20px;gap:14px;border-radius:7px 25px 7px 7px}.home-masthead-index{min-height:0;align-items:flex-start;padding:0 0 0 12px}.home-masthead-copy h1{font-size:clamp(35px,9vw,54px)}.feature-race{border-radius:7px 25px 7px 7px}.bottom-nav{border-radius:20px}}
+
+/* APEX wordmark and official tagline */
+.brand{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:0}
+.apex-wordmark{display:block;width:132px;height:auto;max-width:100%}
+.brand-sub{margin:0 0 0 2px;font-size:8px;letter-spacing:.13em}
+.home-masthead-copy p{color:var(--ink);font-weight:650;line-height:1.55;letter-spacing:.04em}
+@media(max-width:640px){.apex-wordmark{width:112px}.brand-sub{font-size:7px;letter-spacing:.09em}}
