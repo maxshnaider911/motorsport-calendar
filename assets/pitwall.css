@@ -668,3 +668,6 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 .brand-sub{margin:0 0 0 2px;font-size:8px;letter-spacing:.13em}
 .home-masthead-copy p{color:var(--ink);font-weight:650;line-height:1.55;letter-spacing:.04em}
 @media(max-width:640px){.apex-wordmark{width:112px}.brand-sub{font-size:7px;letter-spacing:.09em}}
+
+/* Neutral media fallback for unavailable sources */
+.apex-media-missing{background:linear-gradient(145deg,#10151e,#19212d)!important;color:#aab3c1;overflow:hidden}.home-event-map.apex-media-missing,.calendar-row-map.apex-media-missing{background:transparent!important;opacity:1}.home-event-map.apex-media-missing:after,.calendar-row-map.apex-media-missing:after{content:'MAP / TBC';font:700 8px/1.2 var(--body);color:var(--faint)}.apex-media-missing img{display:none!important}
