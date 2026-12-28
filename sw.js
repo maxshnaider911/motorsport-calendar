@@ -1,4 +1,4 @@
-const CACHE='motorsport-calendar-shell-v13';
+const CACHE='motorsport-calendar-shell-v14';
 const CORE=['./','./index.html','./styles.css','./app.js','./assets/editorial.css','./assets/pitwall.css','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/apple-touch-icon.png','./assets/cover-circuit.svg','./assets/cover-street.svg','./assets/cover-rally.svg','./data/meta.json','./data/series.json','./data/tracks.json','./data/series-covers.json','./data/series-guides.json','./data/results.json','./data/2027/events.json','./data/sources.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
