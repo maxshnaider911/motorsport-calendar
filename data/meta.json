@@ -1,8 +1,8 @@
 {
-  "appVersion": "0.1.0",
-  "databaseVersion": "2026.12.28.1",
+  "appVersion": "0.2.0",
+  "databaseVersion": "2026.12.28.2",
   "season": 2027,
-  "generatedAt": "2026-12-28T00:00:00Z",
+  "generatedAt": "2026-12-28T15:00:00Z",
   "defaultLocale": "ru-RU",
   "defaultTimeZone": "device",
   "updateStrategy": "network-first-data-with-offline-cache"
