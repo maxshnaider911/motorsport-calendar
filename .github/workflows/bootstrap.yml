@@ -3,6 +3,7 @@ name: Bootstrap and publish Motorsport Calendar
 on:
   push:
     branches: [main]
+    paths: ['.bootstrap/READY']
   workflow_dispatch:
 
 permissions:
@@ -28,7 +29,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Unpack starter project and commit source files
+      - name: Unpack starter project
         shell: bash
         run: |
           set -euo pipefail
@@ -37,6 +38,7 @@ jobs:
           unzip -q /tmp/motorsport-calendar.zip -d /tmp/motorsport-calendar
           cp -R /tmp/motorsport-calendar/motorsport-calendar/. .
           rm -rf .bootstrap
+          rm -f .github/workflows/bootstrap.yml
           python scripts/validate_data.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
