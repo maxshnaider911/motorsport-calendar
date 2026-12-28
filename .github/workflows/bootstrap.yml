@@ -3,7 +3,8 @@ name: Bootstrap and publish Motorsport Calendar
 on:
   push:
     branches: [main]
-    paths: ['.bootstrap/READY']
+    paths:
+      - 'motorsport-calendar-starter.zip'
   workflow_dispatch:
 
 permissions:
@@ -33,11 +34,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          cat .bootstrap/bundle.part* > /tmp/motorsport-calendar.zip.b64
-          base64 --decode /tmp/motorsport-calendar.zip.b64 > /tmp/motorsport-calendar.zip
-          unzip -q /tmp/motorsport-calendar.zip -d /tmp/motorsport-calendar
+          test -s motorsport-calendar-starter.zip
+          unzip -q motorsport-calendar-starter.zip -d /tmp/motorsport-calendar
+          test -f /tmp/motorsport-calendar/motorsport-calendar/index.html
           cp -R /tmp/motorsport-calendar/motorsport-calendar/. .
-          rm -rf .bootstrap
+          rm -f motorsport-calendar-starter.zip
           rm -f .github/workflows/bootstrap.yml
           python scripts/validate_data.py
           git config user.name "github-actions[bot]"
