@@ -57,6 +57,18 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/health" && request.method === "GET") return Response.json({ ok: true });
+    if (url.pathname === "/setup" && request.method === "POST") {
+      if (!env.BOT_TOKEN || !/^[A-Za-z0-9_-]{1,256}$/.test(env.WEBHOOK_SECRET || "")) return new Response("Not configured", { status: 503 });
+      if (request.headers.get("X-Setup-Secret") !== env.WEBHOOK_SECRET) return new Response("Forbidden", { status: 403 });
+      try {
+        const base = "https://api.telegram.org/bot" + env.BOT_TOKEN + "/";
+        const me = await fetch(base + "getMe").then(r => r.json());
+        if (!me.ok) return new Response("Bot token rejected", { status: 502 });
+        const hook = await fetch(base + "setWebhook", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ url: new URL("/webhook", request.url).href, secret_token: env.WEBHOOK_SECRET, allowed_updates: ["message"] }) }).then(r => r.json());
+        if (!hook.ok) return new Response("Webhook setup failed", { status: 502 });
+        return Response.json({ ok: true, username: me.result.username });
+      } catch { return new Response("Setup failed", { status: 502 }); }
+    }
     if (url.pathname !== "/webhook" || request.method !== "POST") return new Response("Not found", { status: 404 });
     if (!env.BOT_TOKEN || !env.WEBHOOK_SECRET) return new Response("Not configured", { status: 503 });
     if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("Forbidden", { status: 403 });
