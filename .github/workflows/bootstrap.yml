@@ -41,9 +41,9 @@ jobs:
           test -s "$archive"
           unzip -q "$archive" -d /tmp/motorsport-calendar
           test -f /tmp/motorsport-calendar/motorsport-calendar/index.html
+          rm -rf /tmp/motorsport-calendar/motorsport-calendar/.github
           cp -R /tmp/motorsport-calendar/motorsport-calendar/. .
           rm -f "$archive"
-          rm -f .github/workflows/bootstrap.yml
           python scripts/validate_data.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
