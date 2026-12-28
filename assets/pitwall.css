@@ -627,3 +627,12 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 .calendar-series-filter-actions{grid-column:1/-1;display:flex;gap:8px;margin-bottom:4px}
 .calendar-series-filter-actions button{border:1px solid var(--line);border-radius:9px;padding:8px 12px;background:var(--panel2);color:var(--ink);font:inherit;font-size:12px;cursor:pointer}
 .calendar-series-filters:focus-within{border-color:var(--line-strong)}
+
+/* APEX brand refinement */
+:root{--accent:#f12b35;--display:system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-theme="light"]{--accent:#c91d29}
+.apex-mark{display:block;width:44px;height:44px;object-fit:contain;flex:none;border-radius:10px}
+.brand-name{font-family:var(--display);font-weight:750;font-style:italic;letter-spacing:-.035em;line-height:1}
+.brand-sub{font-size:10px;letter-spacing:.11em;margin-top:5px}
+.home-overline,.calendar-next-label{letter-spacing:.08em}
+.nav-item.active{color:var(--accent)}
