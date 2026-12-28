@@ -5,6 +5,14 @@ on:
     branches: [main]
     paths:
       - 'motorsport-calendar-starter*.zip'
+      - 'index.html'
+      - 'app.js'
+      - 'styles.css'
+      - 'sw.js'
+      - 'manifest.webmanifest'
+      - 'assets/**'
+      - 'data/**'
+      - 'scripts/**'
       - '.github/workflows/bootstrap.yml'
   workflow_dispatch:
 
