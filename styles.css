@@ -116,3 +116,24 @@
 .results-empty h2{margin:8px 0}
 .results-empty p{color:var(--muted);font-size:13px}
 @media(max-width:760px){.series-card-visual{height:150px}.series-guide-hero{grid-template-columns:1fr}.series-guide-hero>img{height:190px}.series-guide-grid{grid-template-columns:1fr}.series-detail-banner{min-height:190px}.series-detail-banner>div{padding:18px}.results-heading{align-items:flex-start;flex-direction:column}.results-table{min-width:500px}}
+
+/* Championship directory: compact marks and visible navigation */
+.series-card-visual{height:112px!important;display:flex;align-items:center;justify-content:center;background:var(--panel2);border-bottom:1px solid var(--line);padding:16px}
+.series-logo{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.series-logo img{display:block;max-width:85%;max-height:70px;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 1px 2px #0003)}
+.series-logo img[hidden]{display:none}
+.series-logo span{font-size:clamp(22px,5vw,36px);font-weight:900;color:var(--accent);text-align:center}
+.series-card-actions{display:flex;gap:8px;margin-top:12px}
+.series-card-actions button{flex:1;min-width:0;padding:9px 5px;border:1px solid var(--line);background:var(--panel);color:var(--accent);border-radius:4px;font-size:12px;font-weight:800;cursor:pointer}
+.series-card-actions button:hover,.series-card-actions button:focus-visible{background:var(--accent);color:white;outline:none}
+.series-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.roster-section{margin:24px 0;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:4px 20px 4px 4px}
+.roster-section h2{margin:0 0 8px;font-size:clamp(19px,4vw,27px)}
+.roster-section>p{font-size:13px;line-height:1.5}
+.roster-section a{color:var(--accent);font-weight:700}
+.roster-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:14px 0}
+.roster-team{padding:12px;border:1px solid var(--line);border-radius:4px 12px 4px 4px;background:var(--panel2)}
+.roster-team h3{margin:0 0 8px;font-size:14px;line-height:1.35}
+.roster-driver{display:flex;gap:8px;align-items:center;padding:5px 0;border-top:1px solid var(--line);font-size:12px}
+.roster-driver span{color:var(--accent);font-weight:900;min-width:24px}
+@media(max-width:500px){.series-card-visual{height:96px!important}.series-logo img{max-height:54px}.roster-grid{grid-template-columns:1fr}}
