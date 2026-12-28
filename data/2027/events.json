@@ -1476,14 +1476,14 @@
       "season": 2027,
       "startDate": "2027-09-10",
       "endDate": "2027-09-12",
-      "circuit": "Circuit de Barcelona-Catalunya",
+      "circuit": "Madring",
       "country": "Испания",
       "kind": "race",
       "round": 15,
       "status": "confirmed",
       "timezone": null,
       "sessions": [],
-      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "officialUrl": "https://www.formula1.com/en/racing/2027/spain",
       "notes": null
     },
     {
