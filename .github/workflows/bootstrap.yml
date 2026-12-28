@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'motorsport-calendar-starter*.zip'
+      - '.github/workflows/bootstrap.yml'
   workflow_dispatch:
 
 permissions:
@@ -34,16 +35,18 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          shopt -s nullglob
-          archives=(motorsport-calendar-starter*.zip)
-          test ${#archives[@]} -eq 1
-          archive="${archives[0]}"
-          test -s "$archive"
-          unzip -q "$archive" -d /tmp/motorsport-calendar
-          test -f /tmp/motorsport-calendar/motorsport-calendar/index.html
-          rm -rf /tmp/motorsport-calendar/motorsport-calendar/.github
-          cp -R /tmp/motorsport-calendar/motorsport-calendar/. .
-          rm -f "$archive"
+          if test ! -f index.html; then
+            shopt -s nullglob
+            archives=(motorsport-calendar-starter*.zip)
+            test ${#archives[@]} -eq 1
+            archive="${archives[0]}"
+            test -s "$archive"
+            unzip -q "$archive" -d /tmp/motorsport-calendar
+            test -f /tmp/motorsport-calendar/motorsport-calendar/index.html
+            rm -rf /tmp/motorsport-calendar/motorsport-calendar/.github
+            cp -R /tmp/motorsport-calendar/motorsport-calendar/. .
+            rm -f "$archive"
+          fi
           python scripts/validate_data.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
