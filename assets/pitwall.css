@@ -616,3 +616,14 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 [data-theme="light"] .weekend-hero .secondary,
 [data-theme="light"] .series-detail-hero .secondary{color:#fff;background:rgba(16,23,34,.84);border-color:#aab5c5}
 [data-theme="light"] .layout-panel img,[data-theme="light"] .track-config-media{background:radial-gradient(ellipse at center,#252c37,#0c1016 78%)}
+
+.calendar-series-filters{margin:12px 0;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink)}
+.calendar-series-filters summary{padding:13px 15px;cursor:pointer;font-size:12px;font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.calendar-series-filters summary::-webkit-details-marker{display:none}
+.calendar-series-filters summary span{color:var(--muted);font-variant-numeric:tabular-nums}
+.calendar-series-filter-body{padding:4px 15px 15px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.calendar-series-filter-body label{display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;min-height:32px}
+.calendar-series-filter-body input{width:18px;height:18px;accent-color:var(--accent);flex:none}
+.calendar-series-filter-actions{grid-column:1/-1;display:flex;gap:8px;margin-bottom:4px}
+.calendar-series-filter-actions button{border:1px solid var(--line);border-radius:9px;padding:8px 12px;background:var(--panel2);color:var(--ink);font:inherit;font-size:12px;cursor:pointer}
+.calendar-series-filters:focus-within{border-color:var(--line-strong)}
