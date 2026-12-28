@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101114"><meta name="description" content="Календарь и энциклопедия мирового автоспорта">
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/apple-touch-icon.png"><link rel="stylesheet" href="./styles.css">
+  <title>Motorsport Calendar</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><div class="brand"><div class="brand-mark">M</div><div><div class="brand-name">MOTORSPORT</div><div class="brand-sub">CALENDAR · 2027</div></div></div><div class="top-actions"><span id="connection" class="connection">● Онлайн</span><button class="icon-btn" id="themeToggle" aria-label="Переключить тему">◐</button></div></header>
+    <main id="view" class="view" aria-live="polite"><div class="loading">Загружаю календарь…</div></main>
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <button data-tab="home" class="nav-item active"><span>⌂</span><small>Главная</small></button>
+      <button data-tab="calendar" class="nav-item"><span>▦</span><small>Календарь</small></button>
+      <button data-tab="series" class="nav-item"><span>◈</span><small>Серии</small></button>
+      <button data-tab="favorites" class="nav-item"><span>☆</span><small>Избранное</small></button>
+    </nav>
+  </div>
+  <script src="./app.js" defer></script>
+</body></html>

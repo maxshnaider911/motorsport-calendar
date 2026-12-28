@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "season": 2027,
+  "updatedAt": "2026-12-28",
+  "series": [
+    {
+      "id": "f1",
+      "name": "Формула-1",
+      "shortName": "F1",
+      "category": "Формулы",
+      "region": "Мир",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "id": "wec",
+      "name": "Чемпионат мира по гонкам на выносливость",
+      "shortName": "WEC",
+      "category": "Выносливость",
+      "region": "Мир",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.fiawec.com/en/calendar"
+    },
+    {
+      "id": "imsa",
+      "name": "IMSA SportsCar Championship",
+      "shortName": "IMSA",
+      "category": "Выносливость",
+      "region": "Северная Америка",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/"
+    },
+    {
+      "id": "gtwc-europe",
+      "name": "GT World Challenge Europe",
+      "shortName": "GTWC Europe",
+      "category": "GT",
+      "region": "Европа",
+      "parentId": "gtwc",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.gt-world-challenge-europe.com/"
+    },
+    {
+      "id": "gtwc-america",
+      "name": "GT World Challenge America",
+      "shortName": "GTWC America",
+      "category": "GT",
+      "region": "Северная Америка",
+      "parentId": "gtwc",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.gt-world-challenge-america.com/"
+    },
+    {
+      "id": "gtwc-asia",
+      "name": "GT World Challenge Asia",
+      "shortName": "GTWC Asia",
+      "category": "GT",
+      "region": "Азия",
+      "parentId": "gtwc",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.gt-world-challenge-asia.com/"
+    },
+    {
+      "id": "gtwc-australia",
+      "name": "GT World Challenge Australia",
+      "shortName": "GTWC Australia",
+      "category": "GT",
+      "region": "Австралия",
+      "parentId": "gtwc",
+      "updateMode": "automatic",
+      "status": "active",
+      "officialUrl": "https://www.gt-world-challenge-australia.com/"
+    },
+    {
+      "id": "f2",
+      "name": "Formula 2",
+      "shortName": "F2",
+      "category": "Формулы",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.fiaformula2.com/"
+    },
+    {
+      "id": "f3",
+      "name": "Formula 3",
+      "shortName": "F3",
+      "category": "Формулы",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.fiaformula3.com/"
+    },
+    {
+      "id": "f1-academy",
+      "name": "F1 Academy",
+      "shortName": "F1 Academy",
+      "category": "Формулы",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.f1academy.com/"
+    },
+    {
+      "id": "indycar",
+      "name": "IndyCar Series",
+      "shortName": "IndyCar",
+      "category": "Формулы",
+      "region": "Северная Америка",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.indycar.com/"
+    },
+    {
+      "id": "indy-nxt",
+      "name": "Indy NXT",
+      "shortName": "Indy NXT",
+      "category": "Формулы",
+      "region": "Северная Америка",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.indynxt.com/"
+    },
+    {
+      "id": "super-formula",
+      "name": "Super Formula",
+      "shortName": "Super Formula",
+      "category": "Формулы",
+      "region": "Япония",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://superformula.net/"
+    },
+    {
+      "id": "freca",
+      "name": "Formula Regional European Championship",
+      "shortName": "FRECA",
+      "category": "Формулы",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.fia.com/"
+    },
+    {
+      "id": "euroformula",
+      "name": "Euroformula Open",
+      "shortName": "Euroformula",
+      "category": "Формулы",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://euroformulaopen.net/"
+    },
+    {
+      "id": "gb3",
+      "name": "GB3 Championship",
+      "shortName": "GB3",
+      "category": "Формулы",
+      "region": "Великобритания",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.gb-3.net/"
+    },
+    {
+      "id": "eurocup-3",
+      "name": "Eurocup-3",
+      "shortName": "Eurocup-3",
+      "category": "Формулы",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://eurocup3.org/"
+    },
+    {
+      "id": "elms",
+      "name": "European Le Mans Series",
+      "shortName": "ELMS",
+      "category": "Выносливость",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.europeanlemansseries.com/"
+    },
+    {
+      "id": "alms",
+      "name": "Asian Le Mans Series",
+      "shortName": "Asian LMS",
+      "category": "Выносливость",
+      "region": "Азия",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.asianlemansseries.com/"
+    },
+    {
+      "id": "lmc",
+      "name": "Michelin Le Mans Cup",
+      "shortName": "Le Mans Cup",
+      "category": "Выносливость",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.lemanscup.com/"
+    },
+    {
+      "id": "igtc",
+      "name": "Intercontinental GT Challenge",
+      "shortName": "IGTC",
+      "category": "GT",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.intercontinentalgtchallenge.com/"
+    },
+    {
+      "id": "gt4-europe",
+      "name": "GT4 European Series",
+      "shortName": "GT4 Europe",
+      "category": "GT",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.gt4europeanseries.com/"
+    },
+    {
+      "id": "dtm",
+      "name": "DTM",
+      "shortName": "DTM",
+      "category": "GT",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.dtm.com/"
+    },
+    {
+      "id": "btcc",
+      "name": "British Touring Car Championship",
+      "shortName": "BTCC",
+      "category": "Туринг",
+      "region": "Великобритания",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.btcc.net/"
+    },
+    {
+      "id": "tcr-world",
+      "name": "TCR World Tour",
+      "shortName": "TCR World Tour",
+      "category": "Туринг",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://tcr-worldranking.com/"
+    },
+    {
+      "id": "tcr-europe",
+      "name": "TCR Europe",
+      "shortName": "TCR Europe",
+      "category": "Туринг",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://tcr-series.com/"
+    },
+    {
+      "id": "super-gt",
+      "name": "SUPER GT",
+      "shortName": "SUPER GT",
+      "category": "GT",
+      "region": "Япония",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://supergt.net/"
+    },
+    {
+      "id": "nascar-cup",
+      "name": "NASCAR Cup Series",
+      "shortName": "NASCAR Cup",
+      "category": "Сток-кары",
+      "region": "Северная Америка",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.nascar.com/"
+    },
+    {
+      "id": "nascar-xfinity",
+      "name": "NASCAR Xfinity Series",
+      "shortName": "NASCAR Xfinity",
+      "category": "Сток-кары",
+      "region": "Северная Америка",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.nascar.com/"
+    },
+    {
+      "id": "nascar-trucks",
+      "name": "NASCAR Craftsman Truck Series",
+      "shortName": "NASCAR Trucks",
+      "category": "Сток-кары",
+      "region": "Северная Америка",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.nascar.com/"
+    },
+    {
+      "id": "supercars",
+      "name": "Supercars Championship",
+      "shortName": "Supercars",
+      "category": "Туринг",
+      "region": "Австралия",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.supercars.com/"
+    },
+    {
+      "id": "wrc",
+      "name": "World Rally Championship",
+      "shortName": "WRC",
+      "category": "Ралли",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.wrc.com/"
+    },
+    {
+      "id": "wrc2",
+      "name": "WRC2",
+      "shortName": "WRC2",
+      "category": "Ралли",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.wrc.com/"
+    },
+    {
+      "id": "erc",
+      "name": "European Rally Championship",
+      "shortName": "ERC",
+      "category": "Ралли",
+      "region": "Европа",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.fiaerc.com/"
+    },
+    {
+      "id": "nls",
+      "name": "Nürburgring Langstrecken-Serie",
+      "shortName": "NLS",
+      "category": "Выносливость",
+      "region": "Германия",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.nuerburgring-langstrecken-serie.de/"
+    },
+    {
+      "id": "porsche-supercup",
+      "name": "Porsche Mobil 1 Supercup",
+      "shortName": "Porsche Supercup",
+      "category": "Формулы",
+      "region": "Мир",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.porsche.com/"
+    },
+    {
+      "id": "porsche-carrera",
+      "name": "Porsche Carrera Cup",
+      "shortName": "Carrera Cup",
+      "category": "GT",
+      "region": "Разные регионы",
+      "updateMode": "manual",
+      "status": "catalog",
+      "officialUrl": "https://www.porsche.com/"
+    }
+  ]
+}

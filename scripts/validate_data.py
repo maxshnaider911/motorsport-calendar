@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Validate the static database before deployment; does not rewrite user data."""
+import json, re, sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def load(rel): return json.loads((ROOT/rel).read_text(encoding='utf-8'))
+errors=[]
+try:
+    series_data=load('data/series.json'); events_data=load('data/2027/events.json'); sources_data=load('data/sources.json')
+    series=series_data['series']; events=events_data['events']; ids={s['id'] for s in series}
+    if len(ids)!=len(series): errors.append('Duplicate series IDs')
+    event_ids=set()
+    for i,e in enumerate(events,1):
+        where=f'event #{i} ({e.get("id")})'
+        if e['id'] in event_ids: errors.append(f'{where}: duplicate event ID')
+        event_ids.add(e['id'])
+        if e['startDate']>e['endDate']: errors.append(f'{where}: startDate after endDate')
+        if not e['seriesIds']: errors.append(f'{where}: no seriesIds')
+        for sid in e['seriesIds']:
+            if sid not in ids: errors.append(f'{where}: unknown series {sid}')
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',e['startDate']) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',e['endDate']): errors.append(f'{where}: invalid ISO date')
+    for s in series:
+        if s['updateMode']=='automatic' and s['id'] not in {sid for e in events for sid in e['seriesIds']}:
+            errors.append(f'series {s["id"]}: automatic series has no calendar events')
+    if errors:
+        print('\n'.join('ERROR: '+x for x in errors));sys.exit(1)
+    print(f'OK: {len(series)} series, {len(events)} events, {len(sources_data["sources"])} source definitions.')
+except Exception as exc:
+    print(f'ERROR: {exc}');sys.exit(1)

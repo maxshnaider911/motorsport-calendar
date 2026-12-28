@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": 1,
+  "season": 2027,
+  "updatedAt": "2026-12-28",
+  "dataMode": "seeded-from-official-calendar-pages",
+  "events": [
+    {
+      "id": "imsa-2027-01",
+      "name": "Roar Before The Rolex 24",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-24",
+      "circuit": "Daytona International Speedway",
+      "country": "США",
+      "kind": "test",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-02",
+      "name": "Rolex 24 At Daytona",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-31",
+      "circuit": "Daytona International Speedway",
+      "country": "США",
+      "kind": "race",
+      "round": 1,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-test-bahrain",
+      "name": "Предсезонные тесты F1 — Бахрейн",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-02-24",
+      "endDate": "2027-02-27",
+      "circuit": "Bahrain International Circuit",
+      "country": "Бахрейн",
+      "kind": "test",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": "Отдельное тестовое мероприятие, не этап чемпионата."
+    },
+    {
+      "id": "f1-2027-r01",
+      "name": "Bahrain Grand Prix — Bahrain",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-12",
+      "endDate": "2027-03-14",
+      "circuit": "Bahrain International Circuit",
+      "country": "Бахрейн",
+      "kind": "race",
+      "round": 1,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-03",
+      "name": "Mobil 1 Twelve Hours of Sebring",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-21",
+      "circuit": "Sebring International Raceway",
+      "country": "США",
+      "kind": "race",
+      "round": 2,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r02",
+      "name": "Saudi Arabian Grand Prix — Saudi Arabia",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-21",
+      "circuit": "Jeddah Corniche Circuit",
+      "country": "Саудовская Аравия",
+      "kind": "race",
+      "round": 2,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-prologue",
+      "name": "Официальный пролог WEC — Катар",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-22",
+      "circuit": "Lusail International Circuit",
+      "country": "Катар",
+      "kind": "test",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r01",
+      "name": "Qatar 1812km",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-03-25",
+      "endDate": "2027-03-27",
+      "circuit": "Lusail International Circuit",
+      "country": "Катар",
+      "kind": "race",
+      "round": 1,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r03",
+      "name": "Australian Grand Prix — Australia",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-04",
+      "circuit": "Albert Park Grand Prix Circuit",
+      "country": "Австралия",
+      "kind": "race",
+      "round": 3,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-02",
+      "name": "Sepang International Circuit",
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-04",
+      "circuit": "Sepang International Circuit",
+      "country": "Малайзия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-01",
+      "name": "Sonoma Raceway",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-04",
+      "circuit": "Sonoma Raceway",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r02",
+      "name": "6 Hours of Imola",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-09",
+      "endDate": "2027-04-11",
+      "circuit": "Autodromo Internazionale Enzo e Dino Ferrari",
+      "country": "Италия",
+      "kind": "race",
+      "round": 2,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r04",
+      "name": "Japanese Grand Prix — Japan",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-09",
+      "endDate": "2027-04-11",
+      "circuit": "Suzuka International Racing Course",
+      "country": "Япония",
+      "kind": "race",
+      "round": 4,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-03",
+      "name": "Circuit Paul Ricard",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-15",
+      "endDate": "2027-04-18",
+      "circuit": "Circuit Paul Ricard",
+      "country": "Франция",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-04",
+      "name": "Acura Grand Prix of Long Beach",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-17",
+      "circuit": "Streets of Long Beach",
+      "country": "США",
+      "kind": "race",
+      "round": 3,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r05",
+      "name": "Chinese Grand Prix — China",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-18",
+      "circuit": "Shanghai International Circuit",
+      "country": "Китай",
+      "kind": "race",
+      "round": 5,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-04",
+      "name": "Phillip Island Grand Prix Circuit",
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-18",
+      "circuit": "Phillip Island Grand Prix Circuit",
+      "country": "Австралия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r03",
+      "name": "6 Hours of Silverstone",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-25",
+      "circuit": "Silverstone Circuit",
+      "country": "Великобритания",
+      "kind": "race",
+      "round": 3,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-05",
+      "name": "Chang International Circuit",
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-02",
+      "circuit": "Chang International Circuit",
+      "country": "Таиланд",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r06",
+      "name": "Miami Grand Prix — Miami",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-02",
+      "circuit": "Miami International Autodrome",
+      "country": "США",
+      "kind": "race",
+      "round": 6,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-05",
+      "name": "WeatherTech Raceway Laguna Seca",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-02",
+      "circuit": "WeatherTech Raceway Laguna Seca",
+      "country": "США",
+      "kind": "race",
+      "round": 4,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-06",
+      "name": "Brands Hatch",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-02",
+      "circuit": "Brands Hatch",
+      "country": "Великобритания",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-07",
+      "name": "Circuit of The Americas",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-07",
+      "endDate": "2027-05-08",
+      "circuit": "Circuit of The Americas",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r04",
+      "name": "6 Hours of Spa-Francorchamps",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-13",
+      "endDate": "2027-05-15",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "country": "Бельгия",
+      "kind": "race",
+      "round": 4,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r07",
+      "name": "Canadian Grand Prix — Canada",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-23",
+      "circuit": "Circuit Gilles-Villeneuve",
+      "country": "Канада",
+      "kind": "race",
+      "round": 7,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-08",
+      "name": "Imola",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-23",
+      "circuit": "Imola",
+      "country": "Италия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-09",
+      "name": "Watkins Glen International",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-23",
+      "circuit": "Watkins Glen International",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-10",
+      "name": "Shell V-Power Motorsport Park (The Bend)",
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "season": 2027,
+      "startDate": "2027-05-28",
+      "endDate": "2027-05-30",
+      "circuit": "Shell V-Power Motorsport Park (The Bend)",
+      "country": "Австралия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-06",
+      "name": "Chevrolet Detroit Grand Prix",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-04",
+      "endDate": "2027-06-05",
+      "circuit": "Detroit Street Circuit",
+      "country": "США",
+      "kind": "race",
+      "round": 5,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r08",
+      "name": "Monaco Grand Prix — Monaco",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-04",
+      "endDate": "2027-06-06",
+      "circuit": "Circuit de Monaco",
+      "country": "Монако",
+      "kind": "race",
+      "round": 8,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r05",
+      "name": "24 Hours of Le Mans",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-09",
+      "endDate": "2027-06-13",
+      "circuit": "Circuit de la Sarthe",
+      "country": "Франция",
+      "kind": "race",
+      "round": 5,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-11",
+      "name": "Suzuka International Circuit",
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-11",
+      "endDate": "2027-06-13",
+      "circuit": "Suzuka International Circuit",
+      "country": "Япония",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-12",
+      "name": "Michelin Raceway Road Atlanta",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-18",
+      "endDate": "2027-06-20",
+      "circuit": "Michelin Raceway Road Atlanta",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r09",
+      "name": "Portuguese Grand Prix — Portugal",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-18",
+      "endDate": "2027-06-20",
+      "circuit": "Autódromo Internacional do Algarve",
+      "country": "Португалия",
+      "kind": "race",
+      "round": 9,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-13",
+      "name": "24 Hours of Spa",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-24",
+      "endDate": "2027-06-27",
+      "circuit": "24 Hours of Spa",
+      "country": "Бельгия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-07",
+      "name": "Sahlen’s Six Hours of The Glen",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-06-24",
+      "endDate": "2027-06-27",
+      "circuit": "Watkins Glen International",
+      "country": "США",
+      "kind": "race",
+      "round": 6,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r10",
+      "name": "British Grand Prix — Great Britain",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-02",
+      "endDate": "2027-07-04",
+      "circuit": "Silverstone Circuit",
+      "country": "Великобритания",
+      "kind": "race",
+      "round": 10,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r11",
+      "name": "Austrian Grand Prix — Austria",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-11",
+      "circuit": "Red Bull Ring",
+      "country": "Австрия",
+      "kind": "race",
+      "round": 11,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-08",
+      "name": "Chevrolet Grand Prix",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-11",
+      "circuit": "Canadian Tire Motorsport Park",
+      "country": "Канада",
+      "kind": "race",
+      "round": 7,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-14",
+      "name": "Fuji International Speedway",
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-11",
+      "circuit": "Fuji International Speedway",
+      "country": "Япония",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r06",
+      "name": "Rolex 6 Hours of São Paulo",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-11",
+      "circuit": "Autódromo José Carlos Pace",
+      "country": "Бразилия",
+      "kind": "race",
+      "round": 6,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-15",
+      "name": "Misano",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-16",
+      "endDate": "2027-07-18",
+      "circuit": "Misano",
+      "country": "Италия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r12",
+      "name": "Belgian Grand Prix — Belgium",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-23",
+      "endDate": "2027-07-25",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "country": "Бельгия",
+      "kind": "race",
+      "round": 12,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-16",
+      "name": "Sydney Motorsport Park",
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-23",
+      "endDate": "2027-07-25",
+      "circuit": "Sydney Motorsport Park",
+      "country": "Австралия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r13",
+      "name": "Hungarian Grand Prix — Hungary",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-30",
+      "endDate": "2027-08-01",
+      "circuit": "Hungaroring",
+      "country": "Венгрия",
+      "kind": "race",
+      "round": 13,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-17",
+      "name": "Magny-Cours",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-07-30",
+      "endDate": "2027-08-01",
+      "circuit": "Magny-Cours",
+      "country": "Франция",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-09",
+      "name": "Motul SportsCar Endurance Grand Prix",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-08-05",
+      "endDate": "2027-08-08",
+      "circuit": "Road America",
+      "country": "США",
+      "kind": "race",
+      "round": 8,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-10",
+      "name": "Michelin GT Challenge at VIR",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-08-20",
+      "endDate": "2027-08-22",
+      "circuit": "Virginia International Raceway",
+      "country": "США",
+      "kind": "race",
+      "round": 9,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-19",
+      "name": "Nürburgring",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-08-27",
+      "endDate": "2027-08-29",
+      "circuit": "Nürburgring",
+      "country": "Германия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-18",
+      "name": "Road America",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-08-27",
+      "endDate": "2027-08-29",
+      "circuit": "Road America",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r14",
+      "name": "Italian Grand Prix — Italy",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-03",
+      "endDate": "2027-09-05",
+      "circuit": "Autodromo Nazionale Monza",
+      "country": "Италия",
+      "kind": "race",
+      "round": 14,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-20",
+      "name": "Barber Motorsports Park",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-10",
+      "endDate": "2027-09-12",
+      "circuit": "Barber Motorsports Park",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r07",
+      "name": "Lone Star Le Mans",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-10",
+      "endDate": "2027-09-12",
+      "circuit": "Circuit of The Americas",
+      "country": "США",
+      "kind": "race",
+      "round": 7,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r15",
+      "name": "Spanish Grand Prix — Spain",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-10",
+      "endDate": "2027-09-12",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "country": "Испания",
+      "kind": "race",
+      "round": 15,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-11",
+      "name": "TireRack.com Battle On The Bricks",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-17",
+      "endDate": "2027-09-19",
+      "circuit": "Indianapolis Motor Speedway",
+      "country": "США",
+      "kind": "race",
+      "round": 10,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-21",
+      "name": "Zandvoort",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-17",
+      "endDate": "2027-09-19",
+      "circuit": "Zandvoort",
+      "country": "Нидерланды",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r08",
+      "name": "6 Hours of Fuji",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-24",
+      "endDate": "2027-09-26",
+      "circuit": "Fuji Speedway",
+      "country": "Япония",
+      "kind": "race",
+      "round": 8,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r16",
+      "name": "Azerbaijan Grand Prix — Azerbaijan",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-24",
+      "endDate": "2027-09-26",
+      "circuit": "Baku City Circuit",
+      "country": "Азербайджан",
+      "kind": "race",
+      "round": 16,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-22",
+      "name": "Queensland Raceway",
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "season": 2027,
+      "startDate": "2027-09-24",
+      "endDate": "2027-09-26",
+      "circuit": "Queensland Raceway",
+      "country": "Австралия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-23",
+      "name": "Beijing Street Circuit",
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "circuit": "Beijing Street Circuit",
+      "country": "Китай",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-25",
+      "name": "Hungaroring",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "circuit": "Hungaroring",
+      "country": "Венгрия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-24",
+      "name": "Indianapolis Motor Speedway",
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "circuit": "Indianapolis Motor Speedway",
+      "country": "США",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r17",
+      "name": "Turkish Grand Prix — Türkiye",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "circuit": "Istanbul Park",
+      "country": "Турция",
+      "kind": "race",
+      "round": 17,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "imsa-2027-12",
+      "name": "Motul Petit Le Mans",
+      "seriesIds": [
+        "imsa"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-06",
+      "endDate": "2027-10-09",
+      "circuit": "Michelin Raceway Road Atlanta",
+      "country": "США",
+      "kind": "race",
+      "round": 11,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r18",
+      "name": "Singapore Grand Prix — Singapore",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-08",
+      "endDate": "2027-10-10",
+      "circuit": "Marina Bay Street Circuit",
+      "country": "Сингапур",
+      "kind": "race",
+      "round": 18,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-27",
+      "name": "Barcelona",
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-22",
+      "endDate": "2027-10-24",
+      "circuit": "Barcelona",
+      "country": "Испания",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-26",
+      "name": "Shanghai International Circuit",
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-22",
+      "endDate": "2027-10-24",
+      "circuit": "Shanghai International Circuit",
+      "country": "Китай",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r19",
+      "name": "United States Grand Prix — United States",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-22",
+      "endDate": "2027-10-24",
+      "circuit": "Circuit of The Americas",
+      "country": "США",
+      "kind": "race",
+      "round": 19,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r20",
+      "name": "Mexico City Grand Prix — Mexico City",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-29",
+      "endDate": "2027-10-31",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "country": "Мексика",
+      "kind": "race",
+      "round": 20,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-28",
+      "name": "Mount Panorama Circuit",
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "season": 2027,
+      "startDate": "2027-10-29",
+      "endDate": "2027-10-31",
+      "circuit": "Mount Panorama Circuit",
+      "country": "Австралия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "wec-2027-r09",
+      "name": "8 Hours of Bahrain",
+      "seriesIds": [
+        "wec"
+      ],
+      "season": 2027,
+      "startDate": "2027-11-04",
+      "endDate": "2027-11-06",
+      "circuit": "Bahrain International Circuit",
+      "country": "Бахрейн",
+      "kind": "race",
+      "round": 9,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r21",
+      "name": "São Paulo Grand Prix — São Paulo",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-11-05",
+      "endDate": "2027-11-07",
+      "circuit": "Autódromo José Carlos Pace",
+      "country": "Бразилия",
+      "kind": "race",
+      "round": 21,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r22",
+      "name": "Las Vegas Grand Prix — Las Vegas",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-11-18",
+      "endDate": "2027-11-20",
+      "circuit": "Las Vegas Strip Circuit",
+      "country": "США",
+      "kind": "race",
+      "round": 22,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "gtwc-2027-29",
+      "name": "Adelaide Parklands Circuit",
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "season": 2027,
+      "startDate": "2027-11-25",
+      "endDate": "2027-11-28",
+      "circuit": "Adelaide Parklands Circuit",
+      "country": "Австралия",
+      "kind": "race",
+      "round": null,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.gt-world-challenge.com/calendar",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r23",
+      "name": "Qatar Grand Prix — Qatar",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-12-03",
+      "endDate": "2027-12-05",
+      "circuit": "Lusail International Circuit",
+      "country": "Катар",
+      "kind": "race",
+      "round": 23,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    },
+    {
+      "id": "f1-2027-r24",
+      "name": "Abu Dhabi Grand Prix — Abu Dhabi",
+      "seriesIds": [
+        "f1"
+      ],
+      "season": 2027,
+      "startDate": "2027-12-10",
+      "endDate": "2027-12-12",
+      "circuit": "Yas Marina Circuit",
+      "country": "ОАЭ",
+      "kind": "race",
+      "round": 24,
+      "status": "confirmed",
+      "timezone": null,
+      "sessions": [],
+      "officialUrl": "https://www.formula1.com/en/racing/2027",
+      "notes": null
+    }
+  ]
+}

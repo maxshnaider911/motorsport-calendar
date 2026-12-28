@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "lastChecked": "2026-12-28",
+  "sources": [
+    {
+      "id": "f1",
+      "seriesIds": [
+        "f1"
+      ],
+      "name": "F1 2027 calendar",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "method": "official-page-watch",
+      "automationStatus": "monitoring",
+      "lastChecked": "2026-12-28",
+      "notes": "The official calendar page publishes 24 rounds and pre-season test dates. Live extraction must be validated before enabling automatic writes."
+    },
+    {
+      "id": "wec",
+      "seriesIds": [
+        "wec"
+      ],
+      "name": "FIA WEC 2027 calendar",
+      "url": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "method": "official-article-watch",
+      "automationStatus": "monitoring",
+      "lastChecked": "2026-12-28",
+      "notes": "Official article contains nine rounds plus Prologue. Calendar parser needs fixture-based testing."
+    },
+    {
+      "id": "imsa",
+      "seriesIds": [
+        "imsa"
+      ],
+      "name": "IMSA 2027 Event Information",
+      "url": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "method": "official-page-watch",
+      "automationStatus": "monitoring",
+      "lastChecked": "2026-12-28",
+      "notes": "Official event page lists event date ranges and links to schedules/entry lists. No public API contract confirmed."
+    },
+    {
+      "id": "gtwc",
+      "seriesIds": [
+        "gtwc-europe",
+        "gtwc-america",
+        "gtwc-asia",
+        "gtwc-australia"
+      ],
+      "name": "SRO GT World Challenge global calendar",
+      "url": "https://www.gt-world-challenge.com/calendar",
+      "method": "official-page-watch",
+      "automationStatus": "monitoring",
+      "lastChecked": "2026-12-28",
+      "notes": "Official global calendar contains all four regional series. Parser must preserve regional series IDs and distinguish same-weekend events."
+    }
+  ]
+}
