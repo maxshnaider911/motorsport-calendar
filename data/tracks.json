@@ -1,0 +1,2095 @@
+{
+  "schemaVersion": 1,
+  "season": 2027,
+  "updatedAt": "2026-12-28",
+  "imagePolicy": "Commons images are linked to original file pages; unlabeled illustrations are decorative and are not track maps.",
+  "tracks": [
+    {
+      "id": "track-001",
+      "name": "Adelaide Parklands Circuit",
+      "aliases": [
+        "Adelaide Parklands Circuit"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-29"
+      ],
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-002",
+      "name": "Albert Park Grand Prix Circuit",
+      "aliases": [
+        "Albert Park Grand Prix Circuit"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r03"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Melbourne%20Grand%20Prix%20Circuit%2C%20March%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Melbourne_Grand_Prix_Circuit%2C_March_22%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-003",
+      "name": "Anhembi Sambadrome Circuit",
+      "aliases": [
+        "Anhembi Sambadrome Circuit"
+      ],
+      "country": "Бразилия",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-4"
+      ],
+      "seriesIds": [
+        "formula-e"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-004",
+      "name": "Autódromo Hermanos Rodríguez",
+      "aliases": [
+        "Autódromo Hermanos Rodríguez"
+      ],
+      "country": "Мексика",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-1",
+        "f1-2027-r20"
+      ],
+      "seriesIds": [
+        "formula-e",
+        "f1"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aut%C3%B3dromo%20Hermanos%20Rodr%C3%ADguez%2C%20June%204%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez%2C_June_4%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-005",
+      "name": "Autódromo Internacional do Algarve",
+      "aliases": [
+        "Autódromo Internacional do Algarve"
+      ],
+      "country": "Португалия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r09"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-006",
+      "name": "Autodromo Internazionale Enzo e Dino Ferrari",
+      "aliases": [
+        "Autodromo Internazionale Enzo e Dino Ferrari",
+        "Imola"
+      ],
+      "country": "Италия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "wec-2027-r02",
+        "gtwc-2027-08"
+      ],
+      "seriesIds": [
+        "wec",
+        "gtwc-europe"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-007",
+      "name": "Autódromo José Carlos Pace",
+      "aliases": [
+        "Autódromo José Carlos Pace"
+      ],
+      "country": "Бразилия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "wec-2027-r06",
+        "f1-2027-r21"
+      ],
+      "seriesIds": [
+        "wec",
+        "f1"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Aut%C3%B3dromo%20Jos%C3%A9%20Carlos%20Pace%2C%20July%203%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace%2C_July_3%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-008",
+      "name": "Autodromo Nazionale Monza",
+      "aliases": [
+        "Autodromo Nazionale Monza"
+      ],
+      "country": "Италия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r14"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": 5.793,
+      "corners": 11,
+      "firstGp": 1950,
+      "description": "Монца — скоростной автодром в Королевском парке. Длинные прямые, низкая прижимная сила и жёсткие торможения перед шиканами — характерные черты трассы, известной как «Храм скорости».",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Monza%20track%20map.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Monza_track_map.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Autodromo%20Nazionale%20Monza%2C%20April%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_Monza%2C_April_22%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/italy-autodromo-nazionalemonza.FiJN1jnQlRLeHqOxIt13m",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-009",
+      "name": "Bahrain International Circuit",
+      "aliases": [
+        "Bahrain International Circuit"
+      ],
+      "country": "Бахрейн",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-test-bahrain",
+        "f1-2027-r01",
+        "wec-2027-r09"
+      ],
+      "seriesIds": [
+        "f1",
+        "wec"
+      ],
+      "eventsCount": 3,
+      "lengthKm": 5.412,
+      "corners": 15,
+      "firstGp": 2004,
+      "description": "Автодром в Сахире построен посреди пустынного ландшафта. Длинные прямые чередуются с тяжёлыми торможениями и медленными поворотами — это делает важными стабильность задней оси и работу с шинами.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20F1%20CourseLayout%20Bahrain.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:2022_F1_CourseLayout_Bahrain.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahrain%20International%20Circuit%2C%20November%202%2C%202017%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit%2C_November_2%2C_2017_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/bahrain-bahrain-international-circuit-sakhir",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-010",
+      "name": "Baku City Circuit",
+      "aliases": [
+        "Baku City Circuit"
+      ],
+      "country": "Азербайджан",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r16"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Baku%20City%20Circuit%2C%20April%209%2C%202018%20SkySat.jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Baku_City_Circuit%2C_April_9%2C_2018_SkySat.jpg",
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-011",
+      "name": "Barber Motorsports Park",
+      "aliases": [
+        "Barber Motorsports Park"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-20"
+      ],
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-012",
+      "name": "Beijing Street Circuit",
+      "aliases": [
+        "Beijing Street Circuit"
+      ],
+      "country": "Китай",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "gtwc-2027-23"
+      ],
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-013",
+      "name": "Brands Hatch",
+      "aliases": [
+        "Brands Hatch"
+      ],
+      "country": "Великобритания",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "gtwc-2027-06",
+        "fe-2027-9"
+      ],
+      "seriesIds": [
+        "gtwc-europe",
+        "formula-e"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-014",
+      "name": "Canadian Tire Motorsport Park",
+      "aliases": [
+        "Canadian Tire Motorsport Park"
+      ],
+      "country": "Канада",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-08"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-015",
+      "name": "Chang International Circuit",
+      "aliases": [
+        "Chang International Circuit"
+      ],
+      "country": "Таиланд",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-05"
+      ],
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-016",
+      "name": "Circuit de Barcelona-Catalunya",
+      "aliases": [
+        "Circuit de Barcelona-Catalunya",
+        "Barcelona"
+      ],
+      "country": "Испания",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r15",
+        "gtwc-2027-27"
+      ],
+      "seriesIds": [
+        "f1",
+        "gtwc-europe"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20Barcelona-Catalunya%2C%20April%2019%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_Barcelona-Catalunya%2C_April_19%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-017",
+      "name": "Circuit de la Sarthe",
+      "aliases": [
+        "Circuit de la Sarthe"
+      ],
+      "country": "Франция",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "wec-2027-r05"
+      ],
+      "seriesIds": [
+        "wec"
+      ],
+      "eventsCount": 1,
+      "lengthKm": 13.626,
+      "corners": null,
+      "firstGp": null,
+      "description": "Трасса «24 часов Ле-Мана» сочетает постоянные участки автодрома и дороги общего пользования. Длинные скоростные секции делают особенно важными надёжность, аэродинамическую эффективность и стабильность машины на длинной дистанции.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20la%20Sarthe%20track%20map-ru.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_la_Sarthe_track_map-ru.svg",
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.24h-lemans.com/en",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-018",
+      "name": "Circuit de Monaco",
+      "aliases": [
+        "Circuit de Monaco"
+      ],
+      "country": "Монако",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "fe-2027-7",
+        "f1-2027-r08"
+      ],
+      "seriesIds": [
+        "formula-e",
+        "f1"
+      ],
+      "eventsCount": 2,
+      "lengthKm": 3.337,
+      "corners": 19,
+      "firstGp": 1950,
+      "description": "Городская трасса проходит по узким улицам княжества. Здесь особенно важны точность пилотирования, квалификация и работа с трафиком: возможности для обгонов ограничены.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Carlo%20Formula%201%20track%20map.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Formula_1_track_map.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20Monaco%2C%20April%201%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_Monaco%2C_April_1%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/monaco-circuit-de-monaco-monte-carlo.2ZWRtIcSI6ZzVGX1uGRpkJ",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-019",
+      "name": "Circuit de Spa-Francorchamps",
+      "aliases": [
+        "Circuit de Spa-Francorchamps",
+        "24 Hours of Spa"
+      ],
+      "country": "Бельгия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "wec-2027-r04",
+        "gtwc-2027-13",
+        "f1-2027-r12"
+      ],
+      "seriesIds": [
+        "wec",
+        "gtwc-europe",
+        "f1"
+      ],
+      "eventsCount": 3,
+      "lengthKm": 7.004,
+      "corners": 19,
+      "firstGp": 1950,
+      "description": "Спа-Франкоршам расположен в Арденнах и отличается перепадами высот, быстрыми дугами и переменчивой погодой. Среди самых известных участков — подъём Eau Rouge–Raidillon и длинная прямая Kemmel.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Spa-Francorchamps%20of%20Belgium.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Spa-Francorchamps_of_Belgium.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20de%20Spa-Francorchamps%2C%20April%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_de_Spa-Francorchamps%2C_April_22%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/belgium-circuit-de-spa-francorchamps.3LltuYaAXVRU8iezEsjzGw",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-020",
+      "name": "Circuit Gilles-Villeneuve",
+      "aliases": [
+        "Circuit Gilles-Villeneuve"
+      ],
+      "country": "Канада",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r07"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": 4.361,
+      "corners": 14,
+      "firstGp": 1978,
+      "description": "Полуостровная трасса на острове Нотр-Дам в Монреале — скоростной stop-and-go автодром с длинными прямыми, тяжёлыми торможениями и знаменитой «Стеной чемпионов».",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Gilles%20Villeneuve.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Gilles-Villeneuve%2C%20May%2029%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles-Villeneuve%2C_May_29%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/canada-circuit-de-gilles-villeneuve-montreal.3ootdKogPeMEGqcNpleNrN",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-021",
+      "name": "Circuit of The Americas",
+      "aliases": [
+        "Circuit of the Americas",
+        "Circuit of The Americas"
+      ],
+      "country": "США",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-2",
+        "gtwc-2027-07",
+        "wec-2027-r07",
+        "f1-2027-r19"
+      ],
+      "seriesIds": [
+        "formula-e",
+        "gtwc-america",
+        "wec",
+        "f1"
+      ],
+      "eventsCount": 4,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20of%20the%20Americas%2C%20April%2022%2C%202018%20SkySat%20(cropped2).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_of_the_Americas%2C_April_22%2C_2018_SkySat_(cropped2).jpg",
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-022",
+      "name": "Circuit Paul Ricard",
+      "aliases": [
+        "Circuit Paul Ricard"
+      ],
+      "country": "Франция",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-03"
+      ],
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Paul%20Ricard%2C%20April%2022%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Circuit_Paul_Ricard%2C_April_22%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-023",
+      "name": "Circuit Zandvoort",
+      "aliases": [
+        "Circuit Zandvoort",
+        "Zandvoort"
+      ],
+      "country": "Нидерланды",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "fe-2027-10",
+        "gtwc-2027-21"
+      ],
+      "seriesIds": [
+        "formula-e",
+        "gtwc-europe"
+      ],
+      "eventsCount": 2,
+      "lengthKm": 4.259,
+      "corners": 14,
+      "firstGp": null,
+      "description": "Зандворт проходит среди прибрежных дюн. Несколько виражей имеют заметный уклон, а узкий профиль и перепады высот делают трассу необычной для современного календаря.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Zandvoort.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Zandvoort.svg",
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-circuit-zandvoort.3yxmn4LiWkbNTKpad7IRSo",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-024",
+      "name": "Circuito de Madrid Jarama-RACE",
+      "aliases": [
+        "Circuito de Madrid Jarama-RACE"
+      ],
+      "country": "Испания",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-11"
+      ],
+      "seriesIds": [
+        "formula-e"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-025",
+      "name": "Daytona International Speedway",
+      "aliases": [
+        "Daytona International Speedway"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-01",
+        "imsa-2027-02"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Комплекс в Дейтона-Бич известен овальным суперспидвеем и комбинированной конфигурацией дорожной трассы. Rolex 24 проходит по дорожной конфигурации, объединяющей овал и внутренние повороты.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Daytona%20International%20Speedway%20Road%20Course%202024.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Daytona_International_Speedway_Road_Course_2024.svg",
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.daytonainternationalspeedway.com/",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-026",
+      "name": "Detroit Street Circuit",
+      "aliases": [
+        "Detroit Street Circuit"
+      ],
+      "country": "США",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "imsa-2027-06"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-027",
+      "name": "Fuji Speedway",
+      "aliases": [
+        "Fuji International Speedway",
+        "Fuji Speedway"
+      ],
+      "country": "Япония",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-14",
+        "wec-2027-r08"
+      ],
+      "seriesIds": [
+        "gtwc-asia",
+        "wec"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-028",
+      "name": "Haitang Bay Circuit",
+      "aliases": [
+        "Haitang Bay Circuit"
+      ],
+      "country": "Китай",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-5"
+      ],
+      "seriesIds": [
+        "formula-e"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-029",
+      "name": "Hungaroring",
+      "aliases": [
+        "Hungaroring"
+      ],
+      "country": "Венгрия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r13",
+        "gtwc-2027-25"
+      ],
+      "seriesIds": [
+        "f1",
+        "gtwc-europe"
+      ],
+      "eventsCount": 2,
+      "lengthKm": 4.381,
+      "corners": 14,
+      "firstGp": 1986,
+      "description": "Хунгароринг — извилистая трасса недалеко от Будапешта. Короткие прямые и последовательности поворотов требуют хорошего сцепления и стабильного поведения машины в медленных и среднескоростных секциях.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungaroring.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Hungaroring.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungaroring%2C%20April%2028%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Hungaroring%2C_April_28%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/hungary-hungaroring-budapest.3Sz0BTKiIf7ov9bnezZ5dU",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-030",
+      "name": "Indianapolis Motor Speedway",
+      "aliases": [
+        "Indianapolis Motor Speedway"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-11",
+        "gtwc-2027-24"
+      ],
+      "seriesIds": [
+        "imsa",
+        "gtwc-america"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-031",
+      "name": "Istanbul Park",
+      "aliases": [
+        "Istanbul Park"
+      ],
+      "country": "Турция",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r17"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-032",
+      "name": "Jeddah Corniche Circuit",
+      "aliases": [
+        "Jeddah Corniche Circuit"
+      ],
+      "country": "Саудовская Аравия",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "f1-2027-r02",
+        "fe-2027-6"
+      ],
+      "seriesIds": [
+        "f1",
+        "formula-e"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-033",
+      "name": "Las Vegas Strip Circuit",
+      "aliases": [
+        "Las Vegas Strip Circuit"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r22"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-034",
+      "name": "Lusail International Circuit",
+      "aliases": [
+        "Lusail International Circuit"
+      ],
+      "country": "Катар",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "wec-2027-prologue",
+        "wec-2027-r01",
+        "f1-2027-r23"
+      ],
+      "seriesIds": [
+        "wec",
+        "f1"
+      ],
+      "eventsCount": 3,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-035",
+      "name": "Magny-Cours",
+      "aliases": [
+        "Magny-Cours"
+      ],
+      "country": "Франция",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-17"
+      ],
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-036",
+      "name": "Marina Bay Street Circuit",
+      "aliases": [
+        "Marina Bay Street Circuit"
+      ],
+      "country": "Сингапур",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "f1-2027-r18"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina%20Bay%20Street%20Circuit%2C%20May%208%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Street_Circuit%2C_May_8%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-037",
+      "name": "Miami International Autodrome",
+      "aliases": [
+        "Miami International Autodrome"
+      ],
+      "country": "США",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-3",
+        "f1-2027-r06"
+      ],
+      "seriesIds": [
+        "formula-e",
+        "f1"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-038",
+      "name": "Michelin Raceway Road Atlanta",
+      "aliases": [
+        "Michelin Raceway Road Atlanta"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-12",
+        "imsa-2027-12"
+      ],
+      "seriesIds": [
+        "gtwc-america",
+        "imsa"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-039",
+      "name": "Misano",
+      "aliases": [
+        "Misano"
+      ],
+      "country": "Италия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-15"
+      ],
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-040",
+      "name": "Mount Panorama Circuit",
+      "aliases": [
+        "Mount Panorama Circuit"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-28"
+      ],
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-041",
+      "name": "Nürburgring",
+      "aliases": [
+        "Nürburgring"
+      ],
+      "country": "Германия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-19"
+      ],
+      "seriesIds": [
+        "gtwc-europe"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-042",
+      "name": "Phillip Island Grand Prix Circuit",
+      "aliases": [
+        "Phillip Island Grand Prix Circuit"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-04"
+      ],
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-043",
+      "name": "Queensland Raceway",
+      "aliases": [
+        "Queensland Raceway"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-22"
+      ],
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-044",
+      "name": "Red Bull Ring",
+      "aliases": [
+        "Red Bull Ring"
+      ],
+      "country": "Австрия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r11"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Bull%20Ring%2C%20April%2018%2C%202018%20SkySat.jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Red_Bull_Ring%2C_April_18%2C_2018_SkySat.jpg",
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-045",
+      "name": "Road America",
+      "aliases": [
+        "Road America"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-09",
+        "gtwc-2027-18"
+      ],
+      "seriesIds": [
+        "imsa",
+        "gtwc-america"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-046",
+      "name": "Sebring International Raceway",
+      "aliases": [
+        "Sebring International Raceway"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-03"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-047",
+      "name": "Sepang International Circuit",
+      "aliases": [
+        "Sepang International Circuit"
+      ],
+      "country": "Малайзия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-02"
+      ],
+      "seriesIds": [
+        "gtwc-asia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-048",
+      "name": "Shanghai International Circuit",
+      "aliases": [
+        "Shanghai International Circuit"
+      ],
+      "country": "Китай",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "f1-2027-r05",
+        "fe-2027-12",
+        "gtwc-2027-26"
+      ],
+      "seriesIds": [
+        "f1",
+        "formula-e",
+        "gtwc-asia"
+      ],
+      "eventsCount": 3,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai%20International%20Circuit%2C%20April%207%2C%202018%20SkySat.jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Shanghai_International_Circuit%2C_April_7%2C_2018_SkySat.jpg",
+      "sourceUrl": "https://www.formula1.com/en/racing/2027",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-049",
+      "name": "Shell V-Power Motorsport Park (The Bend)",
+      "aliases": [
+        "Shell V-Power Motorsport Park (The Bend)"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-10"
+      ],
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-050",
+      "name": "Silverstone Circuit",
+      "aliases": [
+        "Silverstone Circuit"
+      ],
+      "country": "Великобритания",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "wec-2027-r03",
+        "f1-2027-r10"
+      ],
+      "seriesIds": [
+        "wec",
+        "f1"
+      ],
+      "eventsCount": 2,
+      "lengthKm": 5.891,
+      "corners": 18,
+      "firstGp": 1950,
+      "description": "Сильверстоун построен на территории бывшего аэродрома. Быстрые связки Maggots–Becketts–Chapel требуют точного баланса и высокой аэродинамической эффективности.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20Silverstone.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Circuit_Silverstone.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Silverstone%20Circuit%2C%20July%202%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit%2C_July_2%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/great-britain-silverstone",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-051",
+      "name": "Sonoma Raceway",
+      "aliases": [
+        "Sonoma Raceway"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-01"
+      ],
+      "seriesIds": [
+        "gtwc-america"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-052",
+      "name": "Streets of Long Beach",
+      "aliases": [
+        "Streets of Long Beach"
+      ],
+      "country": "США",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "imsa-2027-04"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-053",
+      "name": "Suzuka International Racing Course",
+      "aliases": [
+        "Suzuka International Racing Course",
+        "Suzuka International Circuit"
+      ],
+      "country": "Япония",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r04",
+        "gtwc-2027-11"
+      ],
+      "seriesIds": [
+        "f1",
+        "gtwc-asia"
+      ],
+      "eventsCount": 2,
+      "lengthKm": 5.807,
+      "corners": 18,
+      "firstGp": 1987,
+      "description": "Сузука известна уникальной конфигурацией в форме восьмёрки с пересечением трассы на мосту. Быстрые связки, включая S-кривые первого сектора, требуют точного ритма и баланса.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzuka%20circuit%20map--2005.svg?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Suzuka_circuit_map--2005.svg",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzuka%20International%20Racing%20Course%2C%20July%2010%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Suzuka_International_Racing_Course%2C_July_10%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/information/japan-suzuka-international-racing-course.2XjOiKgIHRRBVVpp5N3S5t",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-054",
+      "name": "Sydney Motorsport Park",
+      "aliases": [
+        "Sydney Motorsport Park"
+      ],
+      "country": "Австралия",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-16"
+      ],
+      "seriesIds": [
+        "gtwc-australia"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-055",
+      "name": "Tempelhof Airport Street Circuit",
+      "aliases": [
+        "Tempelhof Airport Street Circuit"
+      ],
+      "country": "Германия",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-8"
+      ],
+      "seriesIds": [
+        "formula-e"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-056",
+      "name": "Tokyo Street Circuit",
+      "aliases": [
+        "Tokyo Street Circuit"
+      ],
+      "country": "Япония",
+      "type": "street",
+      "typeLabel": "Городская / временная трасса",
+      "eventIds": [
+        "fe-2027-13"
+      ],
+      "seriesIds": [
+        "formula-e"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Временная городская или специальная конфигурация. Схема может меняться от сезона к сезону; точная версия должна подтверждаться организатором конкретного этапа.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-057",
+      "name": "Virginia International Raceway",
+      "aliases": [
+        "Virginia International Raceway"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-10"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-058",
+      "name": "Watkins Glen International",
+      "aliases": [
+        "Watkins Glen International"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "gtwc-2027-09",
+        "imsa-2027-07"
+      ],
+      "seriesIds": [
+        "gtwc-america",
+        "imsa"
+      ],
+      "eventsCount": 2,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.gt-world-challenge.com/calendar",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-059",
+      "name": "WeatherTech Raceway Laguna Seca",
+      "aliases": [
+        "WeatherTech Raceway Laguna Seca"
+      ],
+      "country": "США",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "imsa-2027-05"
+      ],
+      "seriesIds": [
+        "imsa"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Постоянная гоночная площадка. Подробные характеристики и схема конкретной конфигурации будут добавляться по мере проверки официальных материалов.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "layoutNote": "Точная схема этой конфигурации пока не добавлена. Вместо неё показана тематическая иллюстрация, не являющаяся планом трассы."
+    },
+    {
+      "id": "track-060",
+      "name": "Yas Marina Circuit",
+      "aliases": [
+        "Yas Marina Circuit"
+      ],
+      "country": "ОАЭ",
+      "type": "circuit",
+      "typeLabel": "Постоянный автодром",
+      "eventIds": [
+        "f1-2027-r24"
+      ],
+      "seriesIds": [
+        "f1"
+      ],
+      "eventsCount": 1,
+      "lengthKm": 5.281,
+      "corners": 16,
+      "firstGp": 2009,
+      "description": "Яс-Марина расположена на острове Яс в Абу-Даби. Трасса проходит рядом с мариной и комплексом отеля, а гонки часто стартуют при дневном свете и завершаются уже в темноте.",
+      "layoutImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Yas%20Marina%20Circuit.png?width=1280",
+      "layoutSource": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit.png",
+      "photoImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Yas%20Marina%20Circuit%2C%20October%2012%2C%202018%20SkySat%20(cropped).jpg?width=1280",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Yas_Marina_Circuit%2C_October_12%2C_2018_SkySat_(cropped).jpg",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf",
+      "layoutNote": "Архивная схема из Wikimedia Commons. Конфигурация и разметка могут отличаться от версии, используемой конкретной серией в сезоне 2027."
+    },
+    {
+      "id": "track-061",
+      "name": "Греция",
+      "aliases": [
+        "Греция"
+      ],
+      "country": "Греция",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-7"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-062",
+      "name": "Италия",
+      "aliases": [
+        "Италия"
+      ],
+      "country": "Италия",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-8"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-063",
+      "name": "Канарские острова",
+      "aliases": [
+        "Канарские острова"
+      ],
+      "country": "Испания",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-5"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-064",
+      "name": "Кения",
+      "aliases": [
+        "Кения"
+      ],
+      "country": "Кения",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-3"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-065",
+      "name": "Монте-Карло",
+      "aliases": [
+        "Монте-Карло"
+      ],
+      "country": "Монако",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-1"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-066",
+      "name": "Парагвай",
+      "aliases": [
+        "Парагвай"
+      ],
+      "country": "Парагвай",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-13"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-067",
+      "name": "Саудовская Аравия",
+      "aliases": [
+        "Саудовская Аравия"
+      ],
+      "country": "Саудовская Аравия",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-15"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-068",
+      "name": "США",
+      "aliases": [
+        "США"
+      ],
+      "country": "США",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-11"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-069",
+      "name": "Умео",
+      "aliases": [
+        "Умео"
+      ],
+      "country": "Швеция",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-2"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-070",
+      "name": "Хорватия",
+      "aliases": [
+        "Хорватия"
+      ],
+      "country": "Хорватия",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-4"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-071",
+      "name": "Чили",
+      "aliases": [
+        "Чили"
+      ],
+      "country": "Чили",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-14"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-072",
+      "name": "Шотландия",
+      "aliases": [
+        "Шотландия"
+      ],
+      "country": "Великобритания",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-12"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-073",
+      "name": "Эстония",
+      "aliases": [
+        "Эстония"
+      ],
+      "country": "Эстония",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-9"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-074",
+      "name": "Ювяскюля",
+      "aliases": [
+        "Ювяскюля"
+      ],
+      "country": "Финляндия",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-10"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    },
+    {
+      "id": "track-075",
+      "name": "Япония",
+      "aliases": [
+        "Япония"
+      ],
+      "country": "Япония",
+      "type": "rally",
+      "typeLabel": "Ралли / спецучастки",
+      "eventIds": [
+        "wrc-2027-6"
+      ],
+      "seriesIds": [
+        "wrc"
+      ],
+      "eventsCount": 1,
+      "lengthKm": null,
+      "corners": null,
+      "firstGp": null,
+      "description": "Раллийный маршрут состоит из специальных участков на дорогах общего пользования. Конкретный маршрут, покрытие и карта спецучастков зависят от издания ралли; следи за публикацией официального маршрутного гида.",
+      "layoutImage": null,
+      "layoutSource": null,
+      "photoImage": null,
+      "photoSource": null,
+      "sourceUrl": "https://www.wrc.com/en/calendar",
+      "layoutNote": "Для ралли нет одной постоянной конфигурации круга: организатор публикует маршрут и карты спецучастков отдельно."
+    }
+  ]
+}
