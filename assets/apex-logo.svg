@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" role="img" aria-labelledby="title">
 <title id="title">APEX Motorsport Calendar</title>
 <g transform="translate(2 2)">
 <path fill="#f5f6f8" d="M5 87 46 12h21l17 33-15 6-13-25-32 61zM72 64l15-6 15 29H83z"/>
@@ -11,5 +11,5 @@
 <path d="M147 24h61l-6 16h-42l-3 8h38l-6 15h-38l-4 10h43l-6 16h-62z"/>
 <path d="M206 24h23l10 19 24-19h24l-40 32 19 33h-24l-11-20-26 20h-25l43-33z"/>
 </g>
-<path d="M301 23h39l-5 5h-39z" fill="#f12b35"/>
+<path d="M358 17h36l-5 5h-36z" fill="#f12b35"/>
 </svg>
