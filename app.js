@@ -10,7 +10,7 @@ const favs = () => JSON.parse(localStorage.getItem('mc-favs') || '[]');
 const setFavs = a => localStorage.setItem('mc-favs', JSON.stringify(a));
 let tab='home', selectedSeries=null, selectedDetail='overview', searchText='', activeCategory='Все', activeMonth='Все', selectedEvent=null, selectedTrack=null, guideMode='weekends';
 
-async function getJSON(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw new Error(`${path}: ${r.status}`);return r.json();}
+async function getJSON(path){const r=await fetch(path);if(!r.ok)throw new Error(`${path}: ${r.status}`);return r.json();}
 async function init(){
   try { const [s,e,src,m,t,c,g,r]=await Promise.all([getJSON('./data/series.json'),getJSON('./data/2027/events.json'),getJSON('./data/sources.json'),getJSON('./data/meta.json'),getJSON('./data/tracks.json'),getJSON('./data/series-covers.json'),getJSON('./data/series-guides.json'),getJSON('./data/results.json')]); DATA.series=s.series;DATA.events=e.events;DATA.sources=src.sources;DATA.meta=m;DATA.tracks=t.tracks;DATA.covers=c.covers;DATA.guides=g.guides;DATA.results=r.results;buildEventPhotoAssignments(); }
   catch(err){ $('#view').innerHTML=`<div class="empty">Не удалось загрузить базу данных.<br><small>${esc(err.message)}</small><p>Открой сайт через GitHub Pages или локальный веб-сервер — режим file:// не поддерживает загрузку JSON.</p></div>`; return; }
