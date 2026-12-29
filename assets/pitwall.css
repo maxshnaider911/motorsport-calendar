@@ -692,3 +692,20 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
  .home-event-row:hover,.calendar-row:hover{transform:translateX(3px)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+/* APEX RACING IDENTITY — visual direction from supplied reference */
+:root{--apex-racing-red:#ff1731;--apex-carbon-black:#08090d;--apex-metal:#f4f4f5}
+[data-theme="dark"]{--accent:#ff1731;--apex-red:#ff1731}
+.home-masthead{isolation:isolate;background:radial-gradient(ellipse at 82% 25%,#25262e 0%,transparent 42%),linear-gradient(145deg,#050609,#0b0c11 65%,#101116);border-color:#292b34;color:#f5f6f8}
+.home-masthead:before{right:-7%;top:-50%;width:65%;height:220%;transform:rotate(-18deg);background:repeating-linear-gradient(90deg,transparent 0 42px,#ffffff08 42px 84px),repeating-linear-gradient(0deg,transparent 0 42px,#ffffff08 42px 84px);mask-image:linear-gradient(90deg,transparent,#000)}
+.home-masthead:after{width:3px;background:linear-gradient(#ff1731,#c90018);box-shadow:0 0 15px #ff173155}
+.home-masthead-copy h1{color:#f5f6f8;font-weight:700;letter-spacing:-.025em}
+.home-masthead-copy h1 em{color:#ff1731}
+.home-masthead-copy p{color:#d9dbe1}
+.home-masthead-index{color:#f5f6f8;border-color:#ffffff30}
+[data-theme="dark"] .topbar{background:linear-gradient(180deg,#090a0f 45%,transparent)}
+[data-theme="dark"] .event-card,[data-theme="dark"] .series-card{border-color:#292b34}
+.nav-item.active{color:var(--accent)}
+@media(max-width:640px){.home-masthead:before{width:85%;opacity:.65}}
+@media(prefers-reduced-motion:no-preference){@keyframes apex-racing-light{0%{box-shadow:0 0 4px #ff173133}50%{box-shadow:0 0 14px #ff173166}100%{box-shadow:0 0 4px #ff173133}}.home-masthead:after{animation:apex-racing-light 5s ease-in-out infinite}}
