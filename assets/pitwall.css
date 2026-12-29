@@ -695,3 +695,6 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 
 /* Compact event media: remove unreliable remote white thumbnails */
 .home-event-map,.calendar-row-map{position:relative;background:transparent!important;overflow:hidden}.home-event-map img,.calendar-row-map img,.home-event-map span,.calendar-row-map span{display:none!important}.home-event-map:after,.calendar-row-map:after{content:'';display:block;width:24px;height:2px;background:var(--race-accent,#e32b36);transform:skewX(-35deg);opacity:.8;margin:auto}.calendar-save{display:block;width:100%;margin-top:12px;padding:12px;border:0;border-radius:8px;background:#d52b35;color:white;font-weight:600;cursor:pointer}
+
+/* Suppress unverified raster circuit overlays in featured hero */
+.feature-race-map img,.feature-race-map .feature-map-pending{display:none!important}.feature-race-map{background:transparent!important;pointer-events:none}.feature-race-map .feature-map-label{display:none!important}
