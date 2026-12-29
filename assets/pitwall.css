@@ -698,3 +698,5 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 
 /* Suppress unverified raster circuit overlays in featured hero */
 .feature-race-map img,.feature-race-map .feature-map-pending{display:none!important}.feature-race-map{background:transparent!important;pointer-events:none}.feature-race-map .feature-map-label{display:none!important}
+
+.calendar-session-controls{margin:0 0 18px;padding:12px 0;border-bottom:1px solid var(--line,#ffffff20)}.calendar-session-chips{display:flex;gap:7px;overflow-x:auto;padding:8px 0;scrollbar-width:thin}.calendar-session-chips button{flex:none;padding:8px 13px;border:1px solid var(--line,#ffffff25);border-radius:8px;background:var(--panel,transparent);color:var(--ink,inherit);font:inherit;font-size:12px;cursor:pointer}.calendar-session-chips button[aria-pressed=true]{background:#cf2634;color:#fff;border-color:#cf2634}.calendar-session-summary{display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px 10px 56px}.calendar-session-summary span{font-size:11px;color:var(--ink,inherit)}.calendar-session-summary small{opacity:.7}
