@@ -581,11 +581,7 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 @media(max-width:380px){.home-event-copy h3,.calendar-row-copy h3{font-size:13px}.nav-item small{font-size:9px}}
 
 
-/* LIGHT THEME — surface-aware contrast; keep photographic heroes dark */
-[data-theme="light"]{
- --muted:#515a65;--faint:#626b76;
- --glass-fill:rgba(248,250,253,.86);--glass-edge:rgba(65,78,95,.24);
-}
+
 
 .calendar-series-filters{margin:12px 0;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink)}
 .calendar-series-filters summary{padding:13px 15px;cursor:pointer;font-size:12px;font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center}
