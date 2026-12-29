@@ -2,13 +2,13 @@ const APP_URL = "https://maxshnaider911.github.io/motorsport-calendar/";
 const DATA_ROOT = new URL("data/", APP_URL);
 
 const text = {
-  start: "Motorsport Calendar\n\nReal racing. One calendar.\n\nOpen the Mini App or use /next to see the next race.",
-  help: "/app — Open Mini App\n/next — Next race\n/calendar — Open calendar\n/weekend — Open Weekend Guide\n/help — Commands",
+  start: "🏁 APEX MOTORSPORT CALENDAR\n\nNEVER MISS THE APEX,\nNEVER MISS A RACE.\n\n🏎 Formula 1 · Endurance · GT · Rally\n\nYour racing calendar in one place.\n\nUse /next to discover the next race or open APEX below.",
+  help: "🏁 APEX / COMMAND CENTER\n\n/app — Open APEX\n/next — Next race\n/calendar — Season calendar\n/weekend — Weekend Guide\n/help — Command center",
   unavailable: "Calendar data is temporarily unavailable. Open the app to check the latest information.",
   none: "No upcoming race was found in the available calendar."
 };
 
-function appKeyboard(label = "OPEN APP") {
+function appKeyboard(label = "🏁 OPEN APEX") {
   return { inline_keyboard: [[{ text: label, web_app: { url: APP_URL } }]] };
 }
 
@@ -41,7 +41,7 @@ async function nextRace() {
   const race = races[0];
   if (!race) return text.none;
   const dates = race.startDate === race.endDate ? race.startDate : race.startDate + " – " + race.endDate;
-  return "NEXT RACE\n\n" + race.name + "\n" + dates + (race.circuit ? "\n" + race.circuit : "") + "\n\nSchedule shown by calendar date, not session start time.";
+  return "🏁 APEX / NEXT RACE\n━━━━━━━━━━━━━━\n\n" + race.name + "\n" + dates + (race.circuit ? "\n" + race.circuit : "") + "\n\nSchedule shown by calendar date, not session start time.";
 }
 
 async function send(token, payload) {
@@ -82,10 +82,10 @@ export default {
       case "/start": payload = reply(message.chat.id, text.start, appKeyboard()); break;
       case "/app":
       case "/calendar":
-      case "/weekend": payload = reply(message.chat.id, "Open Motorsport Calendar:", appKeyboard(command === "/calendar" ? "OPEN CALENDAR APP" : "OPEN APP")); break;
+      case "/weekend": payload = reply(message.chat.id, "🏁 APEX MOTORSPORT\n\nYour racing calendar is ready.", appKeyboard(command === "/calendar" ? "OPEN CALENDAR APP" : "OPEN APP")); break;
       case "/next": payload = reply(message.chat.id, await nextRace(), appKeyboard()); break;
       case "/help": payload = reply(message.chat.id, text.help, appKeyboard()); break;
-      default: payload = reply(message.chat.id, "Use /help to see available commands.", appKeyboard());
+      default: payload = reply(message.chat.id, "🏁 Unknown command.\nUse /help to explore APEX.", appKeyboard());
     }
     try { await send(env.BOT_TOKEN, payload); } catch { return new Response("Upstream error", { status: 502 }); }
     return Response.json({ ok: true });
