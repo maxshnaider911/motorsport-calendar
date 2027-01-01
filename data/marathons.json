@@ -21,7 +21,10 @@
       "rosterNote": "Организатор сообщил о ранней заявке из 37 автомобилей, но полный поимённый список экипажей ещё не подтверждён.",
       "driverSource": "https://www.24hseries.com/races/michelin-24h-kyalami-2027",
       "fieldCount": 37,
-      "fieldLabel": "автомобилей в ранней заявке"
+      "fieldLabel": "автомобилей в ранней заявке",
+      "imageUrl": "https://www.allthingsmotoringinternational.com/images/1000/blogs/241126/Nine-Hours-of-SAES-Kyalami-1.JPG",
+      "imageSource": "https://www.allthingsmotoringinternational.com/articles/high-stakes-showdown-awaits-at-kyalami-for-southern-african-endurance-series-finale",
+      "imageCredit": "All Things Motoring International"
     },
     {
       "id": "daytona-2027",
@@ -1025,7 +1028,10 @@
       "officialUrl": "https://www.imsa.com/2027/schedule",
       "rosterStatus": "pending",
       "rosterNote": "Официальный календарь 2027 опубликован. Отдельная поимённая заявка экипажей на 12 Hours of Sebring ещё не подтверждена.",
-      "driverSource": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/"
+      "driverSource": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
+      "imageUrl": "https://www.crash.net/sites/default/files/2025-03/12SEBRING_DOLE_24_0343.jpg?aspect_ratio=16%3A9&width=1600",
+      "imageSource": "https://www.crash.net/le-mans/news/1064687/1/2025-imsa-full-entry-list-sebring-12-hours",
+      "imageCredit": "Crash.net"
     },
     {
       "id": "mugello-2027",
@@ -1043,7 +1049,10 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-12h-mugello-2027",
       "rosterStatus": "pending",
       "rosterNote": "Страница гонки и даты опубликованы; подтверждённого полного списка пилотов 2027 пока нет.",
-      "driverSource": "https://www.24hseries.com/races/michelin-12h-mugello-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-mugello-2027",
+      "imageUrl": "https://www.mugellocircuit.it/images/djevents/1741-michelin-12h-mugello-1/download-68_copia.jpg",
+      "imageSource": "https://www.mugellocircuit.it/it/gare/details/2026-03-20/1741-michelin-12h-mugello-1",
+      "imageCredit": "Mugello Circuit"
     },
     {
       "id": "spa12-2027",
@@ -1097,7 +1106,10 @@
       "officialUrl": "https://www.24h-rennen.de/termine/",
       "rosterStatus": "pending",
       "rosterNote": "Даты 2027 подтверждены организатором; полный официальный список автомобилей и пилотов ещё не опубликован.",
-      "driverSource": "https://www.24h-rennen.de/termine/"
+      "driverSource": "https://www.24h-rennen.de/termine/",
+      "imageUrl": "https://cdn-9.motorsport.com/images/amp/KYp4PlNY/s6/uebersicht-alle-sieger-der-24h-nuerburgring-24082201.jpg",
+      "imageSource": "https://de.motorsport.com/langstrecke/news/uebersicht-alle-sieger-der-24h-nuerburgring-24082201/3413458/",
+      "imageCredit": "Motorsport.com"
     },
     {
       "id": "paulricard-2027",
@@ -1521,7 +1533,10 @@
       "officialUrl": "https://www.circuit-zolder.be/en/event/24-hours-of-zolder/",
       "rosterStatus": "pending",
       "rosterNote": "Организатор опубликовал расписание и даты, но заявка команд и пилотов на 2027 год ещё не доступна.",
-      "driverSource": "https://www.circuit-zolder.be/en/event/24-hours-of-zolder/"
+      "driverSource": "https://www.circuit-zolder.be/en/event/24-hours-of-zolder/",
+      "imageUrl": "https://www.vkwlimburg.be/media/d4cnr3ag/foto-24u.jpeg",
+      "imageSource": "https://www.vkwlimburg.be/activiteiten/zomeractiviteit-bezoek-achter-de-schermen-24u-van-zolder/",
+      "imageCredit": "VKW Limburg"
     },
     {
       "id": "barcelona-2027",
@@ -1557,7 +1572,10 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-21st-coppa-florio-12h-sicily-2027",
       "rosterStatus": "pending",
       "rosterNote": "Регистрация на отдельное мероприятие открыта, полный список пилотов и экипажей ещё не подтверждён.",
-      "driverSource": "https://www.24hseries.com/races/michelin-21st-coppa-florio-12h-sicily-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-21st-coppa-florio-12h-sicily-2027",
+      "imageUrl": "https://www.acisport.it/public/2022/img/ACI-SPORT/Mixed/c.i._sport_prototipi_-_pergusa_2022.jpg",
+      "imageSource": "https://www.acisport.it/it/ACI-SPORT/notizie/2023/117314/pergusa-ospita-il-terzo-aci-racing-weekend-stagionale",
+      "imageCredit": "ACI Sport"
     }
   ]
 }
