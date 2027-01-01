@@ -669,3 +669,111 @@ h1,h2,h3{font-weight:700;letter-spacing:normal;overflow-wrap:normal;word-break:n
 .calendar-masthead>.calendar-top-filters{grid-column:1/-1;width:100%;display:flex;flex-direction:column;gap:8px;order:3;position:relative;z-index:2;margin:16px 0 0}.calendar-masthead>.calendar-top-filters>.calendar-series-filters{display:block;width:100%;order:0;margin:0}.calendar-masthead>.calendar-top-filters>.calendar-session-controls{display:flex;width:100%;order:1;margin:0}
 
 .home-countdown{margin:12px 0 24px;padding:20px;border:1px solid var(--line,#ffffff20);border-radius:16px;background:var(--panel,#121318);color:var(--ink,#fff)}.countdown-head{display:flex;justify-content:space-between;gap:8px;font-size:10px;letter-spacing:.08em}.countdown-state{color:var(--accent,#e52d3b)}.countdown-units{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:18px 0}.countdown-units>div{flex:1;min-width:0}.countdown-units strong{display:block;font-size:clamp(24px,6vw,48px);font-weight:600;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.countdown-units small{display:block;margin-top:8px;font-size:10px;opacity:.65}.countdown-units i{font-style:normal;font-size:24px;color:var(--accent,#e52d3b)}.countdown-note{font-size:11px;opacity:.65;line-height:1.4}@media(prefers-reduced-motion:reduce){.home-countdown{animation:none}}
+
+
+/* APEX / ENDURANCE MARATHONS */
+.marathons-masthead{padding:10px 0 24px;border-bottom:1px solid var(--line)}
+.marathons-masthead-row{display:flex;align-items:end;justify-content:space-between;gap:22px;padding:18px 0 24px}
+.marathons-masthead-row h1{margin:0 0 13px;font-size:clamp(54px,9vw,100px);line-height:.82;letter-spacing:-.08em;text-transform:uppercase}
+.marathons-masthead-row h1 span{color:var(--accent)}
+.marathons-masthead-row p{max-width:560px;margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+.marathons-season-mark{flex:0 0 150px;min-height:120px;display:flex;flex-direction:column;justify-content:end;align-items:flex-end;border-left:1px solid var(--line);padding-left:18px}
+.marathons-season-mark b{font:900 57px/.82 var(--display);letter-spacing:-.07em;color:transparent;-webkit-text-stroke:1px rgba(238,242,245,.65)}
+.marathons-season-mark small{margin-top:12px;color:var(--accent);font:900 8px/1.5 var(--body);letter-spacing:1.5px;text-align:right}
+.marathons-statline{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong)}
+.marathons-statline>div{display:flex;align-items:baseline;gap:10px;padding:15px 13px;border-right:1px solid var(--line)}
+.marathons-statline>div:first-child{padding-left:0}.marathons-statline>div:last-child{border-right:0}
+.marathons-statline b{font:900 30px/.9 var(--display);letter-spacing:-.04em}
+.marathons-statline span{font:800 7px/1.3 var(--body);letter-spacing:1px;color:var(--muted)}
+.marathons-toolbar{display:flex;gap:10px;margin:24px 0 30px}
+.marathons-toolbar .search{min-width:0;flex:1}
+.marathons-list-heading{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.marathons-list-heading h2{margin:5px 0 0}
+.marathons-list-heading>span{font:850 8px/1 var(--body);letter-spacing:1.2px;color:var(--muted)}
+.marathons-list{display:grid;gap:18px}
+.marathon-card{--marathon-accent:var(--accent);display:grid;grid-template-columns:minmax(230px,.78fr) minmax(0,1.22fr);overflow:hidden;border:1px solid var(--line-strong);border-radius:4px 26px 4px 4px;background:linear-gradient(145deg,#161c25,#0e1218 70%);box-shadow:0 14px 40px #0003}
+.marathon-visual{position:relative;min-height:100%;isolation:isolate;overflow:hidden;background:#121923}
+.marathon-visual img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;filter:saturate(.76) contrast(1.08);transition:transform .5s}
+.marathon-card:hover .marathon-visual img{transform:scale(1.035)}
+.marathon-visual-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#05080c82,transparent 30%,#05080ce8 100%),linear-gradient(90deg,transparent 55%,#090d14a8)}
+.marathon-visual:after{content:"";position:absolute;inset:0;border-right:1px solid #ffffff20;background:repeating-linear-gradient(130deg,transparent 0 22px,#ffffff08 23px,transparent 24px 46px);pointer-events:none}
+.marathon-visual-top{position:absolute;top:17px;left:17px;right:17px;display:flex;justify-content:space-between;gap:10px;color:#e3e7ed;font:850 7px/1 var(--body);letter-spacing:1.2px}
+.marathon-visual-top span:last-child{color:#bdc4cd}
+.marathon-visual-bottom{position:absolute;left:19px;right:19px;bottom:19px;display:flex;align-items:end;justify-content:space-between;gap:10px}
+.marathon-visual-bottom b{font:900 clamp(76px,9vw,122px)/.72 var(--display);letter-spacing:-.09em;color:var(--marathon-accent);text-shadow:0 8px 30px #0008}
+.marathon-visual-bottom span{max-width:120px;text-align:right;color:#e3e6eb;font:850 8px/1.35 var(--body);letter-spacing:1.1px;text-transform:uppercase}
+.marathon-content{min-width:0;padding:24px 25px 18px}
+.marathon-kicker{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font:800 8px/1.35 var(--body);letter-spacing:.9px;text-transform:uppercase}
+.marathon-kicker span{max-width:75%}
+.marathon-kicker b{flex:none;padding:5px 7px;border:1px solid color-mix(in srgb,var(--marathon-accent) 60%,transparent);color:var(--marathon-accent)}
+.marathon-content>h2{margin:14px 0 7px;font-size:clamp(27px,3vw,39px);line-height:.98;letter-spacing:-.055em;text-transform:uppercase}
+.marathon-location{color:#c3cad3;font-size:10px;font-weight:700}
+.marathon-location i{padding:0 4px;color:var(--marathon-accent);font-style:normal}
+.marathon-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 17px;margin:18px 0;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.marathon-facts>div{display:flex;flex-direction:column;gap:5px;padding:6px 0}
+.marathon-facts small{color:var(--muted);font:850 7px/1.2 var(--body);letter-spacing:1.1px}
+.marathon-facts b{font-size:10px;line-height:1.4;font-weight:800}
+.marathon-summary{margin:0 0 14px;color:#d9dde3;font-size:12px;line-height:1.65}
+.marathon-highlight{padding:12px 14px;border-left:2px solid var(--marathon-accent);background:#ffffff07}
+.marathon-highlight>span{color:var(--marathon-accent);font:900 7px/1 var(--body);letter-spacing:1.3px}
+.marathon-highlight p{margin:7px 0 0;color:#c4cbd4;font-size:11px;line-height:1.55}
+.marathon-roster{margin-top:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.marathon-roster>summary{min-height:49px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;font-size:11px;font-weight:850}
+.marathon-roster>summary::-webkit-details-marker{display:none}
+.marathon-roster>summary:after{content:"+";margin-left:auto;color:var(--marathon-accent,var(--accent));font:800 20px/1 var(--display)}
+.marathon-roster[open]>summary:after{content:"−"}
+.marathon-roster>summary small{color:var(--muted);font-size:8px;font-weight:700;text-align:right}
+.marathon-roster-group{margin:12px 0 18px}
+.marathon-roster-group h4{margin:0 0 9px;color:#e7e9ed;font:900 9px/1.4 var(--body);letter-spacing:.7px;text-transform:uppercase}
+.marathon-roster-group h4 small{color:var(--muted);font-size:8px}
+.marathon-entry{padding:10px 0;border-top:1px solid var(--line)}
+.marathon-entry-head{display:flex;align-items:center;gap:10px}
+.marathon-car-number{flex:none;min-width:35px;color:var(--marathon-accent,var(--accent));font:900 17px/1 var(--display)}
+.marathon-entry-head>div{display:flex;flex-direction:column;gap:3px}
+.marathon-entry-head b,.marathon-entry-head> b{font-size:10px;line-height:1.4}
+.marathon-entry-head small{color:var(--muted);font-size:9px}
+.marathon-driver-list{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0 45px}
+.marathon-driver-list span,.marathon-name-cloud span{display:inline-flex;padding:5px 7px;border:1px solid var(--line);background:#ffffff05;color:#dce1e7;font-size:9px;line-height:1.2}
+.marathon-driver-list span.is-tbd{color:#9ba1aa;border-style:dashed;font-style:italic}
+.marathon-name-cloud{display:flex;flex-wrap:wrap;gap:6px}
+.marathon-manufacturer{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:9px}
+.marathon-manufacturer>b{color:var(--marathon-accent,var(--accent));text-transform:uppercase}
+.marathon-manufacturer>span{color:#c8ced6;line-height:1.55}
+.marathon-roster-note,.marathon-roster-pending{margin:12px 0;padding:11px 12px;border:1px solid var(--line);background:#ffffff05;color:var(--muted);font-size:10px;line-height:1.55}
+.marathon-roster-pending b{display:block;color:#e8ebef;font-size:10px}
+.marathon-roster-pending p{margin:6px 0 0}
+.marathon-roster-source{margin:12px 0 14px;font-size:9px;font-weight:800}
+.marathon-roster-source a,.marathon-card-footer a{color:var(--marathon-accent,var(--accent));text-decoration:none}
+.marathon-card-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font:850 7px/1.4 var(--body);letter-spacing:.7px;color:var(--muted)}
+.marathon-card-footer a{text-align:right;font-size:8px;letter-spacing:.2px}
+.marathons-footnote{margin:20px 0 0;color:var(--muted);font-size:9px;line-height:1.55}
+@media(max-width:760px){
+ .marathons-masthead-row{gap:12px;padding:16px 0 20px}
+ .marathons-masthead-row h1{font-size:clamp(49px,14vw,76px)}
+ .marathons-season-mark{flex-basis:94px;min-height:95px;padding-left:10px}
+ .marathons-season-mark b{font-size:43px}
+ .marathons-season-mark small{font-size:7px}
+ .marathons-statline>div{display:flex;flex-direction:column;gap:6px;padding:11px 7px}
+ .marathons-statline b{font-size:25px}
+ .marathons-statline span{font-size:6px;letter-spacing:.7px}
+ .marathons-toolbar{gap:7px}
+ .marathons-toolbar .filter{min-width:112px}
+ .marathon-card{grid-template-columns:1fr;border-radius:4px 22px 4px 4px}
+ .marathon-visual{min-height:205px}
+ .marathon-visual:after{border-right:0;border-bottom:1px solid #ffffff20}
+ .marathon-visual-bottom b{font-size:88px}
+ .marathon-content{padding:19px 16px 15px}
+ .marathon-content>h2{font-size:31px}
+ .marathon-facts{gap:0 11px;margin:14px 0}
+ .marathon-card-footer{align-items:flex-start;flex-direction:column}
+ .marathon-card-footer a{text-align:left}
+ .marathon-manufacturer{grid-template-columns:88px minmax(0,1fr)}
+ .marathon-driver-list{margin-left:0}
+}
+@media(max-width:390px){
+ .marathons-season-mark{flex-basis:75px}
+ .marathons-season-mark b{font-size:35px}
+ .marathons-statline span{font-size:5.5px}
+ .marathons-toolbar{flex-direction:column}
+ .marathons-toolbar .filter{width:100%}
+}
