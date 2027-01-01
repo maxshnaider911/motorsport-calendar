@@ -1,6 +1,6 @@
 {
   "updatedAt": "2027-01-01",
-  "note": "Representative archive race-action photographs for the 2027 calendar. These are historical event images, not photos from the 2027 races. Each image links to its Wikimedia Commons source and retains author and license metadata.",
+  "note": "Representative archive race-action photographs for the 2027 calendar. These are historical event images, not photos from the 2027 races. Each image links to its Wikimedia Commons source and retains author and license metadata. Formula E gallery extended with Tokyo 2024 and Berlin 2025 track-action photography; each item links to its original Commons file and retains author/license attribution.",
   "covers": [
     {
       "seriesId": "gtwc-america",
@@ -331,16 +331,6 @@
       "year": 2024,
       "caption": "Ford Mustang GT3 на 6 часах Спа 2024",
       "alt": "Carrera Cup: Ford Mustang GT3 на 6 часах Спа 2024"
-    },
-    {
-      "seriesId": "formula-e",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Tokyo%20e-Prix%20race%20start%202.jpg?width=1280",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Tokyo_e-Prix_race_start_2.jpg",
-      "credit": "Morio",
-      "license": "CC BY-SA 4.0",
-      "year": 2024,
-      "caption": "Старт Токио E-Prix 2024",
-      "alt": "Formula E: Старт Токио E-Prix 2024"
     },
     {
       "seriesId": "f1",
@@ -747,6 +737,149 @@
       "year": 2024,
       "caption": "GT World Challenge Europe · Nürburgring 2024 · Lamborghini Huracán GT3 #78",
       "alt": "Lamborghini Huracán GT3 #78 at the 2024 GT World Challenge Europe Nürburgring round",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Tokyo%20e-Prix%20race%20start%201.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Tokyo_e-Prix_race_start_1.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · race start",
+      "alt": "Formula E: Tokyo E-Prix 2024 · race start",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake%20Dennis%202024%20Tokyo%20FP2.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jake_Dennis_2024_Tokyo_FP2.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · Jake Dennis",
+      "alt": "Formula E: Tokyo E-Prix 2024 · Jake Dennis",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Bird%202024%20Tokyo%20FP2.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam_Bird_2024_Tokyo_FP2.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · Sam Bird",
+      "alt": "Formula E: Tokyo E-Prix 2024 · Sam Bird",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pascal%20Wehrlein%202024%20Tokyo%20FP2.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pascal_Wehrlein_2024_Tokyo_FP2.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · Pascal Wehrlein",
+      "alt": "Formula E: Tokyo E-Prix 2024 · Pascal Wehrlein",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitch%20Evans%202024%20Tokyo%20FP2.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitch_Evans_2024_Tokyo_FP2.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · Mitch Evans",
+      "alt": "Formula E: Tokyo E-Prix 2024 · Mitch Evans",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20Cassidy%202024%20Tokyo%20FP2-1.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nick_Cassidy_2024_Tokyo_FP2-1.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · Nick Cassidy",
+      "alt": "Formula E: Tokyo E-Prix 2024 · Nick Cassidy",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver%20Rowland%202024%20Tokyo.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oliver_Rowland_2024_Tokyo.jpg",
+      "credit": "Morio",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "caption": "Tokyo E-Prix 2024 · Oliver Rowland",
+      "alt": "Formula E: Tokyo E-Prix 2024 · Oliver Rowland",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-07-11%20Motorsport%2C%20ABB%20FIA%20Formula%20E%20World%20Championship%2C%20Berlin%20E-Prix%202025%20STP%200070.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-11_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2025_STP_0070.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Berlin E-Prix 2025 · Edoardo Mortara",
+      "alt": "Formula E: Berlin E-Prix 2025 · Edoardo Mortara",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-07-11%20Motorsport%2C%20ABB%20FIA%20Formula%20E%20World%20Championship%2C%20Berlin%20E-Prix%202025%20STP%200079.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-11_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2025_STP_0079.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Berlin E-Prix 2025 · Mahindra Racing",
+      "alt": "Formula E: Berlin E-Prix 2025 · Mahindra Racing",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-07-11%20Motorsport%2C%20ABB%20FIA%20Formula%20E%20World%20Championship%2C%20Berlin%20E-Prix%202025%20STP%200095.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-11_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2025_STP_0095.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Berlin E-Prix 2025 · Mahindra Racing",
+      "alt": "Formula E: Berlin E-Prix 2025 · Mahindra Racing",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-07-11%20Motorsport%2C%20ABB%20FIA%20Formula%20E%20World%20Championship%2C%20Berlin%20E-Prix%202025%20STP%200102.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-11_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2025_STP_0102.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Berlin E-Prix 2025 · Mahindra Racing",
+      "alt": "Formula E: Berlin E-Prix 2025 · Mahindra Racing",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-07-12%20Motorsport%2C%20ABB%20FIA%20Formula%20E%20World%20Championship%2C%20Berlin%20E-Prix%202025%20STP%200163.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-12_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2025_STP_0163.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Berlin E-Prix 2025 · race action",
+      "alt": "Formula E: Berlin E-Prix 2025 · race action",
+      "kind": "race"
+    },
+    {
+      "seriesId": "formula-e",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-07-12%20Motorsport%2C%20ABB%20FIA%20Formula%20E%20World%20Championship%2C%20Berlin%20E-Prix%202025%20STP%200176.jpg?width=1280",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-12_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2025_STP_0176.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "caption": "Berlin E-Prix 2025 · race action",
+      "alt": "Formula E: Berlin E-Prix 2025 · race action",
       "kind": "race"
     }
   ]
