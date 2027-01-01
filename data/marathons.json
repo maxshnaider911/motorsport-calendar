@@ -1,0 +1,1558 @@
+{
+  "schemaVersion": 1,
+  "season": 2027,
+  "updatedAt": "2027-01-01",
+  "events": [
+    {
+      "id": "kyalami-2027",
+      "name": "Michelin 24H Kyalami",
+      "hours": 24,
+      "dateLabel": "8–10 января 2027",
+      "raceDate": "9–10 января",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "trackName": "Kyalami Grand Prix Circuit",
+      "country": "ЮАР",
+      "organizer": "Creventic · Michelin 24H SERIES",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "Первый африканский этап Creventic на легендарной трассе Kyalami. Старт гонки запланирован на субботу, финиш — в воскресенье; поле ранней регистрации насчитывает 37 автомобилей.",
+      "highlight": "Высокогорная трасса в Йоханнесбурге, движение против часовой стрелки и серьёзная нагрузка на экипажи в ночные часы.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-24h-kyalami-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Организатор сообщил о ранней заявке из 37 автомобилей, но полный поимённый список экипажей ещё не подтверждён.",
+      "driverSource": "https://www.24hseries.com/races/michelin-24h-kyalami-2027"
+    },
+    {
+      "id": "daytona-2027",
+      "name": "Rolex 24 At Daytona",
+      "hours": 24,
+      "dateLabel": "27–31 января 2027",
+      "raceDate": "30–31 января",
+      "circuit": "Daytona International Speedway",
+      "trackName": "Daytona International Speedway",
+      "country": "США",
+      "organizer": "IMSA WeatherTech SportsCar Championship",
+      "classes": "GTP · LMP2 · GTD PRO · GTD",
+      "summary": "Открывающий большой сезон американской гонки на выносливость 24-часовой марафон на дорожной конфигурации Daytona. В предварительной заявке — 61 автомобиль в четырёх классах.",
+      "highlight": "Одна из главных гонок американского эндьюранса: прототипы GTP делят трассу с LMP2 и несколькими классами GT. В экипаже Verstappen Racing заявлен Max Verstappen.",
+      "officialUrl": "https://www.daytonainternationalspeedway.com/rolex-24-entry-list/",
+      "rosterStatus": "official",
+      "rosterNote": "Предварительная официальная заявка Daytona International Speedway. Составы с пометкой TBD не дополнены предположениями.",
+      "driverSource": "https://www.daytonainternationalspeedway.com/rolex-24-entry-list/",
+      "entries": [
+        {
+          "cls": "GTP",
+          "no": "5",
+          "team": "JDC-Miller MotorSports / Mustang Sampling",
+          "car": "Porsche 963",
+          "drivers": [
+            "Sébastien Bourdais",
+            "Pietro Fittipaldi",
+            "Enzo Trulli",
+            "Bryce Aron"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "6",
+          "team": "Porsche Penske Motorsport",
+          "car": "Porsche 963",
+          "drivers": [
+            "Kevin Estre",
+            "Laurin Heinrich",
+            "Laurens Vanthoor"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "7",
+          "team": "Porsche Penske Motorsport",
+          "car": "Porsche 963",
+          "drivers": [
+            "Felipe Nasr",
+            "Julien Andlauer",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "10",
+          "team": "Wayne Taylor Racing",
+          "car": "Cadillac V-Series.R",
+          "drivers": [
+            "Ricky Taylor",
+            "Filipe Albuquerque",
+            "Will Stevens"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "23",
+          "team": "Aston Martin THOR Team",
+          "car": "Aston Martin Valkyrie",
+          "drivers": [
+            "Ross Gunn",
+            "Roman De Angelis",
+            "Alex Riberas"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "24",
+          "team": "BMW M Team WRT",
+          "car": "BMW M Hybrid V8",
+          "drivers": [
+            "Dan Harper",
+            "Dries Vanthoor",
+            "Kevin Magnussen",
+            "Raffaele Marciello"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "25",
+          "team": "BMW M Team WRT",
+          "car": "BMW M Hybrid V8",
+          "drivers": [
+            "Marco Wittmann",
+            "Sheldon van der Linde",
+            "Robin Frijns"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "31",
+          "team": "Cadillac Whelen",
+          "car": "Cadillac V-Series.R",
+          "drivers": [
+            "Jack Aitken",
+            "Frederik Vesti",
+            "Earl Bamber",
+            "Luke Browning"
+          ]
+        },
+        {
+          "cls": "GTP",
+          "no": "40",
+          "team": "Wayne Taylor Racing",
+          "car": "Cadillac V-Series.R",
+          "drivers": [
+            "Jordan Taylor",
+            "Louis Delétraz",
+            "Norman Nato"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "2",
+          "team": "United Autosports",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Phil Fayer",
+            "Mikkel Jensen",
+            "Hunter McElrea",
+            "Ben Hanley"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "04",
+          "team": "Crowdstrike Racing by APR",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "George Kurtz",
+            "Alex Quinn",
+            "Toby Sowery",
+            "Malthe Jakobsen"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "8",
+          "team": "Tower Motorsports",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "John Farano",
+            "Griffin Peebles",
+            "Renger van der Zande",
+            "Tristan Vautier"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "9",
+          "team": "Proton Competition",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "TBD",
+            "TBD",
+            "TBD",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "11",
+          "team": "Shopify Rebellion by TDS",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Tobi Lütke",
+            "Mathias Beche",
+            "Sami Meguetounif",
+            "Esteban Masson"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "18",
+          "team": "Era Motorsport",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Ben Keating",
+            "Ryan Dalziel",
+            "TBD",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "22",
+          "team": "United Autosports",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Nick Boulle",
+            "Paul Di Resta",
+            "Ian Aguilera",
+            "Doriane Pin"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "29",
+          "team": "Shopify Rebellion by TDS",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Steven Thomas",
+            "Scott Huffaker",
+            "David Heinemeier Hansson",
+            "Tom Blomqvist"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "37",
+          "team": "Intersport Racing",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Jon Field",
+            "Lenny Ried",
+            "Sergio Sette Camara",
+            "Stelios Kolovos"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "43",
+          "team": "Inter Europol Competition",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Bijoy Garg",
+            "Tom Dillmann",
+            "António Félix da Costa",
+            "Jeremy Clarke"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "52",
+          "team": "Bryan Herta Autosport with PR1 Mathiasen Motorsports",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Misha Goikhberg",
+            "Theodor Jensen",
+            "Callum Ilott",
+            "Victor Martins"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "73",
+          "team": "Unconventional Racing",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Ferdinand Habsburg",
+            "Naveen Rao",
+            "Conrad Laursen",
+            "Rik Koen"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "99",
+          "team": "AO Racing",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "PJ Hyett",
+            "Dane Cameron",
+            "Sebastian Alvarez",
+            "Connor Zilisch"
+          ]
+        },
+        {
+          "cls": "LMP2",
+          "no": "343",
+          "team": "Inter Europol Competition",
+          "car": "ORECA LMP2 07",
+          "drivers": [
+            "Jakub Smiechowski",
+            "Nick Yelloly",
+            "Nolan Siegel",
+            "Daniel Goldburg"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "3",
+          "team": "Corvette Racing by Pratt Miller Motorsports",
+          "car": "Corvette Z06 GT3.R",
+          "drivers": [
+            "Antonio Garcia",
+            "Alexander Sims",
+            "Charlie Eastwood"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "03",
+          "team": "Verstappen Racing",
+          "car": "Mercedes-AMG GT3",
+          "drivers": [
+            "Daniel Juncadella",
+            "Jules Gounon",
+            "Max Verstappen"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "4",
+          "team": "Corvette Racing by Pratt Miller Motorsports",
+          "car": "Corvette Z06 GT3.R",
+          "drivers": [
+            "Tommy Milner",
+            "Nicky Catsburg",
+            "Nico Varrone"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "14",
+          "team": "Gazoo Racing with Vasser Sullivan",
+          "car": "GR GT3 Concept",
+          "drivers": [
+            "Jack Hawksworth",
+            "Ben Barnicoat",
+            "Kyle Kirkwood"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "21",
+          "team": "AF Corse USA",
+          "car": "Ferrari 296 GT3 EVO",
+          "drivers": [
+            "Simon Mann",
+            "Alec Udell",
+            "Tommaso Mosca",
+            "Alessio Rovera"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "033",
+          "team": "Triarsi Competizione",
+          "car": "Ferrari 296 GT3 EVO",
+          "drivers": [
+            "Davide Rigon",
+            "Daniel Serra",
+            "TBD",
+            "Alessandro Pier Guidi"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "46",
+          "team": "Hanley Motorsports",
+          "car": "BMW M4 GT3 EVO",
+          "drivers": [
+            "Neil Verhagen",
+            "Connor De Phillippi",
+            "Max Hesse",
+            "Jordan Pepper"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "63",
+          "team": "TR3 Racing",
+          "car": "Lamborghini Temerario GT3",
+          "drivers": [
+            "TBD",
+            "Daniel Morad",
+            "Marcus Ericsson",
+            "Hampus Eriksson"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "64",
+          "team": "Ford Racing",
+          "car": "Ford Mustang GT3",
+          "drivers": [
+            "Ben Barker",
+            "Dennis Olsen",
+            "Mike Rockenfeller"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "65",
+          "team": "Ford Racing",
+          "car": "Ford Mustang GT3",
+          "drivers": [
+            "Christopher Mies",
+            "Frédéric Vervisch",
+            "Sebastian Priaulx"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "68",
+          "team": "Car Blanche",
+          "car": "Aston Martin Vantage GT3 Evo",
+          "drivers": [
+            "Valentin Hasse-Clot",
+            "Marco Sørensen",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "69",
+          "team": "GetSpeed Performance",
+          "car": "Mercedes-AMG GT3",
+          "drivers": [
+            "Anthony Bartone",
+            "Maximilian Götz",
+            "Maxime Martin",
+            "Fabian Schiller"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "75",
+          "team": "75 Express",
+          "car": "Mercedes-AMG GT3",
+          "drivers": [
+            "TBD",
+            "Mikael Grenier",
+            "Matteo Cairoli",
+            "Maro Engel"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "77",
+          "team": "AO Racing",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Harry King",
+            "Alessio Picariello",
+            "Morris Schuring",
+            "Ricardo Feller"
+          ]
+        },
+        {
+          "cls": "GTD PRO",
+          "no": "911",
+          "team": "Manthey",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Thomas Preining",
+            "Nick Tandy",
+            "Riccardo Pera"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "12",
+          "team": "Vasser Sullivan Racing",
+          "car": "GR GT3 Concept",
+          "drivers": [
+            "Marvin Kirchhöfer",
+            "Jesse Krohn",
+            "Benjamin Pedersen",
+            "Frankie Montecalvo"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "13",
+          "team": "13 Autosport",
+          "car": "Corvette Z06 GT3.R",
+          "drivers": [
+            "Orey Fidani",
+            "Matthew Bell",
+            "Lars Kern",
+            "Mathieu Jaminet"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "16",
+          "team": "Myers Riley Motorsports",
+          "car": "Ford Mustang GT3",
+          "drivers": [
+            "Jarett Andretti",
+            "Felipe Fraga",
+            "Riley Dickinson",
+            "Matt Campbell"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "17",
+          "team": "Kellymoss",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Michael Clark",
+            "Colin Braun",
+            "Kyle Marcelli",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "023",
+          "team": "Triarsi Competizione",
+          "car": "Ferrari 296 GT3 EVO",
+          "drivers": [
+            "Onofrio Triarsi",
+            "Kenton Koch",
+            "Dylan Medler",
+            "Alessandro Balzan"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "27",
+          "team": "Heart of Racing Team",
+          "car": "Aston Martin Vantage GT3 Evo",
+          "drivers": [
+            "Kobe Pauwels",
+            "Mattia Drudi",
+            "Zacharie Robichon",
+            "Tom Gamble"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "28",
+          "team": "Rs1",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Salih Yoluc",
+            "Alex Denning",
+            "TBD",
+            "Michael Christensen"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "34",
+          "team": "Conquest Racing",
+          "car": "Ferrari 296 GT3 EVO",
+          "drivers": [
+            "Manny Franco",
+            "Albert Costa Balboa",
+            "Lorenzo Patrese",
+            "Giacomo Altoè"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "42",
+          "team": "Hanley Motorsports",
+          "car": "BMW M4 GT3 EVO",
+          "drivers": [
+            "Mason Filippi",
+            "Parker Thompson",
+            "Scott McLaughlin",
+            "Robert Wickens"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "44",
+          "team": "Magnus Racing",
+          "car": "Aston Martin Vantage GT3 Evo",
+          "drivers": [
+            "John Potter",
+            "Spencer Pumpelly",
+            "Mario Farnbacher",
+            "Harry Tincknell"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "45",
+          "team": "Wayne Taylor Racing",
+          "car": "Lamborghini Temerario GT3",
+          "drivers": [
+            "Danny Formal",
+            "Trent Hindman",
+            "Graham Doyle",
+            "Sandy Mitchell"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "48",
+          "team": "Winward Racing",
+          "car": "Mercedes-AMG GT3",
+          "drivers": [
+            "Bryce Ward",
+            "Daan Aarow",
+            "Marvin Dienst",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "50",
+          "team": "AF Corse USA",
+          "car": "Ferrari 296 GT3 EVO",
+          "drivers": [
+            "Matias Perez Companc",
+            "Nicklas Nielsen",
+            "Lilou Wadoux",
+            "Arthur Leclerc"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "57",
+          "team": "Winward Racing",
+          "car": "Mercedes-AMG GT3",
+          "drivers": [
+            "Russell Ward",
+            "Philip Ellis",
+            "Indy Dontje",
+            "Lucas Auer"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "59",
+          "team": "RLL Team McLaren",
+          "car": "McLaren 720S GT3 EVO",
+          "drivers": [
+            "Max Esterson",
+            "TBD",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "66",
+          "team": "Gradient Racing",
+          "car": "Ford Mustang GT3",
+          "drivers": [
+            "Till Bechtolsheimer",
+            "Joey Hand",
+            "Jenson Altzman"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "70",
+          "team": "Inception Racing",
+          "car": "Corvette Z06 GT3.R",
+          "drivers": [
+            "Brendan Iribe",
+            "Frederik Schandorff",
+            "Ollie Millroy",
+            "Ben Green"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "72",
+          "team": "Wright Motorsports",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Dave Musial Jr.",
+            "Ryan Yardley",
+            "Klaus Bachler",
+            "Flynt Schuring"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "79",
+          "team": "Tsunami RT",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Johannes Zelger",
+            "Fabio Babini",
+            "Matteo Cressoni",
+            "Alex Fontana"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "80",
+          "team": "Lone Star Racing",
+          "car": "Mercedes-AMG GT3",
+          "drivers": [
+            "Lin Hodenius",
+            "James Roe",
+            "Rafael Duran",
+            "Ralf Aron"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "96",
+          "team": "Turner Motorsport",
+          "car": "BMW M4 GT3 EVO",
+          "drivers": [
+            "Jake Walker",
+            "Robby Foley",
+            "Jens Klingmann",
+            "TBD"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "120",
+          "team": "Wright Motorsports",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Adam Adelson",
+            "Tom Sargent",
+            "Dorian Boccolacci",
+            "Bastian Buus"
+          ]
+        },
+        {
+          "cls": "GTD",
+          "no": "912",
+          "team": "Manthey PureRxcing",
+          "car": "Porsche 911 GT3 R (992)",
+          "drivers": [
+            "Sven Müller",
+            "Joel Sturm",
+            "Alex Malykhin",
+            "Mikkel Pedersen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bathurst-2027",
+      "name": "Meguiar's Bathurst 12 Hour",
+      "hours": 12,
+      "dateLabel": "12–14 февраля 2027",
+      "raceDate": "14 февраля",
+      "circuit": "Mount Panorama Circuit",
+      "trackName": "Mount Panorama Circuit",
+      "country": "Австралия",
+      "organizer": "Intercontinental GT Challenge · Bathurst 12 Hour",
+      "classes": "GT3 Pro · Pro-Am · Silver · Bronze",
+      "summary": "Открытие Intercontinental GT Challenge и крупнейшая заявка GT3 в истории австралийской гонки: 40 автомобилей от 10 производителей. В 2027 году поле впервые полностью состоит из GT3.",
+      "highlight": "Mount Panorama — скоростной и узкий горный автодром с подъёмами, слепыми вершинами и длинной Conrod Straight. Здесь особенно важны трафик, тёмное время суток и чистая работа экипажа.",
+      "officialUrl": "https://www.bathurst12hour.com.au/news/entry-list-record-smashing-40-cars-confirmed-for-2027-bathurst-12-hour",
+      "rosterStatus": "partial",
+      "rosterNote": "Подтверждены 40 машин и часть пилотов. Организатор прямо указывает, что полный состав экипажей и распределение по классам будут подтверждаться ближе к гонке.",
+      "driverSource": "https://www.bathurst12hour.com.au/news/entry-list-record-smashing-40-cars-confirmed-for-2027-bathurst-12-hour",
+      "knownDrivers": [
+        "Broc Feeney",
+        "Will Brown",
+        "Chaz Mostert",
+        "Matt Payne",
+        "Kai Allen",
+        "Cameron Waters",
+        "Thomas Randle",
+        "Matt Campbell",
+        "Christopher Mies",
+        "Dennis Olsen",
+        "Maro Engel",
+        "Maxime Martin",
+        "Mikael Grenier",
+        "Ben Barker",
+        "Frederik Vervisch",
+        "Eduardo Barrichello",
+        "Nicky Catsburg",
+        "Earl Bamber"
+      ],
+      "knownTeams": [
+        {
+          "team": "Scott Taylor Motorsport",
+          "drivers": [
+            "Cameron Waters",
+            "Chaz Mostert",
+            "Thomas Randle"
+          ]
+        }
+      ],
+      "entries": [
+        [
+          "1",
+          "Comtoyou Racing",
+          "Aston Martin"
+        ],
+        [
+          "2",
+          "Hallmarc Team MPC",
+          "Audi"
+        ],
+        [
+          "3",
+          "Team MPC",
+          "Audi"
+        ],
+        [
+          "4",
+          "Team BRM",
+          "Audi"
+        ],
+        [
+          "5",
+          "Team BRM",
+          "Audi"
+        ],
+        [
+          "6",
+          "Team WRT",
+          "BMW"
+        ],
+        [
+          "7",
+          "Team WRT",
+          "BMW"
+        ],
+        [
+          "8",
+          "Team WRT",
+          "BMW"
+        ],
+        [
+          "9",
+          "Team KRC",
+          "BMW"
+        ],
+        [
+          "10",
+          "Paradine Competition",
+          "BMW"
+        ],
+        [
+          "11",
+          "Johor Motorsports Racing JMR",
+          "Chevrolet Corvette"
+        ],
+        [
+          "12",
+          "Johor Motorsports Racing JMR",
+          "Chevrolet Corvette"
+        ],
+        [
+          "13",
+          "13 Autosport",
+          "Chevrolet Corvette"
+        ],
+        [
+          "14",
+          "ARGT",
+          "Ferrari"
+        ],
+        [
+          "15",
+          "CR Racing x ARGT",
+          "Ferrari"
+        ],
+        [
+          "16",
+          "Grove Racing",
+          "Ford"
+        ],
+        [
+          "17",
+          "HRT Ford Racing",
+          "Ford"
+        ],
+        [
+          "18",
+          "Triple Eight Race Engineering",
+          "Ford"
+        ],
+        [
+          "19",
+          "Wall Racing",
+          "Lamborghini"
+        ],
+        [
+          "20",
+          "Optimum Motorsport",
+          "McLaren"
+        ],
+        [
+          "21",
+          "Optimum Motorsport",
+          "McLaren"
+        ],
+        [
+          "22",
+          "Volante Rosso Motorsport",
+          "McLaren"
+        ],
+        [
+          "23",
+          "Volante Rosso Motorsport",
+          "McLaren"
+        ],
+        [
+          "24",
+          "Team NZ EBM",
+          "Mercedes-AMG"
+        ],
+        [
+          "25",
+          "The Heart of Racing by SPS",
+          "Mercedes-AMG"
+        ],
+        [
+          "26",
+          "Geyer Valmont Racing / Tigani Motorsport",
+          "Mercedes-AMG"
+        ],
+        [
+          "27",
+          "Mercedes-AMG Team Tigani Motorsport",
+          "Mercedes-AMG"
+        ],
+        [
+          "28",
+          "Tigani Motorsport",
+          "Mercedes-AMG"
+        ],
+        [
+          "29",
+          "75 Express",
+          "Mercedes-AMG"
+        ],
+        [
+          "30",
+          "Mercedes-AMG Team Craft-Bamboo Racing",
+          "Mercedes-AMG"
+        ],
+        [
+          "31",
+          "AO by CBR",
+          "Mercedes-AMG"
+        ],
+        [
+          "32",
+          "Scott Taylor Motorsport",
+          "Mercedes-AMG"
+        ],
+        [
+          "33",
+          "AO by Absolute Racing",
+          "Porsche"
+        ],
+        [
+          "34",
+          "Herberth Motorsport",
+          "Porsche"
+        ],
+        [
+          "35",
+          "Amac Motorsport",
+          "Porsche"
+        ],
+        [
+          "36",
+          "Tsunami RT",
+          "Porsche"
+        ],
+        [
+          "37",
+          "Lionspeed GP",
+          "Porsche"
+        ],
+        [
+          "38",
+          "High Class Racing",
+          "Porsche"
+        ],
+        [
+          "39",
+          "The Bend EBM",
+          "Porsche"
+        ],
+        [
+          "40",
+          "Absolute Racing",
+          "Porsche"
+        ]
+      ]
+    },
+    {
+      "id": "sebring-2027",
+      "name": "Mobil 1 Twelve Hours of Sebring",
+      "hours": 12,
+      "dateLabel": "17–20 марта 2027",
+      "raceDate": "20 марта",
+      "circuit": "Sebring International Raceway",
+      "trackName": "Sebring International Raceway",
+      "country": "США",
+      "organizer": "IMSA WeatherTech SportsCar Championship",
+      "classes": "GTP · LMP2 · GTD PRO · GTD",
+      "summary": "75-й выпуск легендарной 12-часовой гонки IMSA. Событие входит в Michelin Endurance Cup и собирает четыре класса спортивных прототипов и GT-машин.",
+      "highlight": "Sebring известен неровным покрытием бывшего аэродрома: бетонные стыки, вибрации и постоянные нагрузки делают гонку особенно тяжёлой для техники.",
+      "officialUrl": "https://www.imsa.com/2027/schedule",
+      "rosterStatus": "pending",
+      "rosterNote": "Официальный календарь 2027 опубликован. Отдельная поимённая заявка экипажей на 12 Hours of Sebring ещё не подтверждена.",
+      "driverSource": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/"
+    },
+    {
+      "id": "mugello-2027",
+      "name": "Michelin 12H Mugello",
+      "hours": 12,
+      "dateLabel": "19–21 марта 2027",
+      "raceDate": "20–21 марта",
+      "circuit": "Autodromo Internazionale del Mugello",
+      "trackName": "Autodromo Internazionale del Mugello",
+      "country": "Италия",
+      "organizer": "Michelin 24H SERIES Europe",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "Европейский 12-часовой этап Creventic на холмистой трассе Mugello. Сочетает быстрые дуги, перепады высот и длинную прямую старт-финиш.",
+      "highlight": "Один из традиционных этапов 24H SERIES: гонка проходит в два сегмента, а итоговая дистанция требует аккуратного обращения с шинами и трафиком.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-12h-mugello-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Страница гонки и даты опубликованы; подтверждённого полного списка пилотов 2027 пока нет.",
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-mugello-2027"
+    },
+    {
+      "id": "spa12-2027",
+      "name": "Michelin 12H Spa-Francorchamps",
+      "hours": 12,
+      "dateLabel": "9–11 апреля 2027",
+      "raceDate": "10–11 апреля",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "trackName": "Circuit de Spa-Francorchamps",
+      "country": "Бельгия",
+      "organizer": "Michelin 24H SERIES Europe",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "12-часовой марафон Creventic на одной из самых известных трасс Европы. Длинный круг, быстрые перепады высот и переменчивая погода Ardennes делают этап непредсказуемым.",
+      "highlight": "Eau Rouge–Raidillon, длинные скоростные секции и частые изменения погоды превращают Spa в серьёзное испытание для всех классов.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-12h-spa-francorchamps-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Полная заявка команд и пилотов на сезонный этап пока не опубликована.",
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-spa-francorchamps-2027"
+    },
+    {
+      "id": "redbull-2027",
+      "name": "Michelin 12H Red Bull Ring",
+      "hours": 12,
+      "dateLabel": "14–16 мая 2027",
+      "raceDate": "15–16 мая",
+      "circuit": "Red Bull Ring",
+      "trackName": "Red Bull Ring",
+      "country": "Австрия",
+      "organizer": "Michelin 24H SERIES Europe",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "Австрийский этап европейской серии Creventic возвращается на Red Bull Ring. Короткий круг и перепады высот создают плотный трафик и частые возможности для обгонов.",
+      "highlight": "Трасса в Штирии сочетает длинные разгоны, тяжёлые торможения и слепые вершины на фоне гор.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-12h-red-bull-ring-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Календарь гонки утверждён; поимённая заявка экипажей пока не подтверждена.",
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-red-bull-ring-2027"
+    },
+    {
+      "id": "nurburgring-2027",
+      "name": "ADAC RAVENOL 24h Nürburgring",
+      "hours": 24,
+      "dateLabel": "27–30 мая 2027",
+      "raceDate": "29–30 мая",
+      "circuit": "Nürburgring Nordschleife + Grand Prix Circuit",
+      "trackName": "Nürburgring",
+      "country": "Германия",
+      "organizer": "ADAC · 24h Nürburgring",
+      "classes": "SP9 / GT3 · SP-X · Porsche Cup · GT4 · Touring и другие",
+      "summary": "Большой 24-часовой марафон на объединённой конфигурации Nordschleife и GP-участка. На старт выходят машины множества классов — от заводских GT3 до менее мощных туристических автомобилей.",
+      "highlight": "Северная петля — более 20 километров узкой дороги через лес, с быстрыми участками, слепыми поворотами, перепадами высот и переменчивой погодой. Трафик между классами — часть стратегии.",
+      "officialUrl": "https://www.24h-rennen.de/termine/",
+      "rosterStatus": "pending",
+      "rosterNote": "Даты 2027 подтверждены организатором; полный официальный список автомобилей и пилотов ещё не опубликован.",
+      "driverSource": "https://www.24h-rennen.de/termine/"
+    },
+    {
+      "id": "paulricard-2027",
+      "name": "Michelin 12H Paul Ricard",
+      "hours": 12,
+      "dateLabel": "4–6 июня 2027",
+      "raceDate": "5–6 июня",
+      "circuit": "Circuit Paul Ricard",
+      "trackName": "Circuit Paul Ricard",
+      "country": "Франция",
+      "organizer": "Michelin 24H SERIES Europe",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "Летний этап европейской серии на юге Франции. Длинная трасса с широкими зонами вылета и скоростными секциями позволяет увидеть разные подходы к темпу и управлению шинами.",
+      "highlight": "Mistral Straight и быстрые связки требуют стабильности на высокой скорости; в 12-часовом формате важны экономия топлива и точные пит-стопы.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-12h-paul-ricard-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Официальные даты и страница этапа опубликованы, но состав пилотов 2027 пока не объявлен.",
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-paul-ricard-2027"
+    },
+    {
+      "id": "lemans-2027",
+      "name": "24 Hours of Le Mans",
+      "hours": 24,
+      "dateLabel": "9–13 июня 2027",
+      "raceDate": "12–13 июня",
+      "circuit": "Circuit de la Sarthe",
+      "trackName": "Circuit de la Sarthe",
+      "country": "Франция",
+      "organizer": "Automobile Club de l’Ouest · FIA WEC",
+      "classes": "Hypercar · LMP2 · LMGT3",
+      "summary": "95-й выпуск главной гонки на выносливость. Сезонная заявка FIA WEC 2027 включает 12 производителей, 17 Hypercar и 18 LMGT3; отдельный стартовый лист Ле-Мана дополнительно формируется организатором.",
+      "highlight": "Сочетание постоянной трассы и общественных дорог, длинные прямые, ночная смена и более 60 автомобилей разных категорий делают Le Mans отдельным испытанием командной работы.",
+      "officialUrl": "https://www.24h-lemans.com/en/news/95th-24-hours-of-le-mans-see-you-on-9-13-june-2027-60819",
+      "rosterStatus": "partial",
+      "rosterNote": "Ниже — опубликованный сезонный состав FIA WEC 2027 в классах Hypercar и LMGT3, а не окончательный стартовый лист Le Mans. Дополнительные заявки LMP2 и приглашённые экипажи будут объявлены отдельно.",
+      "driverSource": "https://www.fiawec.com/umbrella_media/fia-wec-2027-season-entry-list-full-6b17d2d0cb891531498673.pdf",
+      "entries": [
+        {
+          "cls": "HYPERCAR",
+          "no": "007",
+          "team": "Aston Martin THOR Team",
+          "car": "Aston Martin Valkyrie",
+          "drivers": [
+            "Harry Tincknell"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "009",
+          "team": "Aston Martin THOR Team",
+          "car": "Aston Martin Valkyrie",
+          "drivers": [
+            "Marco Sørensen"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "7",
+          "team": "Toyota Racing",
+          "car": "Toyota TR010 Hybrid",
+          "drivers": [
+            "Kamui Kobayashi",
+            "Nyck de Vries",
+            "Kévin Estre"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "8",
+          "team": "Toyota Racing",
+          "car": "Toyota TR010 Hybrid",
+          "drivers": [
+            "Sébastien Buemi",
+            "Brendon Hartley",
+            "Ryō Hirakawa"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "12",
+          "team": "Cadillac Hertz Team JOTA",
+          "car": "Cadillac V-Series.R",
+          "drivers": [
+            "Will Stevens",
+            "Norman Nato",
+            "António Félix da Costa"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "15",
+          "team": "BMW M Team WRT",
+          "car": "BMW M Hybrid V8",
+          "drivers": [
+            "Kevin Magnussen",
+            "Raffaele Marciello",
+            "Dries Vanthoor"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "17",
+          "team": "Genesis Magma Racing",
+          "car": "Genesis GMR-001 Hypercar",
+          "drivers": [
+            "André Lotterer",
+            "Luis Felipe Derani",
+            "Mathys Jaubert"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "19",
+          "team": "Genesis Magma Racing",
+          "car": "Genesis GMR-001 Hypercar",
+          "drivers": [
+            "Mathieu Jaminet",
+            "Paul-Loup Chatin",
+            "Daniel Juncadella"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "20",
+          "team": "BMW M Team WRT",
+          "car": "BMW M Hybrid V8",
+          "drivers": [
+            "Robin Frijns",
+            "René Rast",
+            "Sheldon van der Linde"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "38",
+          "team": "Cadillac Hertz Team JOTA",
+          "car": "Cadillac V-Series.R",
+          "drivers": [
+            "Jack Aitken",
+            "Earl Bamber",
+            "Ricky Taylor"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "50",
+          "team": "Ferrari AF Corse",
+          "car": "Ferrari 499P",
+          "drivers": [
+            "Nicklas Nielsen"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "51",
+          "team": "Ferrari AF Corse",
+          "car": "Ferrari 499P",
+          "drivers": [
+            "Antonio Giovinazzi"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "59",
+          "team": "McLaren United AS",
+          "car": "McLaren MCL-HY",
+          "drivers": [
+            "Mikkel Jensen",
+            "Malthe Jakobsen",
+            "Grégoire Saucy"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "66",
+          "team": "Ford Racing",
+          "car": "Ford GT41",
+          "drivers": [
+            "Logan Sargeant"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "67",
+          "team": "Ford Racing",
+          "car": "Ford GT41",
+          "drivers": [
+            "Sebastian Priaulx"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "83",
+          "team": "AF Corse",
+          "car": "Ferrari 499P",
+          "drivers": [
+            "Philip Hanson"
+          ]
+        },
+        {
+          "cls": "HYPERCAR",
+          "no": "95",
+          "team": "McLaren United AS",
+          "car": "McLaren MCL-HY",
+          "drivers": [
+            "Laurens Vanthoor",
+            "Alex Lynn",
+            "Leonardo Fornaroli"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "4",
+          "team": "TF Sport DK Engineering",
+          "car": "Corvette Z06 LMGT3.R",
+          "drivers": [
+            "James Cottingham",
+            "Jonny Edgar"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "11",
+          "team": "TF Sport",
+          "car": "Corvette Z06 LMGT3.R",
+          "drivers": [
+            "Blake McDonald",
+            "Charlie Eastwood"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "21",
+          "team": "Vista AF Corse",
+          "car": "Ferrari 296 LMGT3 Evo",
+          "drivers": [
+            "François Hériau",
+            "Simon Mann",
+            "Alessio Rovera"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "23",
+          "team": "Heart of Racing Team",
+          "car": "Aston Martin Vantage AMR LMGT3",
+          "drivers": [
+            "Gray Newell"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "27",
+          "team": "Heart of Racing Team",
+          "car": "Aston Martin Vantage AMR LMGT3",
+          "drivers": [
+            "Ian James"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "54",
+          "team": "Vista AF Corse",
+          "car": "Ferrari 296 LMGT3 Evo",
+          "drivers": [
+            "Thomas Flohr",
+            "Francesco Castellacci",
+            "Davide Rigon"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "58",
+          "team": "Garage 59",
+          "car": "McLaren 720S LMGT3 Evo",
+          "drivers": [
+            "Thomas Fleming"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "62",
+          "team": "Team Qatar by Iron Lynx",
+          "car": "Mercedes-AMG LMGT3",
+          "drivers": [
+            "Abdulla Al-Khelaifi",
+            "Maxime Martin",
+            "Timur Boguslavskiy"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "69",
+          "team": "Team WRT",
+          "car": "BMW M4 LMGT3 Evo",
+          "drivers": [
+            "Anthony McIntosh",
+            "Max Hesse",
+            "Parker Thompson"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "74",
+          "team": "Garage 59",
+          "car": "McLaren 720S LMGT3 Evo",
+          "drivers": [
+            "Dennis Marschall"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "77",
+          "team": "Proton Competition",
+          "car": "Ford Mustang LMGT3",
+          "drivers": [
+            "Ben Tuck"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "78",
+          "team": "Akkodis ASP Team",
+          "car": "Toyota GR LMGT3",
+          "drivers": [
+            "Tom Van Rompuy"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "79",
+          "team": "Iron Lynx",
+          "car": "Mercedes-AMG LMGT3",
+          "drivers": [
+            "Johannes Zelger",
+            "Matteo Cressoni",
+            "Lin Hodenius"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "84",
+          "team": "Team WRT",
+          "car": "BMW M4 LMGT3 Evo",
+          "drivers": [
+            "Jens Klingmann"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "87",
+          "team": "Akkodis ASP Team",
+          "car": "Toyota GR LMGT3",
+          "drivers": [
+            "Bo Yuan"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "88",
+          "team": "Proton Competition",
+          "car": "Ford Mustang LMGT3",
+          "drivers": [
+            "Giammarco Levorato"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "91",
+          "team": "Manthey",
+          "car": "Porsche 911 GT3 R LMGT3",
+          "drivers": [
+            "Klaus Bachler"
+          ]
+        },
+        {
+          "cls": "LMGT3",
+          "no": "92",
+          "team": "Manthey The Bend",
+          "car": "Porsche 911 GT3 R LMGT3",
+          "drivers": [
+            "Richard Lietz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spa24-2027",
+      "name": "CrowdStrike 24 Hours of Spa",
+      "hours": 24,
+      "dateLabel": "24–27 июня 2027",
+      "raceDate": "26–27 июня",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "trackName": "Circuit de Spa-Francorchamps",
+      "country": "Бельгия",
+      "organizer": "SRO Motorsports Group · GT World Challenge Europe",
+      "classes": "GT3 · Pro · Gold · Silver · Bronze · Pro-Am",
+      "summary": "Крупнейшая GT3-гонка сезона SRO и один из главных стартов GT World Challenge Europe Endurance Cup. На старт выходят экипажи заводских и клиентских программ.",
+      "highlight": "Длинная дистанция на семикилометровой трассе с 21 поворотом, где часто решают погода, трафик и работа машин в темноте.",
+      "officialUrl": "https://www.gt-world-challenge-europe.com/event/258/crowdstrike-24-hours-of-spa",
+      "rosterStatus": "pending",
+      "rosterNote": "Календарь мероприятия подтверждён; финальный список экипажей на 2027 год ещё не опубликован.",
+      "driverSource": "https://www.gt-world-challenge-europe.com/event/258/crowdstrike-24-hours-of-spa"
+    },
+    {
+      "id": "zolder-2027",
+      "name": "24 Hours of Zolder",
+      "hours": 24,
+      "dateLabel": "2–5 сентября 2027",
+      "raceDate": "4–5 сентября",
+      "circuit": "Circuit Zolder",
+      "trackName": "Circuit Zolder",
+      "country": "Бельгия",
+      "organizer": "Belcar Endurance Championship · Circuit Zolder",
+      "classes": "GT · Touring · Belcar Endurance classes",
+      "summary": "Бельгийский 24-часовой марафон на компактном Circuit Zolder. Гоночная программа включает тренировочные сессии, квалификацию, Superpole и суточную гонку.",
+      "highlight": "Трасса известна плотными связками, шиканами и интенсивной борьбой в трафике. Организатор уже подтвердил даты и отдельный тестовый день.",
+      "officialUrl": "https://www.circuit-zolder.be/en/event/24-hours-of-zolder/",
+      "rosterStatus": "pending",
+      "rosterNote": "Организатор опубликовал расписание и даты, но заявка команд и пилотов на 2027 год ещё не доступна.",
+      "driverSource": "https://www.circuit-zolder.be/en/event/24-hours-of-zolder/"
+    },
+    {
+      "id": "barcelona-2027",
+      "name": "Michelin 24H Barcelona",
+      "hours": 24,
+      "dateLabel": "10–12 сентября 2027",
+      "raceDate": "11–12 сентября",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "trackName": "Circuit de Barcelona-Catalunya",
+      "country": "Испания",
+      "organizer": "Michelin 24H SERIES Europe",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "Финал европейского календаря Michelin 24H SERIES на универсальной трассе Barcelona-Catalunya. Длинные прямые и разнообразные повороты ставят на первый план баланс скорости и износа шин.",
+      "highlight": "Традиционный суточный финал европейского сезона Creventic, где в одной гонке соседствуют GT3, Porsche Cup и туристические классы.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-24h-barcelona-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Официальные даты опубликованы. Поимённый состав экипажей именно на гонку 2027 года ещё требует подтверждения.",
+      "driverSource": "https://www.24hseries.com/races/michelin-24h-barcelona-2027"
+    },
+    {
+      "id": "sicily-2027",
+      "name": "Michelin Coppa Florio 12H Sicily",
+      "hours": 12,
+      "dateLabel": "8–10 октября 2027",
+      "raceDate": "9–10 октября",
+      "circuit": "Autodromo di Pergusa",
+      "trackName": "Autodromo di Pergusa",
+      "country": "Италия · Сицилия",
+      "organizer": "Creventic · отдельная гонка 24H SERIES",
+      "classes": "GT3 · GTX · 992 · GT4 · TCE",
+      "summary": "Возрождённая Coppa Florio возвращает длинные гонки на исторический автодром Pergusa вокруг озера на Сицилии. В 2027 году это отдельное мероприятие, а не этап европейского зачёта 24H SERIES.",
+      "highlight": "Необычная трасса, полностью окружённая озером Pergusa, и историческое имя Coppa Florio выделяют этот 12-часовой марафон среди современных GT-эндьюранс гонок.",
+      "officialUrl": "https://www.24hseries.com/races/michelin-21st-coppa-florio-12h-sicily-2027",
+      "rosterStatus": "pending",
+      "rosterNote": "Регистрация на отдельное мероприятие открыта, полный список пилотов и экипажей ещё не подтверждён.",
+      "driverSource": "https://www.24hseries.com/races/michelin-21st-coppa-florio-12h-sicily-2027"
+    }
+  ]
+}
