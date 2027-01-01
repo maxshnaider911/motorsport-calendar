@@ -19,7 +19,8 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-24h-kyalami-2027",
       "rosterStatus": "pending",
       "rosterNote": "Организатор сообщил о ранней заявке из 37 автомобилей, но полный поимённый список экипажей ещё не подтверждён.",
-      "driverSource": "https://www.24hseries.com/races/michelin-24h-kyalami-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-24h-kyalami-2027",
+      "fieldCount": 37
     },
     {
       "id": "daytona-2027",
