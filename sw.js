@@ -1,7 +1,7 @@
-const CACHE='motorsport-calendar-shell-v35';
+const CACHE='motorsport-calendar-shell-v36';
 const DATA_CACHE='apex-data-v1';
 const CORE=['./','./index.html','./styles.css','./app.js','./assets/editorial.css','./assets/pitwall.css','./manifest.webmanifest','./assets/icon.svg','./assets/apex-logo.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/apple-touch-icon.png','./assets/cover-circuit.svg','./assets/cover-street.svg','./assets/cover-rally.svg'];
-const DATA=['./data/meta.json','./data/series.json','./data/tracks.json','./data/series-covers.json','./data/series-guides.json','./data/results.json','./data/2027/events.json','./data/sources.json'];
+const DATA=['./data/meta.json','./data/series.json','./data/tracks.json','./data/series-covers.json','./data/series-guides.json','./data/results.json','./data/2027/events.json','./data/marathons.json','./data/sources.json'];
 const matchesPath=(list,pathname)=>list.some(path=>new URL(path,self.registration.scope).pathname===pathname);
 
 self.addEventListener('install',event=>event.waitUntil(
