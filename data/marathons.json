@@ -24,7 +24,8 @@
       "fieldLabel": "автомобилей в ранней заявке",
       "imageUrl": "https://www.allthingsmotoringinternational.com/images/1000/blogs/241126/Nine-Hours-of-SAES-Kyalami-1.JPG",
       "imageSource": "https://www.allthingsmotoringinternational.com/articles/high-stakes-showdown-awaits-at-kyalami-for-southern-african-endurance-series-finale",
-      "imageCredit": "All Things Motoring International"
+      "imageCredit": "All Things Motoring International",
+      "imageAlt": "GT cars racing on track at Kyalami"
     },
     {
       "id": "daytona-2027",
@@ -760,7 +761,11 @@
             "Mikkel Pedersen"
           ]
         }
-      ]
+      ],
+      "imageUrl": "https://www.nascar.com/wp-content/uploads/sites/7/2026/01/25/Badraoui-Rolex-01-25-26-51265-780x520.jpg",
+      "imageSource": "https://www.nascar.com/gallery/at-track-photos-2026-imsa-rolex-24-at-daytona/",
+      "imageCredit": "Lumen Digital Agency / NASCAR",
+      "imageAlt": "Porsche GT3 racing at the Rolex 24 At Daytona"
     },
     {
       "id": "bathurst-2027",
@@ -1010,7 +1015,11 @@
           "Absolute Racing",
           "Porsche"
         ]
-      ]
+      ],
+      "imageUrl": "https://images.ctfassets.net/xd502h20t7lh/3scSqPcSigqS7w0JeOBJr0/00857e0dcd9cc37533dbda77ce1581e1/Mercedes-Bath12Hr-25-MH7_6549.jpg",
+      "imageSource": "https://www.supercars.com/news/supercars-news-2026-bathurst-12-hour-field-30-cars-milestone",
+      "imageCredit": "Supercars",
+      "imageAlt": "Mercedes-AMG GT3 leading the field at Mount Panorama"
     },
     {
       "id": "sebring-2027",
@@ -1029,9 +1038,10 @@
       "rosterStatus": "pending",
       "rosterNote": "Официальный календарь 2027 опубликован. Отдельная поимённая заявка экипажей на 12 Hours of Sebring ещё не подтверждена.",
       "driverSource": "https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/",
-      "imageUrl": "https://www.crash.net/sites/default/files/2025-03/12SEBRING_DOLE_24_0343.jpg?aspect_ratio=16%3A9&width=1600",
-      "imageSource": "https://www.crash.net/le-mans/news/1064687/1/2025-imsa-full-entry-list-sebring-12-hours",
-      "imageCredit": "Crash.net"
+      "imageUrl": "https://files.speedweek.com/images/c_crop%2Cx_0%2Cy_2%2Cw_6000%2Ch_3375/c_limit%2Cf_auto%2Cq_auto%2Cw_2132%2Ch_1200/2026/3/22/unlx2mo1flaabce2qju3/die-beiden-werks-porsche-963-bei-den-12h-sebring",
+      "imageSource": "https://www.speedweek.com/a/lemans/porsche-feiert-mit-dem-963-doppelsieg-bei-legendaeren-12h-sebring",
+      "imageCredit": "SPEEDWEEK.com",
+      "imageAlt": "Porsche 963 prototypes racing at Sebring"
     },
     {
       "id": "mugello-2027",
@@ -1052,7 +1062,8 @@
       "driverSource": "https://www.24hseries.com/races/michelin-12h-mugello-2027",
       "imageUrl": "https://www.mugellocircuit.it/images/djevents/1741-michelin-12h-mugello-1/download-68_copia.jpg",
       "imageSource": "https://www.mugellocircuit.it/it/gare/details/2026-03-20/1741-michelin-12h-mugello-1",
-      "imageCredit": "Mugello Circuit"
+      "imageCredit": "Mugello Circuit",
+      "imageAlt": "GT endurance cars racing at Mugello"
     },
     {
       "id": "spa12-2027",
@@ -1070,7 +1081,11 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-12h-spa-francorchamps-2027",
       "rosterStatus": "pending",
       "rosterNote": "Полная заявка команд и пилотов на сезонный этап пока не опубликована.",
-      "driverSource": "https://www.24hseries.com/races/michelin-12h-spa-francorchamps-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-spa-francorchamps-2027",
+      "imageUrl": "https://www.spa-francorchamps.be/assets/cache/cdf7897f-b9ef-42d6-a1eb-a49376e334cc/900x506/rp-12hspa-d3-race-part-1-0047.jpg",
+      "imageSource": "https://www.spa-francorchamps.be/en/events/race/672_michelin-12h-spa-francorchamps",
+      "imageCredit": "Circuit de Spa-Francorchamps",
+      "imageAlt": "GT car racing over the kerbs at Spa-Francorchamps"
     },
     {
       "id": "redbull-2027",
@@ -1088,7 +1103,11 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-12h-red-bull-ring-2027",
       "rosterStatus": "pending",
       "rosterNote": "Календарь гонки утверждён; поимённая заявка экипажей пока не подтверждена.",
-      "driverSource": "https://www.24hseries.com/races/michelin-12h-red-bull-ring-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-red-bull-ring-2027",
+      "imageUrl": "https://www.aust-motorsport.de/files/news/2017/P1_Aust_RBR_04.jpg",
+      "imageSource": "https://www.aust-motorsport.de/index.php/newsreader/team-aust-von-reifenschaden-ausgebremst.html",
+      "imageCredit": "Aust Motorsport",
+      "imageAlt": "Audi GT3 racing at the Red Bull Ring"
     },
     {
       "id": "nurburgring-2027",
@@ -1107,9 +1126,10 @@
       "rosterStatus": "pending",
       "rosterNote": "Даты 2027 подтверждены организатором; полный официальный список автомобилей и пилотов ещё не опубликован.",
       "driverSource": "https://www.24h-rennen.de/termine/",
-      "imageUrl": "https://cdn-9.motorsport.com/images/amp/KYp4PlNY/s6/uebersicht-alle-sieger-der-24h-nuerburgring-24082201.jpg",
-      "imageSource": "https://de.motorsport.com/langstrecke/news/uebersicht-alle-sieger-der-24h-nuerburgring-24082201/3413458/",
-      "imageCredit": "Motorsport.com"
+      "imageUrl": "https://www.crash.net/sites/default/files/2026-05/si202605150206.jpg?aspect_ratio=16%3A9&width=1600",
+      "imageSource": "https://www.crash.net/f1/news/1095374/1/nurburgring-24-hours-max-verstappen-car-leads-rain-falls-hour-six",
+      "imageCredit": "Crash.net",
+      "imageAlt": "Mercedes-AMG GT3 racing at night in the Nürburgring 24 Hours"
     },
     {
       "id": "paulricard-2027",
@@ -1127,7 +1147,11 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-12h-paul-ricard-2027",
       "rosterStatus": "pending",
       "rosterNote": "Официальные даты и страница этапа опубликованы, но состав пилотов 2027 пока не объявлен.",
-      "driverSource": "https://www.24hseries.com/races/michelin-12h-paul-ricard-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-12h-paul-ricard-2027",
+      "imageUrl": "https://www.poleposition.ca/actualites/images/thumbs/24h-series-victoire-porsche-proton-au-circuit-paul-ricard.jpg",
+      "imageSource": "https://www.poleposition.ca/actualite/2025/07/10/24h-series-victoire-porsche-proton-au-circuit-paul-ricard/",
+      "imageCredit": "Poleposition.ca",
+      "imageAlt": "Porsche GT3 at the 12H Paul Ricard"
     },
     {
       "id": "lemans-2027",
@@ -1497,7 +1521,11 @@
       ],
       "fieldCount": 62,
       "fieldLabel": "машин объявлено на старт",
-      "entryLabel": "экипажей WEC в сезонной заявке"
+      "entryLabel": "экипажей WEC в сезонной заявке",
+      "imageUrl": "https://www.fiawec.com/media/cache/resolve/hero_desktop/umbrella_media/dppiproduction-00002363-0056-6822047aa4221991968634.jpg",
+      "imageSource": "https://www.fiawec.com/en/news/full-entry-list-published-for-93rd-24-hours-of-le-mans/8320",
+      "imageCredit": "FIA World Endurance Championship",
+      "imageAlt": "Hypercar field racing at the 24 Hours of Le Mans"
     },
     {
       "id": "spa24-2027",
@@ -1515,7 +1543,11 @@
       "officialUrl": "https://www.gt-world-challenge-europe.com/event/258/crowdstrike-24-hours-of-spa",
       "rosterStatus": "pending",
       "rosterNote": "Календарь мероприятия подтверждён; финальный список экипажей на 2027 год ещё не опубликован.",
-      "driverSource": "https://www.gt-world-challenge-europe.com/event/258/crowdstrike-24-hours-of-spa"
+      "driverSource": "https://www.gt-world-challenge-europe.com/event/258/crowdstrike-24-hours-of-spa",
+      "imageUrl": "https://www.gt-world-challenge-europe.com/timthumb.php?src=%2Fimages%2Fgallery%2F2025%2F234%2F1639%2F%2F28-0Q3A0064.jpg&w=1000",
+      "imageSource": "https://gt-world-challenge-europe.com/gallery?filter_meeting_id=234&filter_race_id=1639&filter_season_id=25",
+      "imageCredit": "GT World Challenge Europe",
+      "imageAlt": "Mercedes-AMG GT3 racing at night at the CrowdStrike 24 Hours of Spa"
     },
     {
       "id": "zolder-2027",
@@ -1536,7 +1568,8 @@
       "driverSource": "https://www.circuit-zolder.be/en/event/24-hours-of-zolder/",
       "imageUrl": "https://www.vkwlimburg.be/media/d4cnr3ag/foto-24u.jpeg",
       "imageSource": "https://www.vkwlimburg.be/activiteiten/zomeractiviteit-bezoek-achter-de-schermen-24u-van-zolder/",
-      "imageCredit": "VKW Limburg"
+      "imageCredit": "VKW Limburg",
+      "imageAlt": "GT field racing down the main straight at Zolder"
     },
     {
       "id": "barcelona-2027",
@@ -1554,7 +1587,11 @@
       "officialUrl": "https://www.24hseries.com/races/michelin-24h-barcelona-2027",
       "rosterStatus": "pending",
       "rosterNote": "Официальные даты опубликованы. Поимённый состав экипажей именно на гонку 2027 года ещё требует подтверждения.",
-      "driverSource": "https://www.24hseries.com/races/michelin-24h-barcelona-2027"
+      "driverSource": "https://www.24hseries.com/races/michelin-24h-barcelona-2027",
+      "imageUrl": "https://www.24hseries.com/gfx/2026/michelin-24h-barcelona-2026/Race%20-%20Saturday/RP_24H_Barcelona_Saturday_0157.jpg",
+      "imageSource": "https://www.24hseries.com/news/viper-niza-racing-mercedes-amg-holds-surprise-lead-after-10-hours-of-michelin-24h-barcelona",
+      "imageCredit": "24H SERIES",
+      "imageAlt": "GT3 cars battling through a corner at Barcelona"
     },
     {
       "id": "sicily-2027",
@@ -1573,9 +1610,10 @@
       "rosterStatus": "pending",
       "rosterNote": "Регистрация на отдельное мероприятие открыта, полный список пилотов и экипажей ещё не подтверждён.",
       "driverSource": "https://www.24hseries.com/races/michelin-21st-coppa-florio-12h-sicily-2027",
-      "imageUrl": "https://www.acisport.it/public/2022/img/ACI-SPORT/Mixed/c.i._sport_prototipi_-_pergusa_2022.jpg",
-      "imageSource": "https://www.acisport.it/it/ACI-SPORT/notizie/2023/117314/pergusa-ospita-il-terzo-aci-racing-weekend-stagionale",
-      "imageCredit": "ACI Sport"
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e67c0b15cc05f67605d7d5c/1602364257791-Z1QPYTLL8N77WMVBEDV9/porschesport.jpg",
+      "imageSource": "https://www.porschesport.com/news/gpx-racing-holds-narrow-lead-at-coppa-florio-12h-sicily-mid-point",
+      "imageCredit": "PorscheSport",
+      "imageAlt": "Porsche GT3 at the Coppa Florio 12H Sicily"
     }
   ]
 }
