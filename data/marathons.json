@@ -20,7 +20,8 @@
       "rosterStatus": "pending",
       "rosterNote": "Организатор сообщил о ранней заявке из 37 автомобилей, но полный поимённый список экипажей ещё не подтверждён.",
       "driverSource": "https://www.24hseries.com/races/michelin-24h-kyalami-2027",
-      "fieldCount": 37
+      "fieldCount": 37,
+      "fieldLabel": "автомобилей в ранней заявке"
     },
     {
       "id": "daytona-2027",
@@ -1481,7 +1482,10 @@
             "Richard Lietz"
           ]
         }
-      ]
+      ],
+      "fieldCount": 62,
+      "fieldLabel": "машин объявлено на старт",
+      "entryLabel": "экипажей WEC в сезонной заявке"
     },
     {
       "id": "spa24-2027",
