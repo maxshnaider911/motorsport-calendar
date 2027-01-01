@@ -1104,10 +1104,10 @@
       "rosterStatus": "pending",
       "rosterNote": "Календарь гонки утверждён; поимённая заявка экипажей пока не подтверждена.",
       "driverSource": "https://www.24hseries.com/races/michelin-12h-red-bull-ring-2027",
-      "imageUrl": "https://www.aust-motorsport.de/files/news/2017/P1_Aust_RBR_04.jpg",
-      "imageSource": "https://www.aust-motorsport.de/index.php/newsreader/team-aust-von-reifenschaden-ausgebremst.html",
-      "imageCredit": "Aust Motorsport",
-      "imageAlt": "Audi GT3 racing at the Red Bull Ring"
+      "imageUrl": "https://sport-auto.ch/wp-content/uploads/2017/04/FinishHerberthMotorsport_800pix.jpg",
+      "imageSource": "https://sport-auto.ch/daniel-allemann-and-the-herberth-motorsport-porsche-wins-the-12h-red-bull-ring/",
+      "imageCredit": "Sport-Auto.ch",
+      "imageAlt": "Herberth Motorsport Porsche crossing the finish line at the 12H Red Bull Ring"
     },
     {
       "id": "nurburgring-2027",
